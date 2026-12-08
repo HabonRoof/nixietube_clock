@@ -64,6 +64,7 @@ WifiManager::WifiManager()
       client_aid_count_(0),
       last_sta_disconnect_reason_(0),
       handlers_registered_(false),
+      wifi_driver_inited_(false),
       ap_netif_(nullptr),
       sta_netif_(nullptr),
       ap_stop_handler_(nullptr),
@@ -317,10 +318,19 @@ bool WifiManager::ensure_wifi_init()
         handlers_registered_ = true;
     }
 
-    wifi_init_config_t cfg = WIFI_INIT_CONFIG_DEFAULT();
-    err = esp_wifi_init(&cfg);
-    if (err != ESP_OK && err != ESP_ERR_WIFI_INIT_STATE) {
-        return wifi_call_ok(err, "esp_wifi_init");
+    // esp_wifi_stop() leaves the driver installed. Another esp_wifi_init returns
+    // ESP_ERR_INVALID_STATE and logs an error inside ESP-IDF, which used to abort
+    // the config AP after NTP or a previous AP session.
+    if (!wifi_driver_inited_) {
+        wifi_init_config_t cfg = WIFI_INIT_CONFIG_DEFAULT();
+        err = esp_wifi_init(&cfg);
+        if (err == ESP_ERR_INVALID_STATE) {
+            err = ESP_OK;
+        }
+        if (!wifi_call_ok(err, "esp_wifi_init")) {
+            return false;
+        }
+        wifi_driver_inited_ = true;
     }
 
     // Pairing credentials are ephemeral. Keeping them out of the Wi-Fi driver's

@@ -209,9 +209,9 @@ Pin assignments are defined in `src/system_controller.cpp` and `lib/drivers/powe
 
 | Peripheral | Pin Name | GPIO | Description |
 | :--- | :--- | :--- | :--- |
-| **I2C0** | SDA | GPIO 6 | PCA9685 (display), BQ25601, BQ27441 |
+| **I2C0** | SDA | GPIO 6 | PCA9685 (display), BQ25601, BQ27441. V092 also puts HUSB238 here |
 | | SCL | GPIO 5 | I2C0 clock (400 kHz) |
-| **I2C1** | SDA | GPIO 18 | DS3231 RTC, LTR-303 (display) |
+| **I2C1** | SDA | GPIO 18 | DS3231 RTC, LTR-303 (display). Current v091 rework firmware temporarily also talks to HUSB238 here |
 | | SCL | GPIO 17 | I2C1 clock (400 kHz) |
 | **UART** | TX | GPIO 42 | Audio TX → DFPlayer RX |
 | | RX | GPIO 41 | Audio RX ← DFPlayer TX |

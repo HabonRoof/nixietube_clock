@@ -113,6 +113,7 @@ private:
     uint8_t client_aid_count_;
     uint16_t last_sta_disconnect_reason_;
     bool handlers_registered_;
+    bool wifi_driver_inited_;
     esp_netif_t *ap_netif_;
     esp_netif_t *sta_netif_;
     esp_event_handler_instance_t ap_stop_handler_;

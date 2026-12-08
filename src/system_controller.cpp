@@ -146,7 +146,9 @@ HardwareHandles SystemController::init_hardware()
     ESP_LOGI(TAG, "Initializing Hardware...");
     HardwareHandles handles = {};
 
-    // 1. Initialize I2C buses (I2C0: main board, I2C1: display board — DS3231 + LTR-303)
+    // 1. Initialize I2C buses. I2C0: PCA9685, BQ25601, BQ27441.
+    //    I2C1: DS3231, LTR-303. The v091 rework temporarily puts HUSB238 here;
+    //    V092 moves it back to I2C0.
     init_i2c_master(kI2c0Port, kI2c0Sda, kI2c0Scl);
     init_i2c_master(kI2c1Port, kI2c1Sda, kI2c1Scl);
     handles.i2c0_port = kI2c0Port;

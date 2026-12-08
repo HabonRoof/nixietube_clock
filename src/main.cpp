@@ -56,7 +56,9 @@ extern "C" void app_main(void)
 
     static AudioDriver audio_driver(hw_handles.audio_uart_port);
     static GpioPowerSwitch power_switch_driver;
-    static Husb238 husb238(hw_handles.i2c0_port);
+    // Temporary v091 rework only: HUSB238 SDA/SCL are wired to I2C1.
+    // V092 puts HUSB238 back on I2C0 with BQ25601 and BQ27441.
+    static Husb238 husb238(hw_handles.i2c1_port);
     static Bq25601 charger_driver(hw_handles.i2c0_port);
 
     bool gasgauge_ready = false;

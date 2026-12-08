@@ -596,6 +596,9 @@ struct rtctool_args {
     struct arg_str *arg2;
     struct arg_str *arg3;
     struct arg_str *arg4;
+    struct arg_lit *alarm_enable;
+    struct arg_lit *alarm_disable;
+    struct arg_int *alarm_track;
     struct arg_end *end;
 };
 
@@ -693,51 +696,20 @@ static int rtctool_func(int argc, char **argv)
         settings.alarm_minute = minute;
         settings.alarm_second = second;
 
-        const char *opts[3] = {};
-        int opt_count = 0;
-        if (rtctool_args.arg2->count > 0) {
-            opts[opt_count++] = rtctool_args.arg2->sval[0];
-        }
-        if (rtctool_args.arg3->count > 0) {
-            opts[opt_count++] = rtctool_args.arg3->sval[0];
-        }
-        if (rtctool_args.arg4->count > 0) {
-            opts[opt_count++] = rtctool_args.arg4->sval[0];
-        }
-
-        bool enable_set = false;
-        bool disable_set = false;
-        for (int i = 0; i < opt_count; ++i) {
-            if (strcmp(opts[i], "--enable") == 0) {
-                enable_set = true;
-            } else if (strcmp(opts[i], "--disable") == 0) {
-                disable_set = true;
-            } else if (strcmp(opts[i], "--track") == 0) {
-                if (i + 1 >= opt_count) {
-                    printf("--track requires a value (%u..%u)\n", kDfPlayerMp3MinFile,
-                           kDfPlayerMp3MaxFile);
-                    return 1;
-                }
-                const int track = atoi(opts[++i]);
-                if (track < kDfPlayerMp3MinFile || track > kDfPlayerMp3MaxFile) {
-                    printf("Track must be %u..%u\n", kDfPlayerMp3MinFile, kDfPlayerMp3MaxFile);
-                    return 1;
-                }
-                settings.alarm_track = static_cast<uint16_t>(track);
-            } else {
-                printf("Unknown option: %s\n", opts[i]);
-                return 1;
-            }
-        }
-
-        if (disable_set && enable_set) {
+        if (rtctool_args.alarm_enable->count > 0 && rtctool_args.alarm_disable->count > 0) {
             printf("Use only one of --enable or --disable\n");
             return 1;
         }
-        if (disable_set) {
+        if (rtctool_args.alarm_track->count > 0) {
+            const int track = rtctool_args.alarm_track->ival[0];
+            if (track < kDfPlayerMp3MinFile || track > kDfPlayerMp3MaxFile) {
+                printf("Track must be %u..%u\n", kDfPlayerMp3MinFile, kDfPlayerMp3MaxFile);
+                return 1;
+            }
+            settings.alarm_track = static_cast<uint16_t>(track);
+        }
+        if (rtctool_args.alarm_disable->count > 0) {
             settings.alarm_enabled = false;
-        } else if (enable_set) {
-            settings.alarm_enabled = true;
         } else {
             settings.alarm_enabled = true;
         }
@@ -1179,8 +1151,12 @@ void CliDaemon::register_commands()
     uart_vfs_dev_port_set_rx_line_endings(UART_NUM_0, ESP_LINE_ENDINGS_CR);
     uart_vfs_dev_port_set_tx_line_endings(UART_NUM_0, ESP_LINE_ENDINGS_CRLF);
     
-    // Initialize linenoise
-    linenoiseSetMultiLine(1);
+    // Logs and the CLI share UART0. linenoise's smart mode asks the terminal
+    // for the cursor position (ESC[6n) and redraws with ESC[<n>C. PlatformIO's
+    // monitor never answers, so it consumes whatever is typed until the probe
+    // gives up. Dumb mode reads one line per Enter and does not emit those codes.
+    linenoiseSetMultiLine(0);
+    linenoiseSetDumbMode(1);
     linenoiseHistorySetMaxLen(100);
 
     // Register: set_nixie
@@ -1234,6 +1210,9 @@ void CliDaemon::register_commands()
     rtctool_args.arg2 = arg_str0(NULL, NULL, "<arg>", "Subcommand argument or option");
     rtctool_args.arg3 = arg_str0(NULL, NULL, "<opt>", "Subcommand option");
     rtctool_args.arg4 = arg_str0(NULL, NULL, "<opt>", "Subcommand option value");
+    rtctool_args.alarm_enable = arg_lit0(NULL, "enable", "enable the daily alarm");
+    rtctool_args.alarm_disable = arg_lit0(NULL, "disable", "disable the daily alarm");
+    rtctool_args.alarm_track = arg_int0(NULL, "track", "<n>", "alarm MP3 track");
     rtctool_args.end = arg_end(4);
     const esp_console_cmd_t rtctool_cmd = {
         .command = "rtctool",

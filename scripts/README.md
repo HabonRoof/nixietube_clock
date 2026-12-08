@@ -4,6 +4,7 @@
 
 - `generate_git_version.py`：由 PlatformIO 的兩個環境呼叫，產生目前 Git commit 的編譯巨集；需安裝 Git。
 - `test_cli.py`：透過序列埠發送指令的互動式硬體測試，需安裝 `pyserial`。測試步驟見 [CLI 測試說明](../test/test_cli/README.md)。
+- `uart_bringup.py`：v091 低壓上電裡可以靠 CLI 判斷的項目。`--simulate` 只使用 Python 標準庫回放板 A／板 B；實機加 `--port` 與 `--board`，需安裝 `pyserial`。不會送出 `enable_hv`。
 - `mock_web_ui.py`：沒有開發板時，在瀏覽器預覽設定頁。只使用 Python 標準庫。
 
 ## 沒有硬體時預覽設定頁
