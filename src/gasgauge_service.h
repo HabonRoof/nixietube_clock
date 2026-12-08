@@ -7,7 +7,7 @@
 class GasgaugeService
 {
 public:
-    static constexpr uint16_t kDefaultCapacityMah = 3600;
+    static constexpr uint16_t kDefaultCapacityMah = 1600;
 
     explicit GasgaugeService(IGasgaugeDriver &driver);
 

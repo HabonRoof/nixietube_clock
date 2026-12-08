@@ -35,6 +35,9 @@ static constexpr uint8_t kVacOvpCode14V = 0x03;
 static constexpr uint16_t kVacOvpFor12vContractMv = 14000;
 static constexpr uint16_t kVacOvpMvByCode[] = {5500, 6500, 10500, 14000};
 
+// 0.5C of a 1600mAh cell. REG02 ICHG is 60mA per step, so 800mA programs as 780mA.
+static constexpr uint16_t kBootChargeCurrentMa = 800;
+
 Bq25601::Bq25601(i2c_port_t port, uint8_t address)
     : port_(port),
       dev_(i2c_bus_add_device(port, address))
@@ -56,9 +59,10 @@ bool Bq25601::init()
         return false;
     }
 
-    // 1) Set charge current to 1.6A
-    if (!set_charge_current_ma(1600)) {
-        ESP_LOGE(TAG, "Failed to set charge current to 1.6A");
+    // 1) Set charge current to 0.5C (800mA, programmed as 780mA).
+    if (!set_charge_current_ma(kBootChargeCurrentMa)) {
+        ESP_LOGE(TAG, "Failed to set charge current to %umA",
+                 static_cast<unsigned>(kBootChargeCurrentMa));
         return false;
     }
 
@@ -76,7 +80,9 @@ bool Bq25601::init()
         return false;
     }
 
-    ESP_LOGI(TAG, "Init done: Ichg=1.6A, VACOVP=14V confirmed, charging default");
+    ESP_LOGI(TAG, "Init done: Ichg=%umA (0.5C, REG02 programs %umA), VACOVP=14V confirmed, charging default",
+             static_cast<unsigned>(kBootChargeCurrentMa),
+             static_cast<unsigned>(kBootChargeCurrentMa / 60) * 60);
     return true;
 }
 
