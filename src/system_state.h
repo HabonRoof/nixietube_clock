@@ -7,7 +7,7 @@
 
 // Bump whenever the layout/meaning of ClockSettings changes. NVS load uses
 // this to migrate (rather than discard) older persisted blobs.
-constexpr uint16_t kSettingsVersion = 11;
+constexpr uint16_t kSettingsVersion = 12;
 constexpr uint8_t kBacklightProfileCount = 4;
 
 struct BacklightProfile {

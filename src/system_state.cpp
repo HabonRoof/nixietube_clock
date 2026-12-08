@@ -168,7 +168,7 @@ ClockSettings SystemState::defaults()
         .profiles = {},
         .active_profile_index = 0,
         .hibernation = {},
-        .auto_brightness_enabled = true,
+        .auto_brightness_enabled = false,
     };
     init_profiles_from_backlight(&settings);
     init_default_hibernation(&settings);
@@ -271,8 +271,8 @@ bool SystemState::load()
         settings.volume = 15;
         needs_save = true;
     }
-    if (stored_version < 11) {
-        settings.auto_brightness_enabled = true;
+    if (stored_version < 12) {
+        settings.auto_brightness_enabled = false;
         needs_save = true;
     }
     settings.version = kSettingsVersion;
