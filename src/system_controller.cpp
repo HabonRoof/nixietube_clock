@@ -875,23 +875,25 @@ void SystemController::note_user_activity()
 
 void SystemController::enter_standby()
 {
-    ClockSettings settings;
-    system_state_.get_settings(&settings);
-    const BacklightProfile &profile =
-        settings.profiles[settings.active_profile_index % kBacklightProfileCount];
-
-    DisplayMessage dmsg = {};
-    dmsg.command = DisplayCmd::SET_BACKLIGHT_BRIGHTNESS;
-    dmsg.data.brightness = scale_standby_brightness(profile.backlight_brightness);
-    xQueueSend(display_daemon_.get_queue(), &dmsg, 0);
-
-    dmsg.command = DisplayCmd::SET_NIXIE_BRIGHTNESS;
-    dmsg.data.brightness = scale_standby_brightness(profile.nixie_brightness);
-    xQueueSend(display_daemon_.get_queue(), &dmsg, 0);
+    // Discharge-threshold test: leave profile brightness unchanged.
+    // ClockSettings settings;
+    // system_state_.get_settings(&settings);
+    // const BacklightProfile &profile =
+    //     settings.profiles[settings.active_profile_index % kBacklightProfileCount];
+    //
+    // DisplayMessage dmsg = {};
+    // dmsg.command = DisplayCmd::SET_BACKLIGHT_BRIGHTNESS;
+    // dmsg.data.brightness = scale_standby_brightness(profile.backlight_brightness);
+    // xQueueSend(display_daemon_.get_queue(), &dmsg, 0);
+    //
+    // dmsg.command = DisplayCmd::SET_NIXIE_BRIGHTNESS;
+    // dmsg.data.brightness = scale_standby_brightness(profile.nixie_brightness);
+    // xQueueSend(display_daemon_.get_queue(), &dmsg, 0);
 
     standby_active_ = true;
-    ESP_LOGI(TAG, "Standby: dimmed to %u%% of profile",
-             static_cast<unsigned>(standby_brightness_factor * 100.0f + 0.5f));
+    // ESP_LOGI(TAG, "Standby: dimmed to %u%% of profile",
+    //          static_cast<unsigned>(standby_brightness_factor * 100.0f + 0.5f));
+    ESP_LOGI(TAG, "Standby: 25%% dim disabled for discharge test");
 }
 
 void SystemController::exit_standby()
