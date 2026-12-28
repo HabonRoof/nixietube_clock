@@ -11,9 +11,9 @@ namespace
 {
 constexpr const char *kTag = "DisplayBoard";
 
-// GPIO19 on ESP32-S3 is ADC2 channel 8.
-constexpr adc_unit_t kDisplayTypeAdcUnit = ADC_UNIT_2;
-constexpr adc_channel_t kDisplayTypeAdcChannel = ADC_CHANNEL_8;
+// GPIO8 on ESP32-S3 is ADC1 channel 7.
+constexpr adc_unit_t kDisplayTypeAdcUnit = ADC_UNIT_1;
+constexpr adc_channel_t kDisplayTypeAdcChannel = ADC_CHANNEL_7;
 
 // Thresholds sit midway between the three strap voltages (0 V, 1.65 V, 3.3 V).
 constexpr int kThresholdLowMv = 825;
@@ -152,7 +152,7 @@ void init_display_type_adc()
     g_display_board_type = classify_display_type_mv(voltage_mv);
 
     ESP_LOGI(kTag,
-             "Display board type: %s (GPIO19 %d mV)",
+             "Display board type: %s (GPIO8 %d mV)",
              display_board_type_name(g_display_board_type),
              voltage_mv);
 }

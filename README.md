@@ -1,6 +1,6 @@
 # Nixie Clock Firmware
 
-Open-source ESP-IDF firmware for a multiplexed Nixie clock powered by an ESP32-S3. Hardware display boards include IN-4 and IN-18 variants; at boot the firmware senses `DISPLAY_TYPE` (GPIO 19) and selects an IN-4 (6) or IN-14 (6/8) drive profile. RGB backlighting, audio playback, battery management, and a built-in web configuration UI are included.
+Open-source ESP-IDF firmware for a multiplexed Nixie clock powered by an ESP32-S3. Hardware display boards include IN-4 and IN-18 variants; at boot the firmware senses `DISPLAY_TYPE` (GPIO 8) and selects an IN-4 (6) or IN-14 (6/8) drive profile. RGB backlighting, audio playback, battery management, and a built-in web configuration UI are included.
 
 Whether you want to hack on display effects, add CLI tools, improve the web UI, or bring up new hardware, this guide will get you building with [PlatformIO](https://platformio.org/) quickly.
 
@@ -216,12 +216,13 @@ Pin assignments are defined in `src/system_controller.cpp` and `lib/drivers/powe
 | **UART** | TX | GPIO 42 | Audio TX → DFPlayer RX |
 | | RX | GPIO 41 | Audio RX ← DFPlayer TX |
 | **GPIO** | RTC_INT | GPIO 2 | DS3231 interrupt (active low) |
-| | BTN_0 | GPIO 8 | Alarm stop / pomodoro start / divergence re-trigger |
+| | BTN_0 | GPIO 21 | Alarm stop / pomodoro start / divergence re-trigger |
 | | BTN_1 | GPIO 12 | Display mode cycle |
 | | BTN_2 | GPIO 13 | Backlight profile cycle |
 | | PCA_OE | GPIO 4 | PCA9685 output enable (active low) |
 | | ANODE_A0–A2 | GPIO 9–11 | 74HC238 anode mux address lines |
-| | DISPLAY_TYPE | GPIO 19 | Analog strap for display-board type (ADC2 CH8) |
+| | DISPLAY_TYPE | GPIO 8 | Analog strap for display-board type (ADC1 CH7) |
+| | BAT_LOW | GPIO 14 | BQ27441 GPOUT (open drain, pulled up to 3.3 V) |
 | | HV_PWR | GPIO 15 | HV power rail enable (via `GpioPowerSwitch`) |
 | | DF_PWR | GPIO 16 | DFPlayer power rail enable (via `GpioPowerSwitch`) |
 | **RMT** | LED_DATA | GPIO 7 | WS2812 LED data line |

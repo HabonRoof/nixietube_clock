@@ -179,7 +179,7 @@ HardwareHandles SystemController::init_hardware()
     ESP_ERROR_CHECK(gpio_config(&io_conf));
     ESP_LOGI(TAG, "RTC Interrupt Pin Initialized");
 
-    // 4. Read upper display board type (GPIO19 / DISPLAY_TYPE) before MUX / PCA9685 init.
+    // 4. Read upper display board type (GPIO8 / DISPLAY_TYPE) before MUX / PCA9685 init.
     init_display_type_adc();
     handles.display_board_type = get_display_board_type();
     ESP_LOGI(TAG, "Display Board Type: %s", display_board_type_name(handles.display_board_type));

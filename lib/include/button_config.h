@@ -7,7 +7,7 @@
 // BTN_1: display mode cycle
 // BTN_2: short press backlight profile cycle; long press BTN_1+BTN_2 (3 s) WiFi config AP
 constexpr gpio_num_t kButtonPins[] = {
-    GPIO_NUM_8,
+    GPIO_NUM_21,
     GPIO_NUM_12,
     GPIO_NUM_13,
 };

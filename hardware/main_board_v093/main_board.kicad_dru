@@ -1,0 +1,23 @@
+(version 1)
+
+# Keep low-voltage pours away from high-voltage copper on the outer layers.
+(rule "HV to pour"
+  (layer outer)
+  (condition "A.hasNetclass('HV') && B.Type == 'Zone' && !B.hasNetclass('HV')")
+  (constraint clearance (min 0.8mm)))
+
+(rule "HV mux to pour"
+  (layer outer)
+  (condition "A.hasNetclass('HV_MUX') && B.Type == 'Zone' && !B.hasNetclass('HV')")
+  (constraint clearance (min 0.5mm)))
+
+(rule "HV inner plane"
+  (layer inner)
+  (condition "(A.hasNetclass('HV') || A.hasNetclass('HV_MUX')) && B.Type == 'Zone' && B.NetName == 'GND'")
+  (constraint clearance (min 0.4mm)))
+
+# Boost converter high-voltage area.
+(rule "HV boost area"
+  (layer outer)
+  (condition "A.hasNetclass('HV') && A.intersectsArea('HV_BOOST') && B.intersectsArea('HV_BOOST') && !B.hasNetclass('HV') && !B.hasNetclass('HV_MUX')")
+  (constraint clearance (min 0.8mm)))
