@@ -406,7 +406,7 @@
 		(layer "F.Cu")
 		(uuid "03d8d75f-4053-4be1-8f50-e7f7bdb35a45")
 		(at 242.838834 142.161166 -45)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D40"
 			(at 0 -2.000001 315)
@@ -419,7 +419,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 315)
 			(layer "F.Fab")
 			(uuid "a13caa11-de53-444c-b7c1-766dd7438684")
@@ -430,7 +430,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -456,7 +456,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -993,7 +993,7 @@
 		(layer "F.Cu")
 		(uuid "072732ae-33fd-4977-aa62-80024b7d2b28")
 		(at 261.161166 142.161166 -135)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D42"
 			(at -0.176777 1.818913 225)
@@ -1006,7 +1006,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 225)
 			(layer "F.Fab")
 			(uuid "853802f0-a6a5-4f98-b899-2af536e1d6ac")
@@ -1017,7 +1017,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 225)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1043,7 +1043,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 225)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1289,7 +1289,7 @@
 		(layer "F.Cu")
 		(uuid "0e9cbb3a-5418-46ba-845d-749f8fd478f4")
 		(at 117.161166 142.161166 -135)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D10"
 			(at -0.141421 2.066401 225)
@@ -1302,7 +1302,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 225)
 			(layer "F.Fab")
 			(uuid "47d82ef9-26d3-4385-a039-dd7019a48208")
@@ -1313,7 +1313,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 225)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1339,7 +1339,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 225)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1585,7 +1585,7 @@
 		(layer "F.Cu")
 		(uuid "150cdc6c-9ea3-42b5-a67f-4bd984c3bc53")
 		(at 278.838834 159.838834 45)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D46"
 			(at 0 1.99569 45)
@@ -1598,7 +1598,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 45)
 			(layer "F.Fab")
 			(uuid "3df0da9f-c47d-473f-bee7-23843a846779")
@@ -1609,7 +1609,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 45)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1635,7 +1635,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 45)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1881,7 +1881,7 @@
 		(layer "F.Cu")
 		(uuid "18265d4f-4bf1-49c1-b22f-62c6d62af8b8")
 		(at 149.5 151 90)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D19"
 			(at 0 -2 90)
@@ -1894,7 +1894,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 90)
 			(layer "F.Fab")
 			(uuid "ea42af9e-a455-47cf-8f2e-dd1f31171b06")
@@ -1905,7 +1905,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1931,7 +1931,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2175,7 +2175,7 @@
 		(layer "F.Cu")
 		(uuid "19bee32b-4d16-41b0-94b7-3e0c38581cf8")
 		(at 278.838834 142.161166 -45)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D48"
 			(at 0 -2.000001 315)
@@ -2188,7 +2188,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 315)
 			(layer "F.Fab")
 			(uuid "e1b7fb32-0aca-4fd5-86c4-4341d518d862")
@@ -2199,7 +2199,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2225,7 +2225,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2471,7 +2471,7 @@
 		(layer "F.Cu")
 		(uuid "1cb8b884-f79e-4a33-ab74-1e580da6267c")
 		(at 113.5 151 90)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D11"
 			(at 0 -2 90)
@@ -2484,7 +2484,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 90)
 			(layer "F.Fab")
 			(uuid "11c25a34-c7cd-4007-a1ef-4de0d217a490")
@@ -2495,7 +2495,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2521,7 +2521,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2765,7 +2765,7 @@
 		(layer "F.Cu")
 		(uuid "1cbd8090-eaa9-4dfd-b3d2-e6f2e8dd7bd7")
 		(at 225.161166 159.838834 135)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D36"
 			(at 0 -2.000001 135)
@@ -2778,7 +2778,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 135)
 			(layer "F.Fab")
 			(uuid "20a1d3d7-d3cc-4c84-8b9d-2983b16bb1da")
@@ -2789,7 +2789,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 135)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2815,7 +2815,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 135)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3061,7 +3061,7 @@
 		(layer "F.Cu")
 		(uuid "1d120430-c333-43ad-bebc-0190b2d89b67")
 		(at 246.5 151 -90)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D39"
 			(at 0 -2.000001 270)
@@ -3074,7 +3074,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 270)
 			(layer "F.Fab")
 			(uuid "7172e63d-0223-4642-a208-25a6c8a3f4b2")
@@ -3085,7 +3085,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3111,7 +3111,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3357,7 +3357,7 @@
 		(layer "F.Cu")
 		(uuid "1eae1d0d-5e49-453b-8881-77a0c1f95a86")
 		(at 210.5 151 -90)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D31"
 			(at 0 -2.000001 270)
@@ -3370,7 +3370,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 270)
 			(layer "F.Fab")
 			(uuid "d8dae88e-af58-4ecd-bf84-0328c20e9738")
@@ -3381,7 +3381,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3407,7 +3407,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3754,7 +3754,7 @@
 		(layer "F.Cu")
 		(uuid "220e8308-f939-4c65-a684-6161e148a09c")
 		(at 234 163.5)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D37"
 			(at 0 2.1 0)
@@ -3767,7 +3767,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 0)
 			(layer "F.Fab")
 			(uuid "8651fefa-c863-447b-91ee-9286d0ac91d9")
@@ -3778,7 +3778,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3804,7 +3804,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4050,7 +4050,7 @@
 		(layer "F.Cu")
 		(uuid "30f2e4c2-3613-47e0-a7de-0682976c8e35")
 		(at 162 163.5)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D21"
 			(at 0 2.1 0)
@@ -4063,7 +4063,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 0)
 			(layer "F.Fab")
 			(uuid "dede723a-cd48-4b78-8c9f-4c2d329679fc")
@@ -4074,7 +4074,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4100,7 +4100,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4344,7 +4344,7 @@
 		(layer "F.Cu")
 		(uuid "377a5218-35fc-437c-95cd-c3572a6246db")
 		(at 282.5 151 -90)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D47"
 			(at 0 -2 270)
@@ -4357,7 +4357,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 270)
 			(layer "F.Fab")
 			(uuid "c6af9364-ceca-4444-a93b-1eab2ee8fe50")
@@ -4368,7 +4368,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4394,7 +4394,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4638,7 +4638,7 @@
 		(layer "F.Cu")
 		(uuid "384e56e9-3518-41eb-82ee-e016f648089a")
 		(at 102.5 151 -90)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D7"
 			(at 0 -2 270)
@@ -4651,7 +4651,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 270)
 			(layer "F.Fab")
 			(uuid "66b5e42c-270a-4c80-b726-dd5bb54fb476")
@@ -4662,7 +4662,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4688,7 +4688,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4932,7 +4932,7 @@
 		(layer "F.Cu")
 		(uuid "3c925d9e-01c5-492d-9803-45ba01f8bfaf")
 		(at 198 138.5 180)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D25"
 			(at 0 2.1 180)
@@ -4945,7 +4945,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 180)
 			(layer "F.Fab")
 			(uuid "1fffc970-9901-4d11-b670-08b79fdae14b")
@@ -4956,7 +4956,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4982,7 +4982,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5327,7 +5327,7 @@
 		(layer "F.Cu")
 		(uuid "420c2ce1-f538-47b0-a4f3-68bd5c1678ed")
 		(at 234 138.5 180)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D33"
 			(at 0 2.1 180)
@@ -5340,7 +5340,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 180)
 			(layer "F.Fab")
 			(uuid "e6917b68-129f-41ca-8bb5-2ff3154f0953")
@@ -5351,7 +5351,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5377,7 +5377,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6013,7 +6013,7 @@
 		(layer "F.Cu")
 		(uuid "54a8999a-eb81-49c3-aa44-22f330f1917d")
 		(at 170.838834 142.161166 -45)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D24"
 			(at 0 -2.000001 315)
@@ -6026,7 +6026,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 315)
 			(layer "F.Fab")
 			(uuid "e7890f25-6d29-4188-81ea-24965f3a45f8")
@@ -6037,7 +6037,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6063,7 +6063,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6309,7 +6309,7 @@
 		(layer "F.Cu")
 		(uuid "567b0c1d-1e95-46f4-a08a-631296ce0e64")
 		(at 153.161166 142.161166 -135)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D18"
 			(at 0 1.99569 225)
@@ -6322,7 +6322,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 225)
 			(layer "F.Fab")
 			(uuid "e023d0fc-7fcd-4dd3-a777-9e312d0ec672")
@@ -6333,7 +6333,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 225)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6359,7 +6359,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 225)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6605,7 +6605,7 @@
 		(layer "F.Cu")
 		(uuid "56cb4cc7-b582-486d-9a63-6d1b7c35cbf1")
 		(at 117.161166 159.838834 135)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D12"
 			(at 0 -2.000001 135)
@@ -6618,7 +6618,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 135)
 			(layer "F.Fab")
 			(uuid "9b0d8b91-14eb-4a5a-82ca-30f50d5fe3cf")
@@ -6629,7 +6629,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 135)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6655,7 +6655,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 135)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6901,7 +6901,7 @@
 		(layer "F.Cu")
 		(uuid "578087a4-5aed-4bd0-a076-c9b7c1043d08")
 		(at 81.161166 142.161166 -135)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D2"
 			(at -0.141421 2.066401 45)
@@ -6914,7 +6914,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 45)
 			(layer "F.Fab")
 			(uuid "96ffaceb-b9b9-45dc-8d1a-9ed970005831")
@@ -6925,7 +6925,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 225)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6951,7 +6951,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 225)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7779,7 +7779,7 @@
 		(layer "F.Cu")
 		(uuid "6a6dd267-0060-4b31-acc8-f961c0acccfe")
 		(at 162 138.5 180)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D17"
 			(at 0 2.1 180)
@@ -7792,7 +7792,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 180)
 			(layer "F.Fab")
 			(uuid "9767e505-a159-4142-952f-4aaae73bffea")
@@ -7803,7 +7803,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7829,7 +7829,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8364,7 +8364,7 @@
 		(layer "F.Cu")
 		(uuid "78900550-5111-4d46-9943-336af2f12708")
 		(at 90 138.5 180)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D1"
 			(at 0 2.1 0)
@@ -8377,7 +8377,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 0)
 			(layer "F.Fab")
 			(uuid "aea81175-3e94-42e6-81b4-476d6229ffef")
@@ -8388,7 +8388,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8414,7 +8414,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8658,7 +8658,7 @@
 		(layer "F.Cu")
 		(uuid "7a0421f0-47bd-442a-8a32-b15ce4180d34")
 		(at 153.161166 159.838834 135)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D20"
 			(at 0 -2.000001 135)
@@ -8671,7 +8671,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 135)
 			(layer "F.Fab")
 			(uuid "6ab7f2f6-0e5b-4fa5-94e2-7449e7ba5063")
@@ -8682,7 +8682,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 135)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8708,7 +8708,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 135)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8954,7 +8954,7 @@
 		(layer "F.Cu")
 		(uuid "7a60317a-653c-4780-8f94-49f5348adb79")
 		(at 225.161166 142.161166 -135)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D34"
 			(at 0 1.99569 225)
@@ -8967,7 +8967,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 225)
 			(layer "F.Fab")
 			(uuid "28fa0439-46ac-4c33-9ab1-b8e1ecebd0bc")
@@ -8978,7 +8978,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 225)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9004,7 +9004,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 225)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9250,7 +9250,7 @@
 		(layer "F.Cu")
 		(uuid "7b36f7c6-9d81-48ba-b020-a3ea2c949526")
 		(at 185.5 151 90)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D27"
 			(at 0 -2 90)
@@ -9263,7 +9263,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 90)
 			(layer "F.Fab")
 			(uuid "fcf3553a-ae67-4046-9883-cfc3783b26c3")
@@ -9274,7 +9274,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9300,7 +9300,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9592,7 +9592,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C5199872"
+		(property "LCSC PN" "C15849"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9698,7 +9698,7 @@
 		(layer "F.Cu")
 		(uuid "89e85aa2-cdcb-4649-ac24-ceb83b24b954")
 		(at 261.161166 159.838834 135)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D44"
 			(at 0 -2.000001 135)
@@ -9711,7 +9711,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 135)
 			(layer "F.Fab")
 			(uuid "c21cd433-6eee-4f98-ba80-d86a0bc061de")
@@ -9722,7 +9722,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 135)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9748,7 +9748,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 135)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9994,7 +9994,7 @@
 		(layer "F.Cu")
 		(uuid "8c24424f-a217-4373-9fa6-835ead1fb1b3")
 		(at 170.838834 159.838834 45)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D22"
 			(at 0 1.99569 45)
@@ -10007,7 +10007,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 45)
 			(layer "F.Fab")
 			(uuid "48f28596-cd33-4108-91a6-98ec5b7b5dae")
@@ -10018,7 +10018,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 45)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10044,7 +10044,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 45)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10290,7 +10290,7 @@
 		(layer "F.Cu")
 		(uuid "950d77fd-d7ed-4256-a41d-20827cbc41b0")
 		(at 221.5 151 90)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D35"
 			(at 0 -2 90)
@@ -10303,7 +10303,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 90)
 			(layer "F.Fab")
 			(uuid "ebd66335-921c-4689-a2f9-42ee7f57037e")
@@ -10314,7 +10314,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10340,7 +10340,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10584,7 +10584,7 @@
 		(layer "F.Cu")
 		(uuid "97f9d404-d58e-4f81-aacb-cf33bff18c4e")
 		(at 90 163.5)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D5"
 			(at 0 2.1 0)
@@ -10597,7 +10597,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 0)
 			(layer "F.Fab")
 			(uuid "0c6e08c7-0a00-4c43-af75-0a2f3df85e24")
@@ -10608,7 +10608,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10634,7 +10634,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10880,7 +10880,7 @@
 		(layer "F.Cu")
 		(uuid "9eb7af32-a35e-4740-8c5b-5f01338c91b4")
 		(at 126 138.5 180)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D9"
 			(at 0 2.1 180)
@@ -10893,7 +10893,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 180)
 			(layer "F.Fab")
 			(uuid "71b4406e-db3d-43b7-a1c0-1a73b6197986")
@@ -10904,7 +10904,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10930,7 +10930,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11174,7 +11174,7 @@
 		(layer "F.Cu")
 		(uuid "a8dc5bb3-7b95-462b-9411-56e9693bb318")
 		(at 81.161166 159.838834 135)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D4"
 			(at 0 -2.000001 135)
@@ -11187,7 +11187,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 135)
 			(layer "F.Fab")
 			(uuid "b7718fa9-0add-458f-80a9-571aadcc2a8f")
@@ -11198,7 +11198,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 135)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11224,7 +11224,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 135)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11470,7 +11470,7 @@
 		(layer "F.Cu")
 		(uuid "ab0eb5e6-de0d-4d86-b451-3cb6d98bece7")
 		(at 206.838834 159.838834 45)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D30"
 			(at 0 1.99569 45)
@@ -11483,7 +11483,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 45)
 			(layer "F.Fab")
 			(uuid "31c15a8c-9875-4b25-abd7-01cc222ee885")
@@ -11494,7 +11494,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 45)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11520,7 +11520,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 45)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11766,7 +11766,7 @@
 		(layer "F.Cu")
 		(uuid "b0232c3b-0269-4175-8a65-b8db12882d81")
 		(at 242.838834 159.838834 45)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D38"
 			(at 0 1.99569 45)
@@ -11779,7 +11779,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 45)
 			(layer "F.Fab")
 			(uuid "ed9363f9-0c61-419b-9d15-b4471227bc6e")
@@ -11790,7 +11790,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 45)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11816,7 +11816,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 45)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12062,7 +12062,7 @@
 		(layer "F.Cu")
 		(uuid "b0929ba0-401c-4234-b7f5-041af607ac54")
 		(at 98.838834 159.838834 45)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D6"
 			(at 0 1.99569 225)
@@ -12075,7 +12075,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 225)
 			(layer "F.Fab")
 			(uuid "4206f424-9215-4b80-8391-d9c5327fe133")
@@ -12086,7 +12086,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 45)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12112,7 +12112,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 45)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12358,7 +12358,7 @@
 		(layer "F.Cu")
 		(uuid "b22de61a-f846-4457-a73f-ba4ec655448e")
 		(at 98.838834 142.161166 -45)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D8"
 			(at 0 -2.000001 315)
@@ -12371,7 +12371,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 315)
 			(layer "F.Fab")
 			(uuid "0881ab8e-5809-4629-8838-c23ff7d9f27b")
@@ -12382,7 +12382,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12408,7 +12408,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12654,7 +12654,7 @@
 		(layer "F.Cu")
 		(uuid "b48421a6-7318-4426-82ac-a9e786ccd3f2")
 		(at 134.838834 142.161166 -45)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D16"
 			(at 0 -2.000001 315)
@@ -12667,7 +12667,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 315)
 			(layer "F.Fab")
 			(uuid "dd56607b-47b8-49e7-9648-d5ba4adfa550")
@@ -12678,7 +12678,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12704,7 +12704,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12950,7 +12950,7 @@
 		(layer "F.Cu")
 		(uuid "b72aa1d9-88e8-4228-ba3f-c29ee58cc75a")
 		(at 257.5 151 90)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D43"
 			(at 0 -2 90)
@@ -12963,7 +12963,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 90)
 			(layer "F.Fab")
 			(uuid "4dfb7af0-f43e-4c41-8562-bf679814fbee")
@@ -12974,7 +12974,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13000,7 +13000,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13636,7 +13636,7 @@
 		(layer "F.Cu")
 		(uuid "c8881aca-6aec-4394-bcbe-2ec8de95f6e7")
 		(at 270 138.5 180)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D41"
 			(at 0 2.1 180)
@@ -13649,7 +13649,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 180)
 			(layer "F.Fab")
 			(uuid "3103aa1c-cdd7-453c-bc39-cee37e1a4aed")
@@ -13660,7 +13660,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13686,7 +13686,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13930,7 +13930,7 @@
 		(layer "F.Cu")
 		(uuid "c951a492-77d6-4052-abcb-901315d60c3d")
 		(at 174.5 151 -90)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D23"
 			(at 0 -2 270)
@@ -13943,7 +13943,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 270)
 			(layer "F.Fab")
 			(uuid "29fb640d-e207-4fdf-be91-37d4e2e4fb53")
@@ -13954,7 +13954,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13980,7 +13980,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14434,7 +14434,7 @@
 		(layer "F.Cu")
 		(uuid "d11975f1-2fce-4d4d-878e-e68b8a6790a5")
 		(at 206.838834 142.161166 -45)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D32"
 			(at 0 -2.000001 315)
@@ -14447,7 +14447,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 315)
 			(layer "F.Fab")
 			(uuid "925d25b7-e8ca-4348-a10d-60af043aa83e")
@@ -14458,7 +14458,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14484,7 +14484,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14781,6 +14781,13 @@
 			)
 		)
 		(property ki_fp_filters "Lite*On*LTR*303ALS*01*")
+		(property "LCSC PN" "C364577"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b3c78cd9-b1d4-40be-a5c1-64419380efc8")
+			(effects (font (size 1 1) (thickness 0.15)))
+		)
 		(path "/560578b7-bdcb-4d01-a8f4-0d1a7b59a4e4")
 		(sheetname "/")
 		(sheetfile "display_board_in4.kicad_sch")
@@ -14995,7 +15002,7 @@
 		(layer "F.Cu")
 		(uuid "dc386f8b-ddbd-40bc-aeea-1843b21b8bad")
 		(at 198 163.5)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D29"
 			(at 0 2.1 0)
@@ -15008,7 +15015,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 0)
 			(layer "F.Fab")
 			(uuid "2a49dcc1-b40f-448b-b387-0028ccf81255")
@@ -15019,7 +15026,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15045,7 +15052,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15291,7 +15298,7 @@
 		(layer "F.Cu")
 		(uuid "e0059c43-28a1-4d66-88ee-e17fbe7cdeed")
 		(at 77.5 151 90)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D3"
 			(at 0 -2 270)
@@ -15304,7 +15311,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 270)
 			(layer "F.Fab")
 			(uuid "811e9ba8-2cb5-4385-affa-9436e23ab722")
@@ -15315,7 +15322,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15341,7 +15348,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15585,7 +15592,7 @@
 		(layer "F.Cu")
 		(uuid "ebaa623e-9d48-4bda-b6fe-52246024ff6e")
 		(at 189.161166 142.161166 -135)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D26"
 			(at 0 2.207822 225)
@@ -15598,7 +15605,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 225)
 			(layer "F.Fab")
 			(uuid "aa3929c5-7587-45d0-a5de-1e766adbb249")
@@ -15609,7 +15616,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 225)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15635,7 +15642,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 225)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15881,7 +15888,7 @@
 		(layer "F.Cu")
 		(uuid "ee94e8f8-5ce5-4ae9-b1d4-36b01e5416ad")
 		(at 270 163.5)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D45"
 			(at 0 2.3 0)
@@ -15894,7 +15901,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 0)
 			(layer "F.Fab")
 			(uuid "8cc6374b-c1ab-41f4-9c4f-1c63449e2a5d")
@@ -15905,7 +15912,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15931,7 +15938,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16177,7 +16184,7 @@
 		(layer "F.Cu")
 		(uuid "f17c2222-f3a3-469a-b1e4-1dc28c0d9b8e")
 		(at 189.161166 159.838834 135)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D28"
 			(at 0 -2.000001 135)
@@ -16190,7 +16197,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 135)
 			(layer "F.Fab")
 			(uuid "aedb0e5d-087b-43b3-a91d-fe632d219b25")
@@ -16201,7 +16208,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 135)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16227,7 +16234,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 135)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16473,7 +16480,7 @@
 		(layer "F.Cu")
 		(uuid "f7f44d5a-5d62-406b-a070-a361c7b517f2")
 		(at 138.5 151 -90)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D15"
 			(at 0 -2 270)
@@ -16486,7 +16493,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 270)
 			(layer "F.Fab")
 			(uuid "6667e0cd-64a5-40cf-8e18-09006d4157d9")
@@ -16497,7 +16504,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16523,7 +16530,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16767,7 +16774,7 @@
 		(layer "F.Cu")
 		(uuid "fb369b2f-0e3d-44d0-ab8f-4c37e0b0438f")
 		(at 126 163.5)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D13"
 			(at 0 2.3 0)
@@ -16780,7 +16787,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 0)
 			(layer "F.Fab")
 			(uuid "5f67c1c9-9ed9-4fa9-93dd-592fdea66886")
@@ -16791,7 +16798,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16817,7 +16824,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17061,7 +17068,7 @@
 		(layer "F.Cu")
 		(uuid "fd2f8116-6ff4-48d1-ae02-2e70ad21b4b5")
 		(at 134.838834 159.838834 45)
-		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+		(descr "2.0mm x 2.0mm Addressable RGB LED NeoPixel Nano, 12 mA, https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434")
 		(tags "LED RGB NeoPixel Nano PLCC-4 2020")
 		(property "Reference" "D14"
 			(at 0.176777 2.172467 45)
@@ -17074,7 +17081,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 0 2.2 45)
 			(layer "F.Fab")
 			(uuid "69cd6a2f-cf43-4404-a064-fc5e864354d6")
@@ -17085,7 +17092,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 0 0 45)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17111,7 +17118,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 0 0 45)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21543,7 +21550,7 @@
 		(locked yes)
 		(layer "B.Cu")
 		(uuid "1eaedd2f-1efb-4327-ada0-e8af690a5a0c")
-		(at 216 136 -90)
+		(at 216.25 136 -90)
 		(descr "surface-mounted straight socket strip, 2x05, 2.00mm pitch, double cols (from Kicad 4.0.7), script generated")
 		(tags "Surface mounted socket strip SMD 2x05 2.00mm double row")
 		(property "Reference" "J3"
@@ -21614,7 +21621,7 @@
 		(path "/6f98a182-8c60-41b7-a2c9-797a06020bed")
 		(sheetname "/")
 		(sheetfile "display_board_in4.kicad_sch")
-		(attr smd)
+		(attr smd exclude_from_bom)
 		(fp_line
 			(start -2.06 5.06)
 			(end 2.06 5.06)
@@ -30636,6 +30643,13 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "LCSC PN" "C21189"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9ce3d611-7c5f-42e8-a278-cb6c4cd7cfab")
+			(effects (font (size 1 1) (thickness 0.15)))
+		)
 		(path "/fb64dcc4-1cff-4251-8b5a-b0f70862c5e9")
 		(sheetname "/")
 		(sheetfile "display_board_in4.kicad_sch")
@@ -32851,7 +32865,7 @@
 		(path "/845a31dc-4450-452f-946b-d9732c1dc5dd")
 		(sheetname "/")
 		(sheetfile "display_board_in4.kicad_sch")
-		(attr smd exclude_from_bom dnp)
+		(attr smd)
 		(fp_line
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
@@ -40210,7 +40224,7 @@
 		(locked yes)
 		(layer "B.Cu")
 		(uuid "8a441b79-13af-4918-9d6b-70cc8bd318d5")
-		(at 145 167)
+		(at 145.25 167)
 		(descr "surface-mounted straight socket strip, 2x05, 2.00mm pitch, double cols (from Kicad 4.0.7), script generated")
 		(tags "Surface mounted socket strip SMD 2x05 2.00mm double row")
 		(property "Reference" "J1"
@@ -40281,7 +40295,7 @@
 		(path "/3ca172e6-5267-49cc-a844-8791888f0863")
 		(sheetname "/")
 		(sheetfile "display_board_in4.kicad_sch")
-		(attr smd)
+		(attr smd exclude_from_bom)
 		(fp_line
 			(start -2.06 -5.06)
 			(end 2.06 -5.06)
@@ -47503,7 +47517,7 @@
 		(path "/cc6d7522-5622-48b8-981d-b795e9975c4b")
 		(sheetname "/")
 		(sheetfile "display_board_in4.kicad_sch")
-		(attr smd exclude_from_bom dnp)
+		(attr smd)
 		(fp_line
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
@@ -54040,7 +54054,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R35"
-			(at 0 1.43 0)
+			(at 0 -1.43 0)
 			(layer "B.SilkS")
 			(uuid "068762b3-9e65-42cb-a74f-5991a57f2251")
 			(effects
@@ -57101,16 +57115,49 @@
 		(layer "Edge.Cuts")
 		(uuid "cbd4b48e-9cce-4cd0-9d95-e6f0114ae46d")
 	)
-	(gr_text "5V\nGND\nGND\nSCL\nSDA"
-		(at 150.5 172 0)
+	(gr_text "5V"
+		(at 150.75 163 0)
 		(layer "B.SilkS")
-		(uuid "1c0899b3-e274-40ab-824e-03852243beb0")
+		(uuid "935b5092-332b-4fbc-8636-73a3fbd3cacf")
 		(effects
-			(font
-				(size 1.25 1.25)
-				(thickness 0.1875)
-			)
-			(justify right bottom mirror)
+			(font (size 0.85 0.85) (thickness 0.13))
+			(justify right mirror)
+		)
+	)
+	(gr_text "SCL1"
+		(at 150.75 165 0)
+		(layer "B.SilkS")
+		(uuid "76ec15cf-efb3-4439-8bb1-447de1fc3017")
+		(effects
+			(font (size 0.85 0.85) (thickness 0.13))
+			(justify right mirror)
+		)
+	)
+	(gr_text "SDA1"
+		(at 150.75 167 0)
+		(layer "B.SilkS")
+		(uuid "6f4aff64-f241-4c68-bb79-add14078512b")
+		(effects
+			(font (size 0.85 0.85) (thickness 0.13))
+			(justify right mirror)
+		)
+	)
+	(gr_text "SCL0"
+		(at 150.75 169 0)
+		(layer "B.SilkS")
+		(uuid "b322f794-450a-4333-b4cd-5062d17c7e14")
+		(effects
+			(font (size 0.85 0.85) (thickness 0.13))
+			(justify right mirror)
+		)
+	)
+	(gr_text "SDA0"
+		(at 150.75 171 0)
+		(layer "B.SilkS")
+		(uuid "ea2d3999-b3b0-4510-b296-c29561531285")
+		(effects
+			(font (size 0.85 0.85) (thickness 0.13))
+			(justify right mirror)
 		)
 	)
 	(gr_text "5V\nGND\nDI\n~{OE}\n3V3"
@@ -57125,7 +57172,7 @@
 			(justify left bottom mirror)
 		)
 	)
-	(gr_text "IN-4 Display Board\nV0.9.3"
+	(gr_text "IN-4 Display Board\nV0.9.2"
 		(at 126.85 173.5 0)
 		(layer "B.SilkS")
 		(uuid "3a1652c4-b954-4e86-8750-8110e9665d25")
@@ -57136,325 +57183,6 @@
 				(thickness 0.15)
 			)
 			(justify left bottom mirror)
-		)
-		(render_cache "IN-4 Display Board\nV0.9.3" 0
-			(polygon
-				(pts
-					(xy 126.735205 170.649581) (xy 126.425078 170.649581) (xy 126.425078 171.65) (xy 126.735205 171.65)
-				)
-			)
-			(polygon
-				(pts
-					(xy 126.20129 170.649581) (xy 125.912351 170.649581) (xy 125.53524 171.202913) (xy 125.53524 170.649581)
-					(xy 125.243553 170.649581) (xy 125.243553 171.65) (xy 125.53524 171.65) (xy 125.910275 171.099781)
-					(xy 125.910275 171.65) (xy 126.20129 171.65)
-				)
-			)
-			(polygon
-				(pts
-					(xy 125.109586 171.177145) (xy 124.705181 171.177145) (xy 124.705181 171.392079) (xy 125.109586 171.392079)
-				)
-			)
-			(polygon
-				(pts
-					(xy 124.645586 171.234359) (xy 124.645586 171.462421) (xy 124.138721 171.462421) (xy 124.138721 171.65)
-					(xy 123.896188 171.65) (xy 123.896188 171.462421) (xy 123.770525 171.462421) (xy 123.770525 171.247487)
-					(xy 123.896188 171.247487) (xy 124.138721 171.247487) (xy 124.406472 171.247487) (xy 124.138721 170.93046)
-					(xy 124.138721 171.247487) (xy 123.896188 171.247487) (xy 123.896188 170.633949) (xy 124.138721 170.633949)
-				)
-			)
-			(polygon
-				(pts
-					(xy 123.16871 171.65) (xy 122.708984 171.65) (xy 122.624449 171.643602) (xy 122.52452 171.622705)
-					(xy 122.47692 171.605525) (xy 122.430627 171.579337) (xy 122.385179 171.543204) (xy 122.345486 171.500739)
-					(xy 122.311712 171.451634) (xy 122.283757 171.395132) (xy 122.264931 171.334861) (xy 122.252036 171.253655)
-					(xy 122.247475 171.152843) (xy 122.557981 171.152843) (xy 122.56127 171.233835) (xy 122.569652 171.289735)
-					(xy 122.581245 171.326683) (xy 122.59955 171.360119) (xy 122.620911 171.384675) (xy 122.64542 171.401849)
-					(xy 122.673955 171.412523) (xy 122.718129 171.420277) (xy 122.783417 171.423342) (xy 122.859255 171.423342)
-					(xy 122.859255 170.876238) (xy 122.782074 170.876238) (xy 122.72124 170.880661) (xy 122.674025 170.892664)
-					(xy 122.637642 170.910925) (xy 122.609944 170.934979) (xy 122.589876 170.965126) (xy 122.573577 171.008621)
-					(xy 122.562286 171.069561) (xy 122.557981 171.152843) (xy 122.247475 171.152843) (xy 122.247182 171.146371)
-					(xy 122.253451 171.045846) (xy 122.271789 170.952625) (xy 122.291845 170.893393) (xy 122.318265 170.840144)
-					(xy 122.351046 170.792219) (xy 122.390525 170.749989) (xy 122.43639 170.714842) (xy 122.489349 170.686461)
-					(xy 122.546377 170.667105) (xy 122.618522 170.654286) (xy 122.708984 170.649581) (xy 123.16871 170.649581)
-				)
-			)
-			(polygon
-				(pts
-					(xy 122.092637 170.649581) (xy 121.814628 170.649581) (xy 121.814628 170.837159) (xy 122.092637 170.837159)
-				)
-			)
-			(polygon
-				(pts
-					(xy 122.092637 170.923133) (xy 121.814628 170.923133) (xy 121.814628 171.65) (xy 122.092637 171.65)
-				)
-			)
-			(polygon
-				(pts
-					(xy 121.686034 171.450697) (xy 121.410101 171.423342) (xy 121.388591 171.46621) (xy 121.36229 171.492463)
-					(xy 121.328106 171.507591) (xy 121.280286 171.513224) (xy 121.228547 171.506702) (xy 121.193579 171.489471)
-					(xy 121.175439 171.469229) (xy 121.169644 171.445324) (xy 121.172998 171.427216) (xy 121.183003 171.412079)
-					(xy 121.201029 171.399101) (xy 121.232886 171.388502) (xy 121.320586 171.370586) (xy 121.454012 171.343811)
-					(xy 121.521781 171.323935) (xy 121.557136 171.30642) (xy 121.588645 171.282363) (xy 121.61673 171.251151)
-					(xy 121.638171 171.2154) (xy 121.650968 171.176772) (xy 121.655321 171.134342) (xy 121.650536 171.087984)
-					(xy 121.636655 171.04717) (xy 121.613677 171.010694) (xy 121.583158 170.979624) (xy 121.545288 170.953778)
-					(xy 121.498883 170.933147) (xy 121.449396 170.919836) (xy 121.385096 170.910843) (xy 121.302817 170.907501)
-					(xy 121.181545 170.913429) (xy 121.111209 170.927468) (xy 121.053867 170.953311) (xy 121.008077 170.989384)
-					(xy 120.971399 171.036827) (xy 120.939384 171.102896) (xy 121.203105 171.126343) (xy 121.217215 171.096622)
-					(xy 121.237238 171.077067) (xy 121.27257 171.061504) (xy 121.316495 171.056001) (xy 121.359722 171.060802)
-					(xy 121.385188 171.07267) (xy 121.401495 171.091435) (xy 121.406681 171.113093) (xy 121.400111 171.135958)
-					(xy 121.379326 171.153148) (xy 121.343853 171.164378) (xy 121.260502 171.177634) (xy 121.131111 171.198173)
-					(xy 121.054239 171.22117) (xy 121.011596 171.243098) (xy 120.977485 171.26961) (xy 120.950741 171.300793)
-					(xy 120.930699 171.336631) (xy 120.918832 171.374282) (xy 120.914837 171.414488) (xy 120.918913 171.455167)
-					(xy 120.931315 171.495545) (xy 120.952756 171.536304) (xy 120.981627 171.57186) (xy 121.020827 171.603286)
-					(xy 121.072313 171.630582) (xy 121.127928 171.648787) (xy 121.200719 171.661062) (xy 121.294635 171.665631)
-					(xy 121.398687 171.661083) (xy 121.477352 171.649008) (xy 121.535609 171.631402) (xy 121.577773 171.609699)
-					(xy 121.616176 171.578774) (xy 121.64669 171.542439) (xy 121.669949 171.500084)
-				)
-			)
-			(polygon
-				(pts
-					(xy 120.335143 170.911141) (xy 120.37978 170.921804) (xy 120.421345 170.939375) (xy 120.46519 170.970848)
-					(xy 120.520385 171.030233) (xy 120.520385 170.923133) (xy 120.780687 170.923133) (xy 120.780687 171.927459)
-					(xy 120.499869 171.927459) (xy 120.499869 171.579108) (xy 120.45515 171.616924) (xy 120.405286 171.643832)
-					(xy 120.350352 171.660026) (xy 120.28811 171.665631) (xy 120.223729 171.659481) (xy 120.166643 171.641644)
-					(xy 120.115354 171.612247) (xy 120.068841 171.570376) (xy 120.032773 171.52071) (xy 120.005746 171.459769)
-					(xy 119.988346 171.385204) (xy 119.982074 171.294077) (xy 119.982855 171.282231) (xy 120.260144 171.282231)
-					(xy 120.264674 171.345905) (xy 120.276299 171.38951) (xy 120.292934 171.418396) (xy 120.317021 171.441022)
-					(xy 120.34375 171.454093) (xy 120.374206 171.458513) (xy 120.409188 171.453801) (xy 120.439276 171.440052)
-					(xy 120.465736 171.416687) (xy 120.484645 171.386573) (xy 120.49722 171.34501) (xy 120.501945 171.288398)
-					(xy 120.497167 171.226451) (xy 120.484709 171.182732) (xy 120.466468 171.152599) (xy 120.440461 171.129099)
-					(xy 120.411247 171.115383) (xy 120.377625 171.110711) (xy 120.346769 171.115249) (xy 120.319365 171.128742)
-					(xy 120.294338 171.152233) (xy 120.276643 171.181945) (xy 120.264686 171.223949) (xy 120.260144 171.282231)
-					(xy 119.982855 171.282231) (xy 119.987459 171.212359) (xy 120.002902 171.14014) (xy 120.027706 171.076013)
-					(xy 120.061697 171.018815) (xy 120.096366 170.978544) (xy 120.135457 170.947853) (xy 120.179526 170.925834)
-					(xy 120.229533 170.912239) (xy 120.286767 170.907501)
-				)
-			)
-			(polygon
-				(pts
-					(xy 119.839436 170.649581) (xy 119.560755 170.649581) (xy 119.560755 171.65) (xy 119.839436 171.65)
-				)
-			)
-			(polygon
-				(pts
-					(xy 119.096691 170.910505) (xy 119.165081 170.919103) (xy 119.227893 170.934002) (xy 119.270289 170.95177)
-					(xy 119.318435 170.98467) (xy 119.351927 171.020952) (xy 119.375854 171.065504) (xy 119.39528 171.130251)
-					(xy 119.129544 171.157606) (xy 119.109295 171.116136) (xy 119.086496 171.093492) (xy 119.047336 171.077884)
-					(xy 118.984036 171.071632) (xy 118.935925 171.077708) (xy 118.909603 171.092515) (xy 118.894548 171.118429)
-					(xy 118.888415 171.165422) (xy 118.986784 171.198517) (xy 119.189689 171.242541) (xy 119.275225 171.265556)
-					(xy 119.332427 171.29238) (xy 119.368658 171.321676) (xy 119.395197 171.359664) (xy 119.411442 171.404318)
-					(xy 119.41714 171.457475) (xy 119.41288 171.500015) (xy 119.400424 171.538299) (xy 119.379691 171.573284)
-					(xy 119.349851 171.605608) (xy 119.31489 171.63044) (xy 119.271637 171.649151) (xy 119.218334 171.661254)
-					(xy 119.152808 171.665631) (xy 119.088208 171.662014) (xy 119.031405 171.651699) (xy 118.98135 171.635284)
-					(xy 118.929049 171.606247) (xy 118.872723 171.559446) (xy 118.863197 171.606463) (xy 118.842681 171.65)
-					(xy 118.581707 171.65) (xy 118.600677 171.606404) (xy 118.610101 171.575811) (xy 118.61472 171.543976)
-					(xy 118.616573 171.495455) (xy 118.616573 171.349825) (xy 118.888415 171.349825) (xy 118.892987 171.398081)
-					(xy 118.905146 171.43299) (xy 118.926835 171.461671) (xy 118.961871 171.487151) (xy 119.003347 171.503751)
-					(xy 119.048272 171.509316) (xy 119.088908 171.503677) (xy 119.115561 171.488799) (xy 119.13266 171.465507)
-					(xy 119.138459 171.435982) (xy 119.13285 171.409643) (xy 119.115256 171.385484) (xy 119.084037 171.366729)
-					(xy 119.007972 171.341765) (xy 118.888415 171.306106) (xy 118.888415 171.349825) (xy 118.616573 171.349825)
-					(xy 118.616573 171.174825) (xy 118.621504 171.123318) (xy 118.63709 171.067175) (xy 118.66219 171.015816)
-					(xy 118.693082 170.97998) (xy 118.728815 170.954187) (xy 118.770595 170.934661) (xy 118.819478 170.921545)
-					(xy 118.901379 170.911461) (xy 119.020245 170.907501)
-				)
-			)
-			(polygon
-				(pts
-					(xy 118.5306 170.923133) (xy 118.236837 170.923133) (xy 118.087238 171.407039) (xy 117.948569 170.923133)
-					(xy 117.674651 170.923133) (xy 117.962247 171.700985) (xy 117.999537 171.789041) (xy 118.032932 171.846378)
-					(xy 118.062691 171.881053) (xy 118.100303 171.908076) (xy 118.148002 171.928645) (xy 118.208067 171.942092)
-					(xy 118.283304 171.946999) (xy 118.351536 171.943679) (xy 118.469112 171.93094) (xy 118.490971 171.739148)
-					(xy 118.428677 171.75416) (xy 118.357065 171.75942) (xy 118.311363 171.753106) (xy 118.277503 171.735668)
-					(xy 118.251192 171.705431) (xy 118.225907 171.650671)
-				)
-			)
-			(polygon
-				(pts
-					(xy 117.110022 171.65) (xy 116.575802 171.65) (xy 116.437133 171.636322) (xy 116.364155 171.621732)
-					(xy 116.319652 171.603471) (xy 116.280592 171.576333) (xy 116.247747 171.543676) (xy 116.220612 171.505041)
-					(xy 116.200663 171.46225) (xy 116.188551 171.415799) (xy 116.184403 171.364846) (xy 116.18775 171.330408)
-					(xy 116.49453 171.330408) (xy 116.498352 171.360823) (xy 116.509253 171.385818) (xy 116.52732 171.406673)
-					(xy 116.551097 171.421094) (xy 116.587154 171.431147) (xy 116.640038 171.435066) (xy 116.797819 171.435066)
-					(xy 116.797819 171.231856) (xy 116.64071 171.231856) (xy 116.586745 171.23564) (xy 116.550471 171.245269)
-					(xy 116.527015 171.258906) (xy 116.508995 171.278803) (xy 116.49826 171.302255) (xy 116.49453 171.330408)
-					(xy 116.18775 171.330408) (xy 116.190432 171.302806) (xy 116.207574 171.25046) (xy 116.235327 171.205844)
-					(xy 116.273263 171.169513) (xy 116.32506 171.13956) (xy 116.394085 171.116573) (xy 116.348408 171.097197)
-					(xy 116.312994 171.074872) (xy 116.28613 171.049834) (xy 116.255496 171.005047) (xy 116.237124 170.95498)
-					(xy 116.235969 170.944565) (xy 116.534159 170.944565) (xy 116.537593 170.974316) (xy 116.547139 170.997537)
-					(xy 116.562491 171.015762) (xy 116.583101 171.028163) (xy 116.6152 171.036921) (xy 116.663241 171.040369)
-					(xy 116.797819 171.040369) (xy 116.797819 170.852791) (xy 116.661226 170.852791) (xy 116.614568 170.85617)
-					(xy 116.583038 170.864798) (xy 116.562491 170.877093) (xy 116.546984 170.895016) (xy 116.537515 170.917085)
-					(xy 116.534159 170.944565) (xy 116.235969 170.944565) (xy 116.230809 170.898037) (xy 116.235762 170.846881)
-					(xy 116.250199 170.801034) (xy 116.274121 170.759358) (xy 116.308356 170.721083) (xy 116.348846 170.691234)
-					(xy 116.398126 170.668975) (xy 116.457999 170.654707) (xy 116.530739 170.649581) (xy 117.110022 170.649581)
-				)
-			)
-			(polygon
-				(pts
-					(xy 115.737176 170.912282) (xy 115.804632 170.925936) (xy 115.864035 170.947737) (xy 115.916515 170.977401)
-					(xy 115.962936 171.01509) (xy 116.011814 171.072343) (xy 116.046435 171.136053) (xy 116.067594 171.207533)
-					(xy 116.074921 171.288642) (xy 116.069376 171.358708) (xy 116.053321 171.421441) (xy 116.027125 171.478115)
-					(xy 115.990479 171.529711) (xy 115.942419 171.576849) (xy 115.886465 171.614503) (xy 115.821799 171.642136)
-					(xy 115.746832 171.659506) (xy 115.659586 171.665631) (xy 115.580172 171.660812) (xy 115.511134 171.647115)
-					(xy 115.45098 171.625367) (xy 115.39845 171.595948) (xy 115.352573 171.558775) (xy 115.304245 171.501888)
-					(xy 115.269913 171.43821) (xy 115.24887 171.366382) (xy 115.241564 171.28449) (xy 115.241647 171.283452)
-					(xy 115.520917 171.283452) (xy 115.526095 171.350786) (xy 115.539634 171.39861) (xy 115.559508 171.43183)
-					(xy 115.587856 171.457661) (xy 115.620293 171.472844) (xy 115.658243 171.478053) (xy 115.695689 171.472821)
-					(xy 115.72815 171.457468) (xy 115.756978 171.431158) (xy 115.777393 171.397496) (xy 115.791074 171.350578)
-					(xy 115.79624 171.2862) (xy 115.791065 171.22283) (xy 115.777292 171.176199) (xy 115.756612 171.142341)
-					(xy 115.727538 171.115882) (xy 115.694527 171.100381) (xy 115.656167 171.09508) (xy 115.620044 171.10023)
-					(xy 115.588371 171.115436) (xy 115.559874 171.141669) (xy 115.539547 171.175037) (xy 115.526005 171.220995)
-					(xy 115.520917 171.283452) (xy 115.241647 171.283452) (xy 115.24745 171.211218) (xy 115.264468 171.145891)
-					(xy 115.292211 171.087117) (xy 115.331018 171.033836) (xy 115.37776 170.989945) (xy 115.432606 170.955266)
-					(xy 115.496795 170.929561) (xy 115.572014 170.913275) (xy 115.660319 170.907501)
-				)
-			)
-			(polygon
-				(pts
-					(xy 114.821464 170.910505) (xy 114.889855 170.919103) (xy 114.952666 170.934002) (xy 114.995062 170.95177)
-					(xy 115.043208 170.98467) (xy 115.0767 171.020952) (xy 115.100627 171.065504) (xy 115.120054 171.130251)
-					(xy 114.854317 171.157606) (xy 114.834068 171.116136) (xy 114.81127 171.093492) (xy 114.772109 171.077884)
-					(xy 114.70881 171.071632) (xy 114.660699 171.077708) (xy 114.634377 171.092515) (xy 114.619321 171.118429)
-					(xy 114.613189 171.165422) (xy 114.711557 171.198517) (xy 114.914462 171.242541) (xy 114.999998 171.265556)
-					(xy 115.0572 171.29238) (xy 115.093431 171.321676) (xy 115.119971 171.359664) (xy 115.136216 171.404318)
-					(xy 115.141913 171.457475) (xy 115.137653 171.500015) (xy 115.125197 171.538299) (xy 115.104464 171.573284)
-					(xy 115.074624 171.605608) (xy 115.039663 171.63044) (xy 114.99641 171.649151) (xy 114.943108 171.661254)
-					(xy 114.877581 171.665631) (xy 114.812981 171.662014) (xy 114.756178 171.651699) (xy 114.706123 171.635284)
-					(xy 114.653823 171.606247) (xy 114.597496 171.559446) (xy 114.587971 171.606463) (xy 114.567454 171.65)
-					(xy 114.306481 171.65) (xy 114.32545 171.606404) (xy 114.334874 171.575811) (xy 114.339494 171.543976)
-					(xy 114.341346 171.495455) (xy 114.341346 171.349825) (xy 114.613189 171.349825) (xy 114.61776 171.398081)
-					(xy 114.629919 171.43299) (xy 114.651608 171.461671) (xy 114.686645 171.487151) (xy 114.72812 171.503751)
-					(xy 114.773046 171.509316) (xy 114.813681 171.503677) (xy 114.840334 171.488799) (xy 114.857434 171.465507)
-					(xy 114.863232 171.435982) (xy 114.857623 171.409643) (xy 114.840029 171.385484) (xy 114.808811 171.366729)
-					(xy 114.732745 171.341765) (xy 114.613189 171.306106) (xy 114.613189 171.349825) (xy 114.341346 171.349825)
-					(xy 114.341346 171.174825) (xy 114.346277 171.123318) (xy 114.361863 171.067175) (xy 114.386964 171.015816)
-					(xy 114.417855 170.97998) (xy 114.453588 170.954187) (xy 114.495368 170.934661) (xy 114.544251 170.921545)
-					(xy 114.626152 170.911461) (xy 114.745019 170.907501)
-				)
-			)
-			(polygon
-				(pts
-					(xy 114.172025 170.923133) (xy 113.911784 170.923133) (xy 113.911784 171.041896) (xy 113.883921 170.992096)
-					(xy 113.858145 170.958128) (xy 113.834237 170.936383) (xy 113.806285 170.920671) (xy 113.773736 170.910926)
-					(xy 113.735502 170.907501) (xy 113.695286 170.911281) (xy 113.650753 170.92331) (xy 113.600924 170.944993)
-					(xy 113.68702 171.143012) (xy 113.734215 171.126771) (xy 113.764872 171.122435) (xy 113.798894 171.127568)
-					(xy 113.826591 171.142379) (xy 113.849563 171.167681) (xy 113.870657 171.213163) (xy 113.886295 171.28852)
-					(xy 113.892611 171.406062) (xy 113.892611 171.65) (xy 114.172025 171.65)
-				)
-			)
-			(polygon
-				(pts
-					(xy 113.036235 170.994696) (xy 113.08045 170.956373) (xy 113.130146 170.9293) (xy 113.185165 170.913121)
-					(xy 113.247993 170.907501) (xy 113.312746 170.913689) (xy 113.369996 170.931614) (xy 113.421276 170.961124)
-					(xy 113.467629 171.003122) (xy 113.503566 171.052917) (xy 113.53048 171.113867) (xy 113.547794 171.188285)
-					(xy 113.55403 171.279056) (xy 113.548781 171.359319) (xy 113.53367 171.430919) (xy 113.509306 171.495121)
-					(xy 113.475811 171.552974) (xy 113.441624 171.593629) (xy 113.40269 171.624659) (xy 113.358419 171.646976)
-					(xy 113.307783 171.660798) (xy 113.249398 171.665631) (xy 113.201001 171.662046) (xy 113.156594 171.651572)
-					(xy 113.115491 171.634368) (xy 113.071582 171.602727) (xy 113.015779 171.542533) (xy 113.015779 171.65)
-					(xy 112.755478 171.65) (xy 112.755478 171.284429) (xy 113.03422 171.284429) (xy 113.039014 171.346711)
-					(xy 113.051501 171.390547) (xy 113.069757 171.420655) (xy 113.095718 171.444079) (xy 113.124912 171.457759)
-					(xy 113.158539 171.462421) (xy 113.189873 171.457864) (xy 113.217406 171.44438) (xy 113.242254 171.421022)
-					(xy 113.259698 171.39134) (xy 113.271521 171.349215) (xy 113.27602 171.290596) (xy 113.271509 171.227524)
-					(xy 113.2599 171.184063) (xy 113.24323 171.155041) (xy 113.219121 171.132228) (xy 113.192393 171.119066)
-					(xy 113.161959 171.114619) (xy 113.126998 171.119359) (xy 113.096911 171.1332) (xy 113.070429 171.156751)
-					(xy 113.051483 171.186964) (xy 113.038925 171.228367) (xy 113.03422 171.284429) (xy 112.755478 171.284429)
-					(xy 112.755478 170.649581) (xy 113.036235 170.649581)
-				)
-			)
-			(polygon
-				(pts
-					(xy 126.84658 172.329581) (xy 126.522775 172.329581) (xy 126.297339 173.049548) (xy 126.075322 172.329581)
-					(xy 125.761104 172.329581) (xy 126.132719 173.33) (xy 126.468126 173.33)
-				)
-			)
-			(polygon
-				(pts
-					(xy 125.37422 172.319263) (xy 125.446572 172.334154) (xy 125.507449 172.357455) (xy 125.558639 172.388583)
-					(xy 125.601491 172.427583) (xy 125.634457 172.472833) (xy 125.662308 172.531925) (xy 125.684251 172.607922)
-					(xy 125.698877 172.704467) (xy 125.704256 172.825699) (xy 125.698997 172.93869) (xy 125.684106 173.03703)
-					(xy 125.667676 173.100124) (xy 125.648697 173.149589) (xy 125.627747 173.187728) (xy 125.590949 173.235784)
-					(xy 125.548527 173.274781) (xy 125.500008 173.305514) (xy 125.446556 173.326685) (xy 125.379471 173.340564)
-					(xy 125.29576 173.345631) (xy 125.203216 173.339565) (xy 125.127916 173.322797) (xy 125.066828 173.2969)
-					(xy 125.017483 173.262601) (xy 124.978122 173.219724) (xy 124.948187 173.170221) (xy 124.923058 173.108284)
-					(xy 124.903478 173.031533) (xy 124.890599 172.937219) (xy 124.886331 172.832355) (xy 125.162587 172.832355)
-					(xy 125.166966 172.958528) (xy 125.177302 173.03129) (xy 125.189949 173.072711) (xy 125.205359 173.103058)
-					(xy 125.223037 173.124652) (xy 125.256984 173.146795) (xy 125.296432 173.154145) (xy 125.326145 173.149951)
-					(xy 125.351779 173.137655) (xy 125.374443 173.116559) (xy 125.394495 173.084596) (xy 125.410852 173.035762)
-					(xy 125.423234 172.953646) (xy 125.428262 172.824844) (xy 125.42369 172.697371) (xy 125.412421 172.615846)
-					(xy 125.397548 172.567229) (xy 125.378903 172.535659) (xy 125.35653 172.514536) (xy 125.329967 172.501984)
-					(xy 125.297836 172.49762) (xy 125.266246 172.501852) (xy 125.239498 172.514124) (xy 125.216372 172.534874)
-					(xy 125.196414 172.565886) (xy 125.180179 172.614038) (xy 125.167706 172.697785) (xy 125.162587 172.832355)
-					(xy 124.886331 172.832355) (xy 124.885921 172.82228) (xy 124.893014 172.702849) (xy 124.913948 172.589577)
-					(xy 124.931071 172.533439) (xy 124.951866 172.487178) (xy 124.979203 172.445018) (xy 125.016407 172.403464)
-					(xy 125.062058 172.368194) (xy 125.122287 172.338801) (xy 125.166247 172.325721) (xy 125.220884 172.317096)
-					(xy 125.28825 172.313949)
-				)
-			)
-			(polygon
-				(pts
-					(xy 124.743954 173.05254) (xy 124.446772 173.05254) (xy 124.446772 173.33) (xy 124.743954 173.33)
-				)
-			)
-			(polygon
-				(pts
-					(xy 124.012155 172.319096) (xy 124.080614 172.333414) (xy 124.137255 172.355654) (xy 124.188411 172.387876)
-					(xy 124.231421 172.428617) (xy 124.267009 172.478691) (xy 124.293072 172.534526) (xy 124.308795 172.594297)
-					(xy 124.314148 172.659003) (xy 124.30805 172.730174) (xy 124.290466 172.79294) (xy 124.261804 172.848849)
-					(xy 124.22158 172.899033) (xy 124.172305 172.940799) (xy 124.118731 172.970107) (xy 124.059897 172.987837)
-					(xy 123.994434 172.993921) (xy 123.928187 172.987683) (xy 123.872862 172.970047) (xy 123.822297 172.940355)
-					(xy 123.770341 172.895003) (xy 123.783191 173.004488) (xy 123.797347 173.070287) (xy 123.811313 173.10609)
-					(xy 123.833042 173.136877) (xy 123.857305 173.157457) (xy 123.88455 173.169552) (xy 123.915849 173.173684)
-					(xy 123.950814 173.16763) (xy 123.979413 173.14987) (xy 124.000327 173.1203) (xy 124.016294 173.068171)
-					(xy 124.29296 173.102915) (xy 124.273552 173.154902) (xy 124.250042 173.19916) (xy 124.222618 173.236638)
-					(xy 124.189759 173.269198) (xy 124.151699 173.296207) (xy 124.107824 173.317848) (xy 124.060888 173.332244)
-					(xy 123.999165 173.341994) (xy 123.919269 173.345631) (xy 123.838196 173.340088) (xy 123.767478 173.324272)
-					(xy 123.705517 173.298975) (xy 123.651012 173.264387) (xy 123.603035 173.22009) (xy 123.565152 173.169384)
-					(xy 123.534006 173.106854) (xy 123.510104 173.030326) (xy 123.494536 172.937165) (xy 123.488913 172.824356)
-					(xy 123.492876 172.73036) (xy 123.503005 172.65766) (xy 123.7806 172.65766) (xy 123.785466 172.709035)
-					(xy 123.798784 172.748749) (xy 123.819556 172.779415) (xy 123.847791 172.803117) (xy 123.879921 172.817152)
-					(xy 123.917254 172.821974) (xy 123.953038 172.817063) (xy 123.984145 172.802653) (xy 124.011837 172.778011)
-					(xy 124.031912 172.746533) (xy 124.044951 172.705118) (xy 124.049755 172.650882) (xy 124.045055 172.597002)
-					(xy 124.032438 172.556837) (xy 124.013241 172.527173) (xy 123.986598 172.504128) (xy 123.95638 172.490549)
-					(xy 123.921345 172.485896) (xy 123.884192 172.490962) (xy 123.851365 172.505909) (xy 123.821632 172.53157)
-					(xy 123.799608 172.564261) (xy 123.785647 172.605499) (xy 123.7806 172.65766) (xy 123.503005 172.65766)
-					(xy 123.503927 172.651046) (xy 123.52099 172.584423) (xy 123.543257 172.5287) (xy 123.584979 172.458764)
-					(xy 123.633268 172.405088) (xy 123.688398 172.365362) (xy 123.751118 172.338207) (xy 123.830237 172.320441)
-					(xy 123.929527 172.313949)
-				)
-			)
-			(polygon
-				(pts
-					(xy 123.344931 173.05254) (xy 123.047749 173.05254) (xy 123.047749 173.33) (xy 123.344931 173.33)
-				)
-			)
-			(polygon
-				(pts
-					(xy 122.636383 172.618764) (xy 122.899371 172.571992) (xy 122.878469 172.511505) (xy 122.850503 172.460196)
-					(xy 122.815587 172.416814) (xy 122.773342 172.380505) (xy 122.725902 172.353204) (xy 122.667593 172.332381)
-					(xy 122.596246 172.318844) (xy 122.509316 172.313949) (xy 122.408276 172.319607) (xy 122.330185 172.334834)
-					(xy 122.270605 172.357545) (xy 122.225811 172.386489) (xy 122.18694 172.425864) (xy 122.160038 172.468761)
-					(xy 122.143899 172.516001) (xy 122.138372 172.568878) (xy 122.142371 172.610689) (xy 122.154164 172.649284)
-					(xy 122.173909 172.685443) (xy 122.2003 172.717474) (xy 122.235553 172.747977) (xy 122.281193 172.776973)
-					(xy 122.227032 172.793627) (xy 122.192349 172.810434) (xy 122.147915 172.846126) (xy 122.114802 172.891339)
-					(xy 122.099814 172.92578) (xy 122.090436 172.965379) (xy 122.087142 173.01114) (xy 122.092162 173.068218)
-					(xy 122.10726 173.123831) (xy 122.132937 173.178752) (xy 122.167751 173.227925) (xy 122.211356 173.268902)
-					(xy 122.264767 173.302278) (xy 122.323774 173.325128) (xy 122.39803 173.340141) (xy 122.490875 173.345631)
-					(xy 122.582147 173.341461) (xy 122.652711 173.330278) (xy 122.70642 173.313757) (xy 122.756498 173.288834)
-					(xy 122.799513 173.257782) (xy 122.836235 173.220396) (xy 122.866629 173.177388) (xy 122.89277 173.126265)
-					(xy 122.914392 173.065851) (xy 122.636383 173.029092) (xy 122.621774 173.084015) (xy 122.604533 173.121232)
-					(xy 122.585519 173.14523) (xy 122.560841 173.16299) (xy 122.531968 173.173809) (xy 122.497714 173.177592)
-					(xy 122.462155 173.172954) (xy 122.43149 173.159436) (xy 122.404474 173.136559) (xy 122.3843 173.107161)
-					(xy 122.371715 173.071239) (xy 122.367227 173.027016) (xy 122.371668 172.981824) (xy 122.383897 172.946534)
-					(xy 122.403131 172.918939) (xy 122.429251 172.897998) (xy 122.461129 172.885146) (xy 122.500462 172.880593)
-					(xy 122.535927 172.884084) (xy 122.590648 172.897018) (xy 122.576299 172.697472) (xy 122.54009 172.70083)
-					(xy 122.505026 172.696856) (xy 122.475019 172.685408) (xy 122.448927 172.666453) (xy 122.42833 172.641676)
-					(xy 122.416378 172.614813) (xy 122.412351 172.584937) (xy 122.4156 172.555996) (xy 122.424778 172.532375)
-					(xy 122.439706 172.512885) (xy 122.459449 172.498282) (xy 122.484023 172.489164) (xy 122.514811 172.485896)
-					(xy 122.546395 172.489372) (xy 122.572648 172.499254) (xy 122.59474 172.515389) (xy 122.611457 172.537201)
-					(xy 122.625654 172.570382)
-				)
-			)
 		)
 	)
 	(gr_text "A1\nA2\nA3\nA4\nA5"
@@ -57469,17 +57197,1322 @@
 			(justify right bottom mirror)
 		)
 	)
-	(gr_text "GND\nGND\nGND\nX\nA6"
-		(at 220.75 141.5 90)
+	(gr_text "TYPE"
+		(at 212.25 141.5 90)
 		(layer "B.SilkS")
-		(uuid "9d476e98-5394-47af-9d2c-fe8154bf51e0")
+		(uuid "012311a7-d9c2-4831-973b-0f5915186838")
 		(effects
-			(font
-				(size 1.25 1.25)
-				(thickness 0.1875)
-			)
-			(justify left bottom mirror)
+			(font (size 0.85 0.85) (thickness 0.13))
+			(justify left mirror)
 		)
+	)
+	(gr_text "GND"
+		(at 214.25 141.5 90)
+		(layer "B.SilkS")
+		(uuid "969a41f9-0d63-4abf-848f-866be317e7f8")
+		(effects
+			(font (size 0.85 0.85) (thickness 0.13))
+			(justify left mirror)
+		)
+	)
+	(gr_text "HV"
+		(at 216.25 141.5 90)
+		(layer "B.SilkS")
+		(uuid "1f02a332-016f-4e51-b81a-106de04b7c55")
+		(effects
+			(font (size 0.85 0.85) (thickness 0.13))
+			(justify left mirror)
+		)
+	)
+	(gr_text "HV"
+		(at 218.25 141.5 90)
+		(layer "B.SilkS")
+		(uuid "fc3a960b-80bb-4ff9-bd67-b556a14c1ab2")
+		(effects
+			(font (size 0.85 0.85) (thickness 0.13))
+			(justify left mirror)
+		)
+	)
+	(gr_text "A6"
+		(at 220.25 141.5 90)
+		(layer "B.SilkS")
+		(uuid "66b99ab9-c695-44f3-bccb-8a1f432dae70")
+		(effects
+			(font (size 0.85 0.85) (thickness 0.13))
+			(justify left mirror)
+		)
+	)
+	(via
+		(at 279.2 160.2)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net 86)
+		(uuid "8d7f4907-fed6-45a6-81fe-10d3ad44c8b4")
+	)
+	(via
+		(at 275.9 161.7)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net 86)
+		(uuid "aab6330e-dae3-48f7-aaa7-15fe9f6f5fba")
+	)
+	(via
+		(at 150.2 161.506)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net 63)
+		(uuid "c6b2e8e3-a303-44bd-b209-ab74fcf0121e")
+	)
+	(via
+		(at 150.85 160.856)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net 63)
+		(uuid "b3554bf0-c5fc-437d-930d-373c0ef0c1bd")
+	)
+	(segment
+		(start 182.584095 130.401)
+		(end 182.534095 130.184095)
+		(width 0.250000)
+		(layer "F.Cu")
+		(net 248)
+		(uuid "c2a6a8b7-fccf-4c3c-9c39-5412c24e6e41")
+	)
+	(segment
+		(start 182.519117 130.226)
+		(end 182.584095 130.401)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 248)
+		(uuid "ca44c874-c72a-420c-9e29-62851918bd0d")
+	)
+	(segment
+		(start 83.55 134.9)
+		(end 84.3 134.175)
+		(width 0.250000)
+		(layer "F.Cu")
+		(net 104)
+		(uuid "f5c4ec8d-6f8a-468d-ae90-085a8eb83177")
+	)
+	(segment
+		(start 84.3 134.175)
+		(end 84.45 134.1)
+		(width 0.250000)
+		(layer "F.Cu")
+		(net 104)
+		(uuid "051f5836-1d50-4629-915a-c00e11463b0d")
+	)
+	(segment
+		(start 84.45 134.1)
+		(end 94.35 134.1)
+		(width 0.250000)
+		(layer "F.Cu")
+		(net 104)
+		(uuid "5e0198f6-0af2-4da5-bbba-96717dada354")
+	)
+	(segment
+		(start 94.35 134.1)
+		(end 94.8 134.025)
+		(width 0.250000)
+		(layer "F.Cu")
+		(net 104)
+		(uuid "ce6b5763-a730-421f-adc7-850acd32235d")
+	)
+	(segment
+		(start 94.8 134.025)
+		(end 94.875 134.1)
+		(width 0.250000)
+		(layer "F.Cu")
+		(net 104)
+		(uuid "f2fd761b-bbd6-4a42-90b0-52c18a926bea")
+	)
+	(segment
+		(start 94.875 134.1)
+		(end 99.3 134.1)
+		(width 0.250000)
+		(layer "F.Cu")
+		(net 104)
+		(uuid "59b033e2-a1dc-4053-83eb-b3b407e473a9")
+	)
+	(segment
+		(start 99.3 134.1)
+		(end 99.675 134.325)
+		(width 0.250000)
+		(layer "F.Cu")
+		(net 104)
+		(uuid "d0078037-ae86-4a2b-badb-e5b0d70d3206")
+	)
+	(segment
+		(start 99.675 134.325)
+		(end 100.35 134.325)
+		(width 0.250000)
+		(layer "F.Cu")
+		(net 104)
+		(uuid "f3ef9e11-3d68-4e2a-accf-71af24c1fab0")
+	)
+	(segment
+		(start 100.35 134.325)
+		(end 100.65 134.1)
+		(width 0.250000)
+		(layer "F.Cu")
+		(net 104)
+		(uuid "b6c12021-9391-4244-9dc3-9a642f772391")
+	)
+	(segment
+		(start 100.65 134.1)
+		(end 113.7 134.1)
+		(width 0.250000)
+		(layer "F.Cu")
+		(net 104)
+		(uuid "3673631b-066d-4ffb-9413-8d4a5156349d")
+	)
+	(segment
+		(start 113.7 134.1)
+		(end 115.425 132.375)
+		(width 0.250000)
+		(layer "F.Cu")
+		(net 104)
+		(uuid "9faa2e01-1f64-4cc8-9bad-f3ce9c87d0cc")
+	)
+	(segment
+		(start 115.425 132.375)
+		(end 115.575 132.3)
+		(width 0.250000)
+		(layer "F.Cu")
+		(net 104)
+		(uuid "13acfd03-fbd4-4419-80a7-49ac46666816")
+	)
+	(segment
+		(start 115.575 132.3)
+		(end 147.525 132.3)
+		(width 0.250000)
+		(layer "F.Cu")
+		(net 104)
+		(uuid "557bb0ea-7dd4-40b6-b99c-a24cd8ff04a7")
+	)
+	(segment
+		(start 147.525 132.3)
+		(end 150.015996 134.784004)
+		(width 0.250000)
+		(layer "F.Cu")
+		(net 104)
+		(uuid "c4ef7653-0aa8-4469-9480-3f64384e022d")
+	)
+	(segment
+		(start 231.475 131.55)
+		(end 210.075 131.55)
+		(width 0.250000)
+		(layer "F.Cu")
+		(net 179)
+		(uuid "7d77bdc8-ca08-4059-babd-65b27dce4f3b")
+	)
+	(segment
+		(start 210.075 131.55)
+		(end 209.625 131.85)
+		(width 0.250000)
+		(layer "F.Cu")
+		(net 179)
+		(uuid "47745f1a-36ec-4ec1-81fc-c65e8e088eaf")
+	)
+	(segment
+		(start 209.625 131.85)
+		(end 207.75 133.725)
+		(width 0.250000)
+		(layer "F.Cu")
+		(net 179)
+		(uuid "5e5eaa2e-b810-4aa1-8c8c-49cd736c8fce")
+	)
+	(segment
+		(start 207.75 133.725)
+		(end 205.5 133.725)
+		(width 0.250000)
+		(layer "F.Cu")
+		(net 179)
+		(uuid "6e445e96-3754-437e-b164-1d7dde680cbe")
+	)
+	(segment
+		(start 205.5 133.725)
+		(end 205.425 133.8)
+		(width 0.250000)
+		(layer "F.Cu")
+		(net 179)
+		(uuid "a642325c-bf9a-4d6f-9e78-f994357f22de")
+	)
+	(segment
+		(start 205.425 133.8)
+		(end 186.675 133.8)
+		(width 0.250000)
+		(layer "F.Cu")
+		(net 179)
+		(uuid "e2798a64-d135-4f34-a73d-3e122b86786b")
+	)
+	(segment
+		(start 186.675 133.8)
+		(end 184.275 131.4)
+		(width 0.250000)
+		(layer "F.Cu")
+		(net 179)
+		(uuid "81820979-e9ee-491e-965a-7933042cd731")
+	)
+	(segment
+		(start 184.275 131.4)
+		(end 183.45 131.4)
+		(width 0.250000)
+		(layer "F.Cu")
+		(net 179)
+		(uuid "2944b536-19b3-4698-8ffe-f46a8668c7df")
+	)
+	(segment
+		(start 279.874745 159.58074)
+		(end 279.7 159.7)
+		(width 0.250000)
+		(layer "F.Cu")
+		(net 86)
+		(uuid "98bfe6fa-9c66-45ca-b028-a47f06714cd9")
+	)
+	(segment
+		(start 279.7 159.7)
+		(end 279.2 160.2)
+		(width 0.250000)
+		(layer "F.Cu")
+		(net 86)
+		(uuid "82fd8dda-7e04-4f61-bafc-218e36896194")
+	)
+	(segment
+		(start 279.2 160.2)
+		(end 277.7 161.7)
+		(width 0.250000)
+		(layer "In2.Cu")
+		(net 86)
+		(uuid "bf45c0f6-412b-4ef9-b6c9-5cc7c09f9244")
+	)
+	(segment
+		(start 277.7 161.7)
+		(end 275.9 161.7)
+		(width 0.250000)
+		(layer "In2.Cu")
+		(net 86)
+		(uuid "98e17f32-12b1-4cef-94e0-fc224effe7dc")
+	)
+	(segment
+		(start 275.9 161.7)
+		(end 270.6 161.7)
+		(width 0.250000)
+		(layer "F.Cu")
+		(net 86)
+		(uuid "364a29a6-61ba-44f3-98ce-2798cf9aa5e4")
+	)
+	(segment
+		(start 270.6 161.7)
+		(end 270.3 161.8)
+		(width 0.250000)
+		(layer "F.Cu")
+		(net 86)
+		(uuid "b201d083-7541-493f-8ff2-69668607e25c")
+	)
+	(segment
+		(start 270.3 161.8)
+		(end 269.2 162.9)
+		(width 0.250000)
+		(layer "F.Cu")
+		(net 86)
+		(uuid "591eebcd-f0da-4a18-a5b5-64b03ab1017a")
+	)
+	(segment
+		(start 269.2 162.9)
+		(end 269.085 162.95)
+		(width 0.250000)
+		(layer "F.Cu")
+		(net 86)
+		(uuid "2330e8b7-7441-445c-befb-c0e1977b71e1")
+	)
+	(segment
+		(start 155 139.0875)
+		(end 155 140.2)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 23)
+		(uuid "15a95f62-7147-4735-a8d9-8a558bb46b3e")
+	)
+	(segment
+		(start 155 140.2)
+		(end 155.15 140.5)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 23)
+		(uuid "d5dca8be-9b68-4f45-b0ee-8bd1e47a5fbc")
+	)
+	(segment
+		(start 155.15 140.5)
+		(end 155.15 140.95)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 23)
+		(uuid "5959d959-c3eb-4549-acc1-5c0cba63de06")
+	)
+	(segment
+		(start 155.15 140.95)
+		(end 155 141.25)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 23)
+		(uuid "cde35bd1-fc3c-4ec8-b344-57b32dfa89cd")
+	)
+	(segment
+		(start 155 141.25)
+		(end 155 145.618843)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 23)
+		(uuid "070d5f51-fd47-4d31-b052-6652e1ae25a7")
+	)
+	(segment
+		(start 136.725 128.925)
+		(end 136.8 128.95)
+		(width 0.300000)
+		(layer "In2.Cu")
+		(net 88)
+		(uuid "cc11ccf0-82a7-4ecb-98f9-4ff84510ebb3")
+	)
+	(segment
+		(start 136.8 128.95)
+		(end 145.35 128.95)
+		(width 0.300000)
+		(layer "In2.Cu")
+		(net 88)
+		(uuid "106aae38-4e88-412a-87e6-0810bfa3dccd")
+	)
+	(segment
+		(start 145.35 128.95)
+		(end 145.6 129.1)
+		(width 0.300000)
+		(layer "In2.Cu")
+		(net 88)
+		(uuid "a1069d47-2f5e-406c-95ce-9b438e0c0f24")
+	)
+	(segment
+		(start 145.6 129.1)
+		(end 146.2 129.1)
+		(width 0.300000)
+		(layer "In2.Cu")
+		(net 88)
+		(uuid "b24ca2e4-0ba1-41b1-8c1a-afb0c5d8185d")
+	)
+	(segment
+		(start 146.2 129.1)
+		(end 146.45 128.95)
+		(width 0.300000)
+		(layer "In2.Cu")
+		(net 88)
+		(uuid "bd6602b9-8488-4b00-8bfc-09c8c42c754e")
+	)
+	(segment
+		(start 146.45 128.95)
+		(end 172.3 128.95)
+		(width 0.300000)
+		(layer "In2.Cu")
+		(net 88)
+		(uuid "6255ddb8-fecf-40f0-ae18-cdc5556cd68e")
+	)
+	(segment
+		(start 172.3 128.95)
+		(end 172.35 128.9)
+		(width 0.300000)
+		(layer "In2.Cu")
+		(net 88)
+		(uuid "27542dd3-0a97-41a5-9c59-d8bd4d05f08e")
+	)
+	(segment
+		(start 172.35 128.9)
+		(end 172.9 128.9)
+		(width 0.300000)
+		(layer "In2.Cu")
+		(net 88)
+		(uuid "8684dcbc-c7e4-4b2d-bcba-c863cabb865b")
+	)
+	(segment
+		(start 172.9 128.9)
+		(end 172.95 128.95)
+		(width 0.300000)
+		(layer "In2.Cu")
+		(net 88)
+		(uuid "750c48b3-b241-483d-b563-43a0b781fee3")
+	)
+	(segment
+		(start 172.95 128.95)
+		(end 183.35 128.95)
+		(width 0.300000)
+		(layer "In2.Cu")
+		(net 88)
+		(uuid "8fea9335-0f41-441b-a530-7085d1144b4c")
+	)
+	(segment
+		(start 183.35 128.95)
+		(end 183.425 128.925)
+		(width 0.300000)
+		(layer "In2.Cu")
+		(net 88)
+		(uuid "8268d25c-3608-42f0-9929-f141c70a37c5")
+	)
+	(segment
+		(start 158.7 161.1)
+		(end 159.1 160.7)
+		(width 0.250000)
+		(layer "B.Cu")
+		(net 248)
+		(uuid "35a41cca-00c5-4592-8ec4-619943f436bd")
+	)
+	(segment
+		(start 159.1 160.7)
+		(end 159.65 160.15)
+		(width 0.250000)
+		(layer "B.Cu")
+		(net 248)
+		(uuid "5e97bfb0-5da0-4805-bcd0-f3c9ade3034f")
+	)
+	(segment
+		(start 159.65 160.15)
+		(end 160.2 159.6)
+		(width 0.250000)
+		(layer "B.Cu")
+		(net 248)
+		(uuid "6c9bef84-689d-499a-ab8d-c3e83a90b8a7")
+	)
+	(segment
+		(start 160.2 159.6)
+		(end 160.35 159.2)
+		(width 0.250000)
+		(layer "B.Cu")
+		(net 248)
+		(uuid "1d611a39-a4fe-4ab2-aa56-558f59dcc734")
+	)
+	(segment
+		(start 160.35 159.2)
+		(end 160.55 158.9)
+		(width 0.250000)
+		(layer "B.Cu")
+		(net 248)
+		(uuid "de478709-93b3-485b-b224-b255e6a50941")
+	)
+	(segment
+		(start 160.55 158.9)
+		(end 167.25 152.2)
+		(width 0.250000)
+		(layer "B.Cu")
+		(net 248)
+		(uuid "ecc48e11-6611-448d-9ff1-925070bfbdce")
+	)
+	(segment
+		(start 167.25 152.2)
+		(end 167.6 152.2)
+		(width 0.250000)
+		(layer "B.Cu")
+		(net 248)
+		(uuid "82d4c570-6478-49ee-9c4e-7ccb18781c26")
+	)
+	(segment
+		(start 170.3 131.015702)
+		(end 171.4 129.9)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 248)
+		(uuid "4fcf3383-2f57-4460-afea-3b9361b1ebaa")
+	)
+	(segment
+		(start 171.4 129.9)
+		(end 171.4 129.85)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 248)
+		(uuid "74a00bc7-9932-4a10-b759-79985edfce00")
+	)
+	(segment
+		(start 171.4 129.85)
+		(end 171.8 129.45)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 248)
+		(uuid "c36ff426-e179-4145-980e-5d3d1bf14ffb")
+	)
+	(segment
+		(start 171.8 129.45)
+		(end 171.95 129.05)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 248)
+		(uuid "15c61e8a-8eaf-452c-add7-55a2938fb44b")
+	)
+	(segment
+		(start 171.95 129.05)
+		(end 172.8 128.2)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 248)
+		(uuid "3ee04d24-f63b-436d-8fca-ea3c7a64c13b")
+	)
+	(segment
+		(start 172.8 128.2)
+		(end 173.115702 128.2)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 248)
+		(uuid "4551321d-f81a-4e3c-a6fb-d3bd84dc9fe7")
+	)
+	(segment
+		(start 218 155.2)
+		(end 226.6 155.2)
+		(width 0.250000)
+		(layer "In2.Cu")
+		(net 209)
+		(uuid "9e53a427-701f-4b71-ae84-33daf463fa10")
+	)
+	(segment
+		(start 226.6 155.2)
+		(end 226.85 155.1)
+		(width 0.250000)
+		(layer "In2.Cu")
+		(net 209)
+		(uuid "53a9088f-9a51-4683-8898-a5ff376d7df7")
+	)
+	(segment
+		(start 226.85 155.1)
+		(end 227.55 155.1)
+		(width 0.250000)
+		(layer "In2.Cu")
+		(net 209)
+		(uuid "7d7eac6a-2676-4684-ab69-7d1007911d55")
+	)
+	(segment
+		(start 227.55 155.1)
+		(end 227.8 155.2)
+		(width 0.250000)
+		(layer "In2.Cu")
+		(net 209)
+		(uuid "908a1ebd-55bb-43e5-836d-d9774c6b9483")
+	)
+	(segment
+		(start 227.8 155.2)
+		(end 240.1 155.2)
+		(width 0.250000)
+		(layer "In2.Cu")
+		(net 209)
+		(uuid "e81d70a9-d881-432d-9183-c4703966f239")
+	)
+	(segment
+		(start 208.624 148.701)
+		(end 208.6 148.75)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 205)
+		(uuid "36af6de4-34e9-467e-a160-3cd38632ba4e")
+	)
+	(segment
+		(start 208.6 148.75)
+		(end 208.6 150.45)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 205)
+		(uuid "3866bb6d-ed5c-47bb-aab9-bdc93517159d")
+	)
+	(segment
+		(start 208.6 150.45)
+		(end 208.7 150.9)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 205)
+		(uuid "4b1211bb-0c22-477e-a877-007a9a52c99d")
+	)
+	(segment
+		(start 208.7 150.9)
+		(end 208.7 151.55)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 205)
+		(uuid "905a9b94-7215-4e01-8750-88a1c1caabb5")
+	)
+	(segment
+		(start 208.7 151.55)
+		(end 208.6 151.75)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 205)
+		(uuid "960755ab-2611-45c7-8880-b86940360c85")
+	)
+	(segment
+		(start 208.6 151.75)
+		(end 208.6 163.75)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 205)
+		(uuid "f4f19bb0-e37e-4735-a044-7e3a3c345c2d")
+	)
+	(segment
+		(start 208.6 163.75)
+		(end 208.624 163.777396)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 205)
+		(uuid "38e719c3-f3b2-4076-b35e-a8baf11dae43")
+	)
+	(segment
+		(start 258.180872 138.919128)
+		(end 257.4 139.7)
+		(width 0.250000)
+		(layer "In2.Cu")
+		(net 204)
+		(uuid "ae85eba7-db98-4734-9bfa-ebfc7b5f1b52")
+	)
+	(segment
+		(start 257.4 139.7)
+		(end 224.15 139.7)
+		(width 0.250000)
+		(layer "In2.Cu")
+		(net 204)
+		(uuid "df61b543-dffa-4d3c-807d-0f6072dd1cb5")
+	)
+	(segment
+		(start 224.15 139.7)
+		(end 224.1 139.75)
+		(width 0.250000)
+		(layer "In2.Cu")
+		(net 204)
+		(uuid "1211db09-e4cf-4181-a6c3-35624dd9326b")
+	)
+	(segment
+		(start 224.1 139.75)
+		(end 213.21438 139.751)
+		(width 0.250000)
+		(layer "In2.Cu")
+		(net 204)
+		(uuid "fffdda82-208d-4f37-bb4d-83d7ba3503a7")
+	)
+	(segment
+		(start 187.4 165.6)
+		(end 187.4 150.15)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 161)
+		(uuid "90ef4369-be09-471d-b720-d72b1cbc14b3")
+	)
+	(segment
+		(start 187.4 150.15)
+		(end 187.35 150.1)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 161)
+		(uuid "08f5fdcf-c5cb-41e1-af3f-f409a5f7250a")
+	)
+	(segment
+		(start 187.35 150.1)
+		(end 187.35 149.4)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 161)
+		(uuid "189f9740-7b98-413b-b2dc-3e27f4e5547e")
+	)
+	(segment
+		(start 187.35 149.4)
+		(end 187.4 149.35)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 161)
+		(uuid "911ae8f5-ab24-4e0e-bdd2-1911550d6804")
+	)
+	(segment
+		(start 187.4 149.35)
+		(end 187.4 140.75)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 161)
+		(uuid "8aa4d253-3a26-46b0-967f-6007b00f7a27")
+	)
+	(segment
+		(start 173.626 154.282317)
+		(end 169.45 158.45)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 141)
+		(uuid "20c5c4eb-d892-47a8-8d7f-af1061bf00cf")
+	)
+	(segment
+		(start 169.45 158.45)
+		(end 169.3 158.8)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 141)
+		(uuid "2b5ffb2e-e5c6-48bc-b363-4ef8f2e08456")
+	)
+	(segment
+		(start 169.3 158.8)
+		(end 169.25 158.9)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 141)
+		(uuid "57e47d49-031b-4553-9b66-cc224789c9b5")
+	)
+	(segment
+		(start 169.25 158.9)
+		(end 161.45 166.7)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 141)
+		(uuid "9ee94d4d-9135-4598-b9d7-a28915341512")
+	)
+	(segment
+		(start 161.45 166.7)
+		(end 161.208317 166.7)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 141)
+		(uuid "9666b522-c5f7-40fc-9d32-64f30a99b277")
+	)
+	(segment
+		(start 157.207329 148.092671)
+		(end 157.15 148.1)
+		(width 0.250000)
+		(layer "In2.Cu")
+		(net 132)
+		(uuid "904b2274-5d25-4042-8478-5af22d01ec70")
+	)
+	(segment
+		(start 157.15 148.1)
+		(end 153.4 151.85)
+		(width 0.250000)
+		(layer "In2.Cu")
+		(net 132)
+		(uuid "477cf21b-4624-4170-bbff-c5c381c1e5d8")
+	)
+	(segment
+		(start 153.4 151.85)
+		(end 152.95 151.85)
+		(width 0.250000)
+		(layer "In2.Cu")
+		(net 132)
+		(uuid "6c6d1605-a850-4063-b082-5c3356ef8f45")
+	)
+	(segment
+		(start 152.95 151.85)
+		(end 152.9 151.9)
+		(width 0.250000)
+		(layer "In2.Cu")
+		(net 132)
+		(uuid "70591f7d-63c5-4f0c-8eda-328ea33fa4c9")
+	)
+	(segment
+		(start 152.9 151.9)
+		(end 146.925 151.9)
+		(width 0.250000)
+		(layer "In2.Cu")
+		(net 132)
+		(uuid "ddc51005-3d74-40df-8cd5-06c39ceaf2bb")
+	)
+	(segment
+		(start 128.8 159)
+		(end 128.45 159.35)
+		(width 0.250000)
+		(layer "B.Cu")
+		(net 122)
+		(uuid "4d8e27d2-1623-4361-b950-cb38f7f0fd93")
+	)
+	(segment
+		(start 128.45 159.35)
+		(end 128.45 159.8)
+		(width 0.250000)
+		(layer "B.Cu")
+		(net 122)
+		(uuid "54157db7-5933-4efd-85e8-71bbded3966f")
+	)
+	(segment
+		(start 128.45 159.8)
+		(end 127.6 160.65)
+		(width 0.250000)
+		(layer "B.Cu")
+		(net 122)
+		(uuid "302e17d8-b11a-4028-be4b-3e253c051e9b")
+	)
+	(segment
+		(start 127.6 160.65)
+		(end 127.45 161.05)
+		(width 0.250000)
+		(layer "B.Cu")
+		(net 122)
+		(uuid "b21b19ff-72c6-4c7a-96b7-cd980212260d")
+	)
+	(segment
+		(start 127.45 161.05)
+		(end 127.35 161.2)
+		(width 0.250000)
+		(layer "B.Cu")
+		(net 122)
+		(uuid "57b60a1d-157e-4f95-9520-c5f966714911")
+	)
+	(segment
+		(start 127.35 161.2)
+		(end 125.6 162.95)
+		(width 0.250000)
+		(layer "B.Cu")
+		(net 122)
+		(uuid "5a636f60-b8c5-48cd-b6f3-2cff51a4f577")
+	)
+	(segment
+		(start 125.6 162.95)
+		(end 125.6 163.2)
+		(width 0.250000)
+		(layer "B.Cu")
+		(net 122)
+		(uuid "284e02d2-b5a0-4244-9e72-1b94de456fcd")
+	)
+	(segment
+		(start 136.251 129.374)
+		(end 136.25 133.8)
+		(width 0.300000)
+		(layer "In1.Cu")
+		(net 88)
+		(uuid "3606868b-f013-4bfe-aa95-bfb236f93172")
+	)
+	(segment
+		(start 136.25 133.8)
+		(end 136.05 134.15)
+		(width 0.300000)
+		(layer "In1.Cu")
+		(net 88)
+		(uuid "497447b2-e089-4c32-be14-a8605536fa7a")
+	)
+	(segment
+		(start 136.05 134.15)
+		(end 136.05 134.6)
+		(width 0.300000)
+		(layer "In1.Cu")
+		(net 88)
+		(uuid "a9bfac56-0e43-48db-afc6-b2672263dafe")
+	)
+	(segment
+		(start 136.05 134.6)
+		(end 136.25 134.95)
+		(width 0.300000)
+		(layer "In1.Cu")
+		(net 88)
+		(uuid "dc2dcbba-6106-4ca6-ad9e-6472228e12bf")
+	)
+	(segment
+		(start 136.25 134.95)
+		(end 136.251 145.349)
+		(width 0.300000)
+		(layer "In1.Cu")
+		(net 88)
+		(uuid "d1556a46-b8c4-4e37-8c66-46b6e98700e0")
+	)
+	(segment
+		(start 172.725 129.576)
+		(end 172.75 130)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 93)
+		(uuid "8f563695-cdd7-4901-9f16-6c517ba2421c")
+	)
+	(segment
+		(start 172.75 130)
+		(end 172.8 130.05)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 93)
+		(uuid "5aed865c-5bf4-461f-bced-3e724c1a592a")
+	)
+	(segment
+		(start 172.8 130.05)
+		(end 172.8 130.5)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 93)
+		(uuid "ac69e3ad-fa81-4626-8934-e6b9c97931f4")
+	)
+	(segment
+		(start 172.8 130.5)
+		(end 172.6 130.85)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 93)
+		(uuid "278f83f4-07ce-46b1-a26c-1db7c2fc1ad4")
+	)
+	(segment
+		(start 172.6 130.85)
+		(end 172.6 136.4)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 93)
+		(uuid "0d14f75b-f13e-4233-977f-da5540c5508c")
+	)
+	(segment
+		(start 172.6 136.4)
+		(end 172.8 136.75)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 93)
+		(uuid "7d0a741f-03b0-49f0-b7ff-192d61ad4bc9")
+	)
+	(segment
+		(start 172.8 136.75)
+		(end 172.8 137.2)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 93)
+		(uuid "97926c2b-1b0e-443d-b12f-211ab5d0513b")
+	)
+	(segment
+		(start 172.8 137.2)
+		(end 172.6 137.55)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 93)
+		(uuid "33da1786-ad89-40d8-a52b-285a6a6785c8")
+	)
+	(segment
+		(start 172.6 137.55)
+		(end 172.6 144.9)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 93)
+		(uuid "e90da193-0479-49b5-bac1-5b7f1421091c")
+	)
+	(segment
+		(start 172.6 144.9)
+		(end 172.625 144.946816)
+		(width 0.250000)
+		(layer "In1.Cu")
+		(net 93)
+		(uuid "5a0d80d4-13e4-4679-8604-856ccc451c0f")
+	)
+	(segment
+		(start 119.75 127.3)
+		(end 145.55 127.3)
+		(width 0.300000)
+		(layer "In2.Cu")
+		(net 89)
+		(uuid "2346f4d7-5f40-4b31-bad9-d17c5418d060")
+	)
+	(segment
+		(start 145.55 127.3)
+		(end 145.6 127.25)
+		(width 0.300000)
+		(layer "In2.Cu")
+		(net 89)
+		(uuid "f74916ba-9c10-4061-ae39-6191726e4950")
+	)
+	(segment
+		(start 145.6 127.25)
+		(end 146.2 127.25)
+		(width 0.300000)
+		(layer "In2.Cu")
+		(net 89)
+		(uuid "f6410481-bde9-4311-8102-5a35ebdbc038")
+	)
+	(segment
+		(start 146.2 127.25)
+		(end 146.25 127.3)
+		(width 0.300000)
+		(layer "In2.Cu")
+		(net 89)
+		(uuid "d10f84aa-3b44-462b-abe3-2bbae93801a6")
+	)
+	(segment
+		(start 146.25 127.3)
+		(end 210.825 127.3)
+		(width 0.300000)
+		(layer "In2.Cu")
+		(net 89)
+		(uuid "7572ca0d-0fad-4d52-99a8-e03640bf8732")
+	)
+	(segment
+		(start 217.75 150.55)
+		(end 219.4 150.55)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 42)
+		(uuid "62a10cfc-52e5-4f19-9741-967872b3ff7a")
+	)
+	(segment
+		(start 219.4 150.55)
+		(end 219.8 150.35)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 42)
+		(uuid "c0f5d99f-c8e7-4e5b-a6f2-8c6b1eb05f6d")
+	)
+	(segment
+		(start 219.8 150.35)
+		(end 220.25 150.4)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 42)
+		(uuid "6235a71d-56b6-442d-873c-36cbd3715a9c")
+	)
+	(segment
+		(start 220.25 150.4)
+		(end 220.6 150.55)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 42)
+		(uuid "9524228f-bbd6-4303-a659-7bd16e37bfb7")
+	)
+	(segment
+		(start 220.6 150.55)
+		(end 222.438954 150.55)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 42)
+		(uuid "2ca90c6f-b791-418a-bc74-e4160ef9e914")
+	)
+	(segment
+		(start 257.5 154.5)
+		(end 258.05 155.05)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 58)
+		(uuid "ba3650d5-41de-459a-8b3a-73c0bea29f1c")
+	)
+	(segment
+		(start 258.05 155.05)
+		(end 258.85 155.05)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 58)
+		(uuid "6865f20e-7e72-470f-8721-7e277758b2b0")
+	)
+	(segment
+		(start 258.85 155.05)
+		(end 259.2 155.3)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 58)
+		(uuid "381a4c3b-89e7-4695-a731-ff51958eec0d")
+	)
+	(segment
+		(start 259.2 155.3)
+		(end 261.669223 155.2865)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 58)
+		(uuid "1af277a4-b311-4938-abf9-0f60e1cdcbd1")
+	)
+	(segment
+		(start 278.735845 144.261023)
+		(end 280.15 145.7)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 55)
+		(uuid "e978c102-533a-4b4d-bb4e-1d965b603b1f")
+	)
+	(segment
+		(start 280.15 145.7)
+		(end 280.25 146.15)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 55)
+		(uuid "9772137d-b9f5-4acb-8a53-22655f1d9014")
+	)
+	(segment
+		(start 280.25 146.15)
+		(end 281.1 147)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 55)
+		(uuid "19873dfd-65b2-4e72-a166-db04869347b7")
+	)
+	(segment
+		(start 281.1 147)
+		(end 281.474822 147)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 55)
+		(uuid "9fadf980-894a-481b-a260-639011195697")
+	)
+	(segment
+		(start 241.290601 145.5885)
+		(end 241.45 145.7)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 43)
+		(uuid "047ab1af-f890-4658-be1a-38deb57f51c9")
+	)
+	(segment
+		(start 241.45 145.7)
+		(end 242.5 145.7)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 43)
+		(uuid "c2b6fe6b-84a5-4f85-b6ff-4deff4a89b3d")
+	)
+	(segment
+		(start 242.5 145.7)
+		(end 242.95 145.85)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 43)
+		(uuid "90f51050-8d52-46a5-96ab-993525bb76b4")
+	)
+	(segment
+		(start 242.95 145.85)
+		(end 243.1 145.95)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 43)
+		(uuid "035501d3-e0d1-4fce-a00f-b5ceb5272a57")
+	)
+	(segment
+		(start 243.1 145.95)
+		(end 244.95 145.95)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 43)
+		(uuid "87ab27c7-975d-4a5d-bcea-49d76cb9c3df")
+	)
+	(segment
+		(start 244.95 145.95)
+		(end 245.4 146.4)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 43)
+		(uuid "f4108d5d-c7ef-4b60-904f-ab7d078f9cfe")
+	)
+	(segment
+		(start 245.4 146.4)
+		(end 245.9 146.4)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 43)
+		(uuid "3c93e25a-fe32-42e2-8444-90875ae11a5e")
+	)
+	(segment
+		(start 245.9 146.4)
+		(end 245.95 146.375)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 43)
+		(uuid "085b3b37-513b-4618-85fa-cfa57a3ad4a3")
+	)
+	(segment
+		(start 171.397383 144.347383)
+		(end 170.75 144.35)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 26)
+		(uuid "cf4b355f-d31f-43b0-99cd-0eed5d830777")
+	)
+	(segment
+		(start 170.75 144.35)
+		(end 170.35 144.15)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 26)
+		(uuid "3523a6c3-9739-46e2-972b-200d5800ecc9")
+	)
+	(segment
+		(start 170.35 144.15)
+		(end 169.9 144.1)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 26)
+		(uuid "ff9fb9d1-1266-472e-81e0-0c0fe4aa40d9")
+	)
+	(segment
+		(start 169.9 144.1)
+		(end 169.55 144.25)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 26)
+		(uuid "96051ee4-cfca-4f51-8afb-5edf10a12ff3")
+	)
+	(segment
+		(start 169.55 144.25)
+		(end 169.45 144.35)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 26)
+		(uuid "788c107c-5d95-474a-a11b-196748fd20fa")
+	)
+	(segment
+		(start 169.45 144.35)
+		(end 167.930104 144.347383)
+		(width 0.300000)
+		(layer "B.Cu")
+		(net 26)
+		(uuid "60e14b65-1ce2-42f5-9d72-8a9fe5e7e56e")
+	)
+	(segment
+		(start 115.267872 154.700001)
+		(end 115.6 154.8)
+		(width 0.250000)
+		(layer "B.Cu")
+		(net 17)
+		(uuid "b5f92c47-d3a3-4e42-b7ba-f6eb07fe63c7")
+	)
+	(segment
+		(start 115.6 154.8)
+		(end 117.45 156.65)
+		(width 0.250000)
+		(layer "B.Cu")
+		(net 17)
+		(uuid "35d260c4-ab42-4e82-86df-56d4805ab1c9")
+	)
+	(segment
+		(start 117.45 156.65)
+		(end 117.473453 156.905582)
+		(width 0.250000)
+		(layer "B.Cu")
+		(net 17)
+		(uuid "e08b2555-6c5d-4f21-b6ff-04d584606480")
+	)
+	(segment
+		(start 99.970061 144.347383)
+		(end 101.2 145.6)
+		(width 0.250000)
+		(layer "B.Cu")
+		(net 3)
+		(uuid "7554f574-6628-4d70-bed0-ea207abb89d2")
+	)
+	(segment
+		(start 101.2 145.6)
+		(end 101.25 146)
+		(width 0.250000)
+		(layer "B.Cu")
+		(net 3)
+		(uuid "f123c583-0bc2-40ef-89d1-49682f9f3d8d")
+	)
+	(segment
+		(start 101.25 146)
+		(end 102.15 146.9)
+		(width 0.250000)
+		(layer "B.Cu")
+		(net 3)
+		(uuid "7eabcec7-a57c-41ab-b7f8-a0d349b19791")
+	)
+	(segment
+		(start 102.15 146.9)
+		(end 102.510178 146.8875)
+		(width 0.250000)
+		(layer "B.Cu")
+		(net 3)
+		(uuid "02ac9357-4ecd-48bf-92ec-c88215a0c6e8")
+	)
+	(segment
+		(start 149.3 162.075)
+		(end 150.2 161.506)
+		(width 0.8)
+		(layer "B.Cu")
+		(net 63)
+		(uuid "4c73034b-cd94-47df-bbdd-404963c827f5")
+	)
+	(segment
+		(start 150.2 161.506)
+		(end 150.85 160.856)
+		(width 0.8)
+		(layer "B.Cu")
+		(net 63)
+		(uuid "0459e42e-9683-42e2-beb3-8423d3b14ed5")
 	)
 	(segment
 		(start 88.05 139.375)
@@ -57561,14 +58594,7 @@
 		(net 3)
 		(uuid "64e1cc70-9cb3-4c36-9f9f-06fad1024a40")
 	)
-	(segment
-		(start 99.970061 144.347383)
-		(end 102.510178 146.8875)
-		(width 0.25)
-		(layer "B.Cu")
-		(net 3)
-		(uuid "7fe7f44c-0f79-47b9-9d55-9b4ba52e252c")
-	)
+
 	(segment
 		(start 81.763343 155.5)
 		(end 83.168925 156.905582)
@@ -57881,14 +58907,7 @@
 		(net 17)
 		(uuid "49fa1a97-0d66-408f-b1ad-bb1c10452f7d")
 	)
-	(segment
-		(start 115.267872 154.700001)
-		(end 117.473453 156.905582)
-		(width 0.25)
-		(layer "B.Cu")
-		(net 17)
-		(uuid "8707003e-d6d4-48f2-ab1c-c690cca28cca")
-	)
+
 	(segment
 		(start 118.921448 156.905582)
 		(end 119.168925 156.658105)
@@ -58025,14 +59044,7 @@
 		(net 22)
 		(uuid "af26dbc2-0dc9-42c2-ae2e-305a21489a64")
 	)
-	(segment
-		(start 155 139.0875)
-		(end 155 145.618843)
-		(width 0.3)
-		(layer "B.Cu")
-		(net 23)
-		(uuid "1699ef69-d205-46af-883c-6dc6f9ca06e2")
-	)
+
 	(segment
 		(start 155 145.618843)
 		(end 154.480016 146.138827)
@@ -58113,14 +59125,7 @@
 		(net 25)
 		(uuid "153877c8-4e54-4919-96d6-cfd13339e505")
 	)
-	(segment
-		(start 171.397383 144.347383)
-		(end 167.930104 144.347383)
-		(width 0.3)
-		(layer "B.Cu")
-		(net 26)
-		(uuid "0b5619db-584d-4660-9479-57996a33b14b")
-	)
+
 	(segment
 		(start 173.55 146.5)
 		(end 171.397383 144.347383)
@@ -58457,30 +59462,9 @@
 		(net 42)
 		(uuid "6a00d169-c0c9-4e09-b254-6dc0cd0ccdd2")
 	)
-	(segment
-		(start 217.75 150.55)
-		(end 222.438954 150.55)
-		(width 0.3)
-		(layer "B.Cu")
-		(net 42)
-		(uuid "a67368ce-bab2-497d-877d-54b996823cd2")
-	)
-	(segment
-		(start 245.1635 145.5885)
-		(end 245.95 146.375)
-		(width 0.3)
-		(layer "B.Cu")
-		(net 43)
-		(uuid "4d7e72f6-1aff-4cfc-8433-f3d5c78eb4b9")
-	)
-	(segment
-		(start 241.290601 145.5885)
-		(end 245.1635 145.5885)
-		(width 0.3)
-		(layer "B.Cu")
-		(net 43)
-		(uuid "bb3bdad9-5413-4eee-9ded-8b4490dc5129")
-	)
+
+
+
 	(segment
 		(start 239.963124 144.261023)
 		(end 241.290601 145.5885)
@@ -58713,14 +59697,7 @@
 		(net 55)
 		(uuid "bbe21527-c822-40ce-8f06-18c25aeb0294")
 	)
-	(segment
-		(start 278.735845 144.261023)
-		(end 281.474822 147)
-		(width 0.3)
-		(layer "B.Cu")
-		(net 55)
-		(uuid "e1e3f8e0-3d25-44dc-a1ce-4e1e06f8dd35")
-	)
+
 	(segment
 		(start 279.007586 151.003805)
 		(end 282.05 154.046219)
@@ -58777,22 +59754,8 @@
 		(net 58)
 		(uuid "2049a7e5-3d52-4ba2-8446-2382434753fd")
 	)
-	(segment
-		(start 257.5 154.5)
-		(end 258.2865 155.2865)
-		(width 0.3)
-		(layer "B.Cu")
-		(net 58)
-		(uuid "4f41e762-dc19-4815-9a52-e8830b6377ea")
-	)
-	(segment
-		(start 258.2865 155.2865)
-		(end 261.669223 155.2865)
-		(width 0.3)
-		(layer "B.Cu")
-		(net 58)
-		(uuid "8da6f950-fb2f-4ad4-b0d8-d107779fc7ad")
-	)
+
+
 	(segment
 		(start 264.5 140.5)
 		(end 262.513036 142.486964)
@@ -58842,7 +59805,7 @@
 		(uuid "e139e9c8-968a-440a-a7f9-828b4b2490ad")
 	)
 	(segment
-		(start 205.649 132.774)
+		(start 205.649 131.5)
 		(end 212 139.125)
 		(width 0.25)
 		(layer "B.Cu")
@@ -58874,8 +59837,8 @@
 		(uuid "dc666d02-c6d1-4ed9-a170-7cf22cf935c6")
 	)
 	(segment
-		(start 196.074 132.774)
-		(end 205.649 132.774)
+		(start 196.074 131.5)
+		(end 205.649 131.5)
 		(width 0.25)
 		(layer "B.Cu")
 		(net 62)
@@ -58883,7 +59846,7 @@
 	)
 	(segment
 		(start 194.6 131.3)
-		(end 196.074 132.774)
+		(end 196.074 131.5)
 		(width 0.25)
 		(layer "B.Cu")
 		(net 62)
@@ -60859,7 +61822,7 @@
 	(segment
 		(start 141.875 163)
 		(end 148.125 163)
-		(width 0.8)
+		(width 1)
 		(layer "B.Cu")
 		(net 63)
 		(uuid "26ff5b06-1dda-4a3f-ac7a-188a600b44ea")
@@ -60867,7 +61830,7 @@
 	(segment
 		(start 149.3 162.075)
 		(end 148.375 163)
-		(width 0.5)
+		(width 1)
 		(layer "B.Cu")
 		(net 63)
 		(uuid "9806aaa5-27ca-448a-9856-7df05c9c5dec")
@@ -61727,38 +62690,10 @@
 		(net 85)
 		(uuid "7280db0c-bfaa-491d-bdc3-34f04d1d9e28")
 	)
-	(segment
-		(start 278.715775 161.69572)
-		(end 279.874745 160.53675)
-		(width 0.25)
-		(layer "F.Cu")
-		(net 86)
-		(uuid "06a92f39-34ad-4739-89c9-c05404a45505")
-	)
-	(segment
-		(start 279.874745 160.53675)
-		(end 279.874745 159.58074)
-		(width 0.25)
-		(layer "F.Cu")
-		(net 86)
-		(uuid "4bc5cea6-0d14-4724-83ca-14347283fcc9")
-	)
-	(segment
-		(start 269.085 162.95)
-		(end 270.33928 161.69572)
-		(width 0.25)
-		(layer "F.Cu")
-		(net 86)
-		(uuid "77f53c22-0dfc-4c5b-b280-87d8da44ea79")
-	)
-	(segment
-		(start 270.33928 161.69572)
-		(end 278.715775 161.69572)
-		(width 0.25)
-		(layer "F.Cu")
-		(net 86)
-		(uuid "a0fd7d4c-0f5d-42b4-8e7b-e7b3b337db7b")
-	)
+
+
+
+
 	(segment
 		(start 277.802923 160.096928)
 		(end 277.802923 159.140918)
@@ -61861,14 +62796,7 @@
 		(net 88)
 		(uuid "b7a6f6d3-47dd-41c2-932c-d616794e476d")
 	)
-	(segment
-		(start 136.251 129.374)
-		(end 136.251 145.349)
-		(width 0.3)
-		(layer "In1.Cu")
-		(net 88)
-		(uuid "c8e7f98f-d6e0-4aca-acac-2a5b9f5361c1")
-	)
+
 	(segment
 		(start 134.210581 147.389419)
 		(end 134.182397 147.389419)
@@ -61949,14 +62877,7 @@
 		(net 88)
 		(uuid "a5dbb4ed-4310-4913-89b5-0583af8bb993")
 	)
-	(segment
-		(start 136.725 128.925)
-		(end 183.425 128.925)
-		(width 0.3)
-		(layer "In2.Cu")
-		(net 88)
-		(uuid "eb947c2d-5e08-4574-a1c3-bf74b2aaeca7")
-	)
+
 	(segment
 		(start 213.9 129.1)
 		(end 214.05 129.1)
@@ -62059,14 +62980,7 @@
 		(net 89)
 		(uuid "0925158d-88b0-459f-8ced-78d3ad21d71e")
 	)
-	(segment
-		(start 119.75 127.3)
-		(end 210.825 127.3)
-		(width 0.3)
-		(layer "In2.Cu")
-		(net 89)
-		(uuid "4ace91f8-12c9-48ca-94ae-f058260bdf37")
-	)
+
 	(segment
 		(start 210.825 127.3)
 		(end 211.95 128.425)
@@ -62280,7 +63194,7 @@
 		(uuid "56d9095d-5bd4-44f8-bb94-7743583b89df")
 	)
 	(via
-		(at 172.625 129.576)
+		(at 172.725 129.576)
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
@@ -62330,14 +63244,7 @@
 		(net 93)
 		(uuid "58492505-7615-4499-a42b-33492c65d832")
 	)
-	(segment
-		(start 172.625 129.576)
-		(end 172.625 144.946816)
-		(width 0.25)
-		(layer "In1.Cu")
-		(net 93)
-		(uuid "842d41f3-2976-44a5-9f32-9092c90ec6c6")
-	)
+
 	(segment
 		(start 205.776 133.324)
 		(end 209.35 129.75)
@@ -62387,7 +63294,7 @@
 		(uuid "c3a89d57-dbf5-45e4-a233-ae5ddcb399a4")
 	)
 	(segment
-		(start 172.625 129.576)
+		(start 172.725 129.576)
 		(end 183.376 129.576)
 		(width 0.3)
 		(layer "In2.Cu")
@@ -64547,62 +65454,13 @@
 		(net 104)
 		(uuid "46dbf3ec-616d-45ae-9f2f-279039e36130")
 	)
-	(segment
-		(start 115.51519 132.297)
-		(end 113.721488 134.090702)
-		(width 0.25)
-		(layer "In2.Cu")
-		(net 104)
-		(uuid "0d735749-4b94-4e29-bd2e-ce801f18b101")
-	)
-	(segment
-		(start 84.359298 134.090702)
-		(end 83.55 134.9)
-		(width 0.25)
-		(layer "In2.Cu")
-		(net 104)
-		(uuid "2e064e8c-d79a-45f1-a3b5-803bcafa162b")
-	)
-	(segment
-		(start 150.015996 134.784004)
-		(end 147.507992 132.276)
-		(width 0.25)
-		(layer "In2.Cu")
-		(net 104)
-		(uuid "32629df7-2729-418b-a507-aeaf22d9a4da")
-	)
-	(segment
-		(start 113.721488 134.090702)
-		(end 84.359298 134.090702)
-		(width 0.25)
-		(layer "In2.Cu")
-		(net 104)
-		(uuid "5b317222-2d63-4549-b3b1-33733589a456")
-	)
-	(segment
-		(start 147.507992 132.276)
-		(end 115.574 132.276)
-		(width 0.25)
-		(layer "In2.Cu")
-		(net 104)
-		(uuid "72b65a06-d5cc-408b-a4c7-4415a7428d80")
-	)
-	(segment
-		(start 115.574 132.276)
-		(end 115.553 132.297)
-		(width 0.25)
-		(layer "In2.Cu")
-		(net 104)
-		(uuid "bd92d14e-dea3-420b-9412-3679496a1aab")
-	)
-	(segment
-		(start 115.553 132.297)
-		(end 115.51519 132.297)
-		(width 0.25)
-		(layer "In2.Cu")
-		(net 104)
-		(uuid "f8b1cdec-b297-4300-a7ec-034b7f00242b")
-	)
+
+
+
+
+
+
+
 	(via
 		(at 149.2 137.8)
 		(size 0.6)
@@ -65900,14 +66758,7 @@
 		(net 122)
 		(uuid "2c53cea4-c4f8-4de8-85af-2612b7630b99")
 	)
-	(segment
-		(start 128.8 160)
-		(end 125.6 163.2)
-		(width 0.25)
-		(layer "B.Cu")
-		(net 122)
-		(uuid "35e541cc-8114-41d7-94fc-9a188cbb94f5")
-	)
+
 	(segment
 		(start 141.1375 139.2)
 		(end 138.75 139.2)
@@ -65916,14 +66767,7 @@
 		(net 122)
 		(uuid "455b8546-f5ba-418f-b9ac-8a418a021276")
 	)
-	(segment
-		(start 128.8 159)
-		(end 128.8 160)
-		(width 0.25)
-		(layer "B.Cu")
-		(net 122)
-		(uuid "a85a6c17-4132-4df5-b4e6-5de31679369d")
-	)
+
 	(segment
 		(start 125.6 163.2)
 		(end 122.3125 163.2)
@@ -66586,14 +67430,7 @@
 		(net 132)
 		(uuid "d30a4710-9749-4b25-b1db-913822cb9d04")
 	)
-	(segment
-		(start 153.4 151.9)
-		(end 146.925 151.9)
-		(width 0.25)
-		(layer "In2.Cu")
-		(net 132)
-		(uuid "0a968b21-3503-4ffa-b52f-6bba82816d65")
-	)
+
 	(segment
 		(start 173.21181 139.226)
 		(end 172.174 139.226)
@@ -66650,14 +67487,7 @@
 		(net 132)
 		(uuid "6c7b5a08-18b4-4ae9-930c-7ad1803bc695")
 	)
-	(segment
-		(start 157.207329 148.092671)
-		(end 153.4 151.9)
-		(width 0.25)
-		(layer "In2.Cu")
-		(net 132)
-		(uuid "aec6c221-81d1-4634-bc3f-a0870d77c4a2")
-	)
+
 	(segment
 		(start 174.46281 137.975)
 		(end 173.21181 139.226)
@@ -67267,14 +68097,7 @@
 		(net 141)
 		(uuid "f37acf06-4dce-4c03-8298-9b37e29db89d")
 	)
-	(segment
-		(start 173.626 154.282317)
-		(end 161.208317 166.7)
-		(width 0.25)
-		(layer "In1.Cu")
-		(net 141)
-		(uuid "1480a26b-6274-4033-ac3d-5711b8029ecd")
-	)
+
 	(segment
 		(start 174.775 134.75)
 		(end 174.775 135.535298)
@@ -68387,14 +69210,7 @@
 		(net 161)
 		(uuid "24fcc0ce-cd01-4d23-93a6-14b51ba8b7f8")
 	)
-	(segment
-		(start 187.4 165.6)
-		(end 187.4 140.75)
-		(width 0.25)
-		(layer "In1.Cu")
-		(net 161)
-		(uuid "ab407efd-e33f-4a56-b197-3e64c6d9a7f7")
-	)
+
 	(segment
 		(start 195.5 166.275)
 		(end 188.075 166.275)
@@ -69585,46 +70401,11 @@
 		(net 179)
 		(uuid "efe02e26-2100-40c6-868e-da0fc11f6dd0")
 	)
-	(segment
-		(start 207.7 133.8)
-		(end 209.95 131.55)
-		(width 0.25)
-		(layer "In2.Cu")
-		(net 179)
-		(uuid "27aee751-ed04-409f-ac59-af9cbd282776")
-	)
-	(segment
-		(start 184.3 131.4)
-		(end 186.7 133.8)
-		(width 0.25)
-		(layer "In2.Cu")
-		(net 179)
-		(uuid "caca018a-9039-4a38-85cb-8cb146fb1643")
-	)
-	(segment
-		(start 209.95 131.55)
-		(end 231.475 131.55)
-		(width 0.25)
-		(layer "In2.Cu")
-		(net 179)
-		(uuid "cd13dd37-cacb-4a03-9cc1-1915518640cd")
-	)
-	(segment
-		(start 183.45 131.4)
-		(end 184.3 131.4)
-		(width 0.25)
-		(layer "In2.Cu")
-		(net 179)
-		(uuid "ea3b95ef-b408-497c-b25e-80e3ae44f3d6")
-	)
-	(segment
-		(start 186.7 133.8)
-		(end 207.7 133.8)
-		(width 0.25)
-		(layer "In2.Cu")
-		(net 179)
-		(uuid "f877b7fd-b5e0-4e7b-a8dd-777934867d2e")
-	)
+
+
+
+
+
 	(segment
 		(start 233.4 136.5)
 		(end 233.4 134.25)
@@ -71431,14 +72212,7 @@
 		(net 204)
 		(uuid "f4e10736-8dfd-4bdd-a285-75a71ed684bd")
 	)
-	(segment
-		(start 258.180872 138.919128)
-		(end 257.349 139.751)
-		(width 0.25)
-		(layer "In2.Cu")
-		(net 204)
-		(uuid "5c1c3a25-de41-4ae4-b179-d3b95dbd1017")
-	)
+
 	(segment
 		(start 260.1 138.919128)
 		(end 258.180872 138.919128)
@@ -71447,14 +72221,7 @@
 		(net 204)
 		(uuid "a32e06f2-5e05-4d52-8906-50f56bd67442")
 	)
-	(segment
-		(start 257.349 139.751)
-		(end 213.21438 139.751)
-		(width 0.25)
-		(layer "In2.Cu")
-		(net 204)
-		(uuid "cc474acf-c6f6-4dbf-a09a-db0e05c61813")
-	)
+
 	(segment
 		(start 213.21438 139.751)
 		(end 211.09038 141.875)
@@ -71560,14 +72327,7 @@
 		(net 205)
 		(uuid "549c112a-bc9d-4625-a060-b1d5ccbc305a")
 	)
-	(segment
-		(start 208.624 148.701)
-		(end 208.624 163.777396)
-		(width 0.25)
-		(layer "In1.Cu")
-		(net 205)
-		(uuid "5a6786ca-1cb3-4c14-bb3b-7bdefdf3a57a")
-	)
+
 	(segment
 		(start 208.725 148.6)
 		(end 208.624 148.701)
@@ -71860,14 +72620,7 @@
 		(net 209)
 		(uuid "3953e7df-4fa8-4b29-9cb8-cef63e271429")
 	)
-	(segment
-		(start 218 155.2)
-		(end 240.1 155.2)
-		(width 0.25)
-		(layer "In2.Cu")
-		(net 209)
-		(uuid "57358bb4-9316-4042-a0c7-092b689ec89c")
-	)
+
 	(segment
 		(start 243.433074 158.533074)
 		(end 258.016927 158.533074)
@@ -73063,30 +73816,9 @@
 		(net 244)
 		(uuid "d2fd3bc3-787f-45ac-9712-83dc406192e7")
 	)
-	(segment
-		(start 216 139.25)
-		(end 215.875 139.125)
-		(width 0.5)
-		(layer "B.Cu")
-		(net 247)
-		(uuid "4b26d05c-c96a-4848-a577-90375e474e69")
-	)
-	(segment
-		(start 216 139.125)
-		(end 216 139.25)
-		(width 0.5)
-		(layer "B.Cu")
-		(net 247)
-		(uuid "99e1dfa7-96e1-4cee-927f-37819935d99d")
-	)
-	(segment
-		(start 182.534095 130.226)
-		(end 182.534095 130.184095)
-		(width 0.25)
-		(layer "F.Cu")
-		(net 248)
-		(uuid "0579a991-09e7-4ce5-a37b-bb53dab32423")
-	)
+
+
+
 	(segment
 		(start 181.651 129.056822)
 		(end 181.418178 128.824)
@@ -73136,7 +73868,7 @@
 		(uuid "d11d2f0e-d63d-4c8c-9dca-174aa9a3fa31")
 	)
 	(via
-		(at 182.534095 130.226)
+		(at 182.584095 130.401)
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
@@ -73183,14 +73915,7 @@
 		(net 248)
 		(uuid "7f4bea80-1735-402b-8ec7-422a1467705a")
 	)
-	(segment
-		(start 158.7 161.1)
-		(end 167.6 152.2)
-		(width 0.25)
-		(layer "B.Cu")
-		(net 248)
-		(uuid "825c92d4-dfb2-4862-8c19-583692e4c88f")
-	)
+
 	(segment
 		(start 180.493117 128.2)
 		(end 182.519117 130.226)
@@ -73199,14 +73924,7 @@
 		(net 248)
 		(uuid "261db074-2831-46c5-9866-22ea6476ec4d")
 	)
-	(segment
-		(start 170.3 131.015702)
-		(end 173.115702 128.2)
-		(width 0.25)
-		(layer "In1.Cu")
-		(net 248)
-		(uuid "42d7295d-88cb-4ded-a0d9-59e7c22be624")
-	)
+
 	(segment
 		(start 170.1 145)
 		(end 170.3 144.8)
@@ -73231,14 +73949,7 @@
 		(net 248)
 		(uuid "6fe5d4c3-0b26-4c9f-b675-e9d36245a804")
 	)
-	(segment
-		(start 182.519117 130.226)
-		(end 182.534095 130.226)
-		(width 0.25)
-		(layer "In1.Cu")
-		(net 248)
-		(uuid "9378b48e-e761-434d-9d48-783a68a23ab6")
-	)
+
 	(segment
 		(start 174.987846 134.077548)
 		(end 172.622452 134.077548)
@@ -73473,7 +74184,7 @@
 	)
 	(segment
 		(start 196.036659 162.786659)
-		(end 196 162.75)
+		(end 196.120137 162.870137)
 		(width 0.25)
 		(layer "F.Cu")
 		(net 252)
@@ -73736,7 +74447,7 @@
 		(uuid "4ddc7dad-d119-4f7d-9c63-79a38b9d9732")
 	)
 	(segment
-		(start 170.2 161.6)
+		(start 169.995 161.6)
 		(end 170.2 161.275)
 		(width 0.25)
 		(layer "F.Cu")
@@ -74304,7 +75015,7 @@
 		(uuid "c328a12b-709b-4a6d-99a5-236f28e7028c")
 	)
 	(segment
-		(start 150.725 151.175)
+		(start 150.922283 150.977717)
 		(end 150.725 151.24)
 		(width 0.25)
 		(layer "F.Cu")
@@ -74537,7 +75248,7 @@
 	)
 	(segment
 		(start 241.802923 141.552923)
-		(end 241.25 141)
+		(end 241.25 141.229)
 		(width 0.25)
 		(layer "F.Cu")
 		(net 252)
@@ -74820,7 +75531,7 @@
 		(uuid "1a073cd5-319e-4e67-aeaf-ae715596603e")
 	)
 	(via
-		(at 196 162.75)
+		(at 196.120137 162.870137)
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
@@ -76070,7 +76781,7 @@
 		(uuid "852635ef-1408-4d17-bc00-4368c686bf6b")
 	)
 	(via
-		(at 241.25 141)
+		(at 241.25 141.229)
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
@@ -76186,7 +76897,7 @@
 		(uuid "8b5bf305-aceb-4d95-abfb-c5ea6521e98c")
 	)
 	(via
-		(at 170.2 161.6)
+		(at 169.995 161.6)
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
@@ -76591,7 +77302,7 @@
 		(uuid "ac2dc5cf-3912-4de7-b14e-a3f7185a8a98")
 	)
 	(via
-		(at 150.725 151.175)
+		(at 150.922283 150.977717)
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")

@@ -1,5 +1,17 @@
 # Nixie Clock 專案交接說明（給 ChatGPT）
 
+## 2026-12-28 — V092 checkpoint（後續優先閱讀）
+
+本文件下方為原 Cursor 交接歷史。最新工作副本改名為 `hardware/main_board_v092/` 與 `hardware/display_board_in4_v092/`，板上版本絲印同步 V0.9.2；歷史 V091 原始目錄不動。這次尚未 commit/push，韌體未變更。
+
+- 顯示板 J1/J3 X 軸均 +0.25 mm，其他元件位置及旋轉維持；R1/R2 改貼裝，LED 更新 C52917434，C2/R63/U5 料號及接頭 BOM、絲印等一致。
+- HV-to-LV 規則外層 0.4 mm、內層 0.35 mm；HV-to-GND 鋪銅原規則 0.6 / 0.4 mm 保留。重繞局部走線、移動過孔，/N1_B2 與 /N5_B0 的長距離 In2 路徑改至 F.Cu，D45-DOUT 局部增加兩顆過孔換層。完整檢查 42 → 14 → 2 → 0 clearance errors。主板 Q1/R5/R7 移除，Gate NC，VBUS 直連。
+- 主板、顯示板皆在 KiCad 10.0.8 暫存副本重填鋪銅後：0 DRC errors、0 unconnected、0 schematic parity。保留 KiCad 9 格式，必須在 KiCad 9 與完整元件庫重新鋪銅、儲存並做正式檢查。主板有 206 warnings（含 194 library footprint warnings）；顯示板 196 library footprint warnings。主板 ERC 仍有 4 項既有 power pin not driven errors；顯示板 ERC 僅 library/footprint warnings。
+- 下一階段：顯示板 5 V 去耦及全板電源主幹尚未完成；J1 5V 入口已加寬、增兩顆並聯過孔。Q1 移除後 VBUS 標稱總電容 34 µF，需確認 USB-C inrush、回灌、Hard Reset 與規格符合性。DRC 通過不等於可下單或實機安全驗證通過。
+
+---
+
+
 請先讀完這份文件，再開始修改。回覆請用繁體中文。
 
 這份文件記錄 2026-12-28 時 V0.9.3 硬體改版的狀態。路徑都相對於 repo 根目錄，分支是 `dev/v091`。若檔案內容和這份說明不一致，以實際檔案為準，並先指出差異。

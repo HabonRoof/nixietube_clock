@@ -1,0 +1,24 @@
+(version 1)
+
+# Keep the GND shielding pour away from high-voltage anode and cathode copper.
+(rule "HV to GND pour outer"
+  (layer outer)
+  (condition "(A.NetName == 'ANODE*' || A.NetName == '/N?_D?' || A.NetName == 'unconnected-(J3-*)' || (A.Type == 'Pad' && A.memberOfFootprint('N?'))) && B.Type == 'Zone' && B.NetName == 'GND'")
+  (constraint clearance (min 0.6mm)))
+
+(rule "HV to GND pour inner"
+  (layer inner)
+  (condition "(A.NetName == 'ANODE*' || A.NetName == '/N?_D?' || A.NetName == 'unconnected-(J3-*)' || (A.Type == 'Pad' && A.memberOfFootprint('N?'))) && B.Type == 'Zone' && B.NetName == 'GND'")
+  (constraint clearance (min 0.4mm)))
+
+# Check high-voltage tracks, pads and vias against other signal copper.
+# The earlier zone rules still require the larger HV-to-GND-pour clearance.
+(rule "HV to LV copper outer"
+  (layer outer)
+  (condition "(A.NetName == 'ANODE*' || A.NetName == '/N?_D?' || A.NetName == 'unconnected-(J3-*)' || (A.Type == 'Pad' && A.memberOfFootprint('N?'))) && !(B.NetName == 'ANODE*' || B.NetName == '/N?_D?' || B.NetName == 'unconnected-(J3-*)' || (B.Type == 'Pad' && B.memberOfFootprint('N?'))) && B.Type != 'Zone' && A.Type != 'Zone'")
+  (constraint clearance (min 0.4mm)))
+
+(rule "HV to LV copper inner"
+  (layer inner)
+  (condition "(A.NetName == 'ANODE*' || A.NetName == '/N?_D?' || A.NetName == 'unconnected-(J3-*)' || (A.Type == 'Pad' && A.memberOfFootprint('N?'))) && !(B.NetName == 'ANODE*' || B.NetName == '/N?_D?' || B.NetName == 'unconnected-(J3-*)' || (B.Type == 'Pad' && B.memberOfFootprint('N?'))) && B.Type != 'Zone' && A.Type != 'Zone'")
+  (constraint clearance (min 0.35mm)))

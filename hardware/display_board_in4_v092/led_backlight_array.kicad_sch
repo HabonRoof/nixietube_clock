@@ -989,7 +989,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 365.76 331.3998 0)
 			(effects
 				(font
@@ -1008,7 +1008,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 354.33 344.805 0)
 			(effects
 				(font
@@ -1027,7 +1027,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 351.79 335.28 0)
 			(effects
 				(font
@@ -1140,7 +1140,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 381 81.2098 0)
 			(effects
 				(font
@@ -1159,7 +1159,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 369.57 94.615 0)
 			(effects
 				(font
@@ -1178,7 +1178,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 367.03 85.09 0)
 			(effects
 				(font
@@ -1225,7 +1225,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 396.24 137.0898 0)
 			(effects
 				(font
@@ -1244,7 +1244,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 384.81 150.495 0)
 			(effects
 				(font
@@ -1263,7 +1263,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 382.27 140.97 0)
 			(effects
 				(font
@@ -1508,7 +1508,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 381 109.1498 0)
 			(effects
 				(font
@@ -1527,7 +1527,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 369.57 122.555 0)
 			(effects
 				(font
@@ -1546,7 +1546,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 367.03 113.03 0)
 			(effects
 				(font
@@ -1593,7 +1593,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 411.48 303.4598 0)
 			(effects
 				(font
@@ -1612,7 +1612,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 400.05 316.865 0)
 			(effects
 				(font
@@ -1631,7 +1631,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 397.51 307.34 0)
 			(effects
 				(font
@@ -1744,7 +1744,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 381 191.6998 0)
 			(effects
 				(font
@@ -1763,7 +1763,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 369.57 205.105 0)
 			(effects
 				(font
@@ -1782,7 +1782,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 367.03 195.58 0)
 			(effects
 				(font
@@ -1829,7 +1829,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 381 137.0898 0)
 			(effects
 				(font
@@ -1848,7 +1848,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 369.57 150.495 0)
 			(effects
 				(font
@@ -1867,7 +1867,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 367.03 140.97 0)
 			(effects
 				(font
@@ -2112,7 +2112,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 381 303.4598 0)
 			(effects
 				(font
@@ -2131,7 +2131,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 369.57 316.865 0)
 			(effects
 				(font
@@ -2150,7 +2150,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 367.03 307.34 0)
 			(effects
 				(font
@@ -2263,7 +2263,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 411.48 53.2698 0)
 			(effects
 				(font
@@ -2282,7 +2282,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 400.05 66.675 0)
 			(effects
 				(font
@@ -2301,7 +2301,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 397.51 57.15 0)
 			(effects
 				(font
@@ -2546,7 +2546,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 365.76 81.2098 0)
 			(effects
 				(font
@@ -2565,7 +2565,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 354.33 94.615 0)
 			(effects
 				(font
@@ -2584,7 +2584,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 351.79 85.09 0)
 			(effects
 				(font
@@ -2829,7 +2829,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 381 219.6398 0)
 			(effects
 				(font
@@ -2848,7 +2848,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 369.57 233.045 0)
 			(effects
 				(font
@@ -2867,7 +2867,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 367.03 223.52 0)
 			(effects
 				(font
@@ -2980,7 +2980,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 411.48 191.6998 0)
 			(effects
 				(font
@@ -2999,7 +2999,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 400.05 205.105 0)
 			(effects
 				(font
@@ -3018,7 +3018,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 397.51 195.58 0)
 			(effects
 				(font
@@ -3329,7 +3329,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 411.48 81.2098 0)
 			(effects
 				(font
@@ -3348,7 +3348,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 400.05 94.615 0)
 			(effects
 				(font
@@ -3367,7 +3367,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 397.51 85.09 0)
 			(effects
 				(font
@@ -3414,7 +3414,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 411.48 165.0298 0)
 			(effects
 				(font
@@ -3433,7 +3433,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 400.05 178.435 0)
 			(effects
 				(font
@@ -3452,7 +3452,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 397.51 168.91 0)
 			(effects
 				(font
@@ -3829,7 +3829,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 365.76 109.1498 0)
 			(effects
 				(font
@@ -3848,7 +3848,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 354.33 122.555 0)
 			(effects
 				(font
@@ -3867,7 +3867,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 351.79 113.03 0)
 			(effects
 				(font
@@ -4046,7 +4046,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 396.24 109.1498 0)
 			(effects
 				(font
@@ -4065,7 +4065,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 384.81 122.555 0)
 			(effects
 				(font
@@ -4084,7 +4084,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 382.27 113.03 0)
 			(effects
 				(font
@@ -4131,7 +4131,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 411.48 109.1498 0)
 			(effects
 				(font
@@ -4150,7 +4150,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 400.05 122.555 0)
 			(effects
 				(font
@@ -4169,7 +4169,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 397.51 113.03 0)
 			(effects
 				(font
@@ -4414,7 +4414,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 365.76 303.4598 0)
 			(effects
 				(font
@@ -4433,7 +4433,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 354.33 316.865 0)
 			(effects
 				(font
@@ -4452,7 +4452,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 351.79 307.34 0)
 			(effects
 				(font
@@ -4697,7 +4697,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 381 331.3998 0)
 			(effects
 				(font
@@ -4716,7 +4716,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 369.57 344.805 0)
 			(effects
 				(font
@@ -4735,7 +4735,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 367.03 335.28 0)
 			(effects
 				(font
@@ -4980,7 +4980,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 381 25.3298 0)
 			(effects
 				(font
@@ -4999,7 +4999,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 369.57 38.735 0)
 			(effects
 				(font
@@ -5018,7 +5018,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 367.03 29.21 0)
 			(effects
 				(font
@@ -5197,7 +5197,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 396.24 165.0298 0)
 			(effects
 				(font
@@ -5216,7 +5216,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 384.81 178.435 0)
 			(effects
 				(font
@@ -5235,7 +5235,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 382.27 168.91 0)
 			(effects
 				(font
@@ -5348,7 +5348,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 411.48 219.6398 0)
 			(effects
 				(font
@@ -5367,7 +5367,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 400.05 233.045 0)
 			(effects
 				(font
@@ -5386,7 +5386,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 397.51 223.52 0)
 			(effects
 				(font
@@ -5433,7 +5433,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 396.24 53.2698 0)
 			(effects
 				(font
@@ -5452,7 +5452,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 384.81 66.675 0)
 			(effects
 				(font
@@ -5471,7 +5471,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 382.27 57.15 0)
 			(effects
 				(font
@@ -5584,7 +5584,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 411.48 137.0898 0)
 			(effects
 				(font
@@ -5603,7 +5603,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 400.05 150.495 0)
 			(effects
 				(font
@@ -5622,7 +5622,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 397.51 140.97 0)
 			(effects
 				(font
@@ -6065,7 +6065,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 396.24 275.5198 0)
 			(effects
 				(font
@@ -6084,7 +6084,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 384.81 288.925 0)
 			(effects
 				(font
@@ -6103,7 +6103,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 382.27 279.4 0)
 			(effects
 				(font
@@ -6414,7 +6414,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 365.76 137.0898 0)
 			(effects
 				(font
@@ -6433,7 +6433,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 354.33 150.495 0)
 			(effects
 				(font
@@ -6452,7 +6452,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 351.79 140.97 0)
 			(effects
 				(font
@@ -6565,7 +6565,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 381 165.0298 0)
 			(effects
 				(font
@@ -6584,7 +6584,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 369.57 178.435 0)
 			(effects
 				(font
@@ -6603,7 +6603,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 367.03 168.91 0)
 			(effects
 				(font
@@ -6848,7 +6848,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 365.76 191.6998 0)
 			(effects
 				(font
@@ -6867,7 +6867,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 354.33 205.105 0)
 			(effects
 				(font
@@ -6886,7 +6886,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 351.79 195.58 0)
 			(effects
 				(font
@@ -7065,7 +7065,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 381 247.5798 0)
 			(effects
 				(font
@@ -7084,7 +7084,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 369.57 260.985 0)
 			(effects
 				(font
@@ -7103,7 +7103,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 367.03 251.46 0)
 			(effects
 				(font
@@ -7216,7 +7216,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 396.24 81.2098 0)
 			(effects
 				(font
@@ -7235,7 +7235,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 384.81 94.615 0)
 			(effects
 				(font
@@ -7254,7 +7254,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 382.27 85.09 0)
 			(effects
 				(font
@@ -7367,7 +7367,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 396.24 303.4598 0)
 			(effects
 				(font
@@ -7386,7 +7386,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 384.81 316.865 0)
 			(effects
 				(font
@@ -7405,7 +7405,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 382.27 307.34 0)
 			(effects
 				(font
@@ -7452,7 +7452,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 396.24 247.5798 0)
 			(effects
 				(font
@@ -7471,7 +7471,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 384.81 260.985 0)
 			(effects
 				(font
@@ -7490,7 +7490,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 382.27 251.46 0)
 			(effects
 				(font
@@ -7537,7 +7537,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 365.76 53.2698 0)
 			(effects
 				(font
@@ -7556,7 +7556,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 354.33 66.675 0)
 			(effects
 				(font
@@ -7575,7 +7575,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 351.79 57.15 0)
 			(effects
 				(font
@@ -7754,7 +7754,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 381 53.2698 0)
 			(effects
 				(font
@@ -7773,7 +7773,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 369.57 66.675 0)
 			(effects
 				(font
@@ -7792,7 +7792,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 367.03 57.15 0)
 			(effects
 				(font
@@ -7839,7 +7839,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 365.76 165.0298 0)
 			(effects
 				(font
@@ -7858,7 +7858,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 354.33 178.435 0)
 			(effects
 				(font
@@ -7877,7 +7877,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 351.79 168.91 0)
 			(effects
 				(font
@@ -7924,7 +7924,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 365.76 275.5198 0)
 			(effects
 				(font
@@ -7943,7 +7943,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 354.33 288.925 0)
 			(effects
 				(font
@@ -7962,7 +7962,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 351.79 279.4 0)
 			(effects
 				(font
@@ -8075,7 +8075,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 396.24 331.3998 0)
 			(effects
 				(font
@@ -8094,7 +8094,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 384.81 344.805 0)
 			(effects
 				(font
@@ -8113,7 +8113,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 382.27 335.28 0)
 			(effects
 				(font
@@ -8292,7 +8292,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 411.48 247.5798 0)
 			(effects
 				(font
@@ -8311,7 +8311,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 400.05 260.985 0)
 			(effects
 				(font
@@ -8330,7 +8330,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 397.51 251.46 0)
 			(effects
 				(font
@@ -8905,7 +8905,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 396.24 191.6998 0)
 			(effects
 				(font
@@ -8924,7 +8924,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 384.81 205.105 0)
 			(effects
 				(font
@@ -8943,7 +8943,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 382.27 195.58 0)
 			(effects
 				(font
@@ -9056,7 +9056,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 365.76 219.6398 0)
 			(effects
 				(font
@@ -9075,7 +9075,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 354.33 233.045 0)
 			(effects
 				(font
@@ -9094,7 +9094,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 351.79 223.52 0)
 			(effects
 				(font
@@ -9405,7 +9405,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 365.76 247.5798 0)
 			(effects
 				(font
@@ -9424,7 +9424,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 354.33 260.985 0)
 			(effects
 				(font
@@ -9443,7 +9443,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 351.79 251.46 0)
 			(effects
 				(font
@@ -9490,7 +9490,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 381 275.5198 0)
 			(effects
 				(font
@@ -9509,7 +9509,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 369.57 288.925 0)
 			(effects
 				(font
@@ -9528,7 +9528,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 367.03 279.4 0)
 			(effects
 				(font
@@ -9839,7 +9839,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 396.24 219.6398 0)
 			(effects
 				(font
@@ -9858,7 +9858,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 384.81 233.045 0)
 			(effects
 				(font
@@ -9877,7 +9877,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 382.27 223.52 0)
 			(effects
 				(font
@@ -9990,7 +9990,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 411.48 275.5198 0)
 			(effects
 				(font
@@ -10009,7 +10009,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 400.05 288.925 0)
 			(effects
 				(font
@@ -10028,7 +10028,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 397.51 279.4 0)
 			(effects
 				(font
@@ -10471,7 +10471,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 411.48 25.3298 0)
 			(effects
 				(font
@@ -10490,7 +10490,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 400.05 38.735 0)
 			(effects
 				(font
@@ -10509,7 +10509,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 397.51 29.21 0)
 			(effects
 				(font
@@ -10556,7 +10556,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 396.24 25.3298 0)
 			(effects
 				(font
@@ -10575,7 +10575,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 384.81 38.735 0)
 			(effects
 				(font
@@ -10594,7 +10594,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 382.27 29.21 0)
 			(effects
 				(font
@@ -10773,7 +10773,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 411.48 331.3998 0)
 			(effects
 				(font
@@ -10792,7 +10792,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 400.05 344.805 0)
 			(effects
 				(font
@@ -10811,7 +10811,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 397.51 335.28 0)
 			(effects
 				(font
@@ -11122,7 +11122,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 365.76 25.3298 0)
 			(effects
 				(font
@@ -11141,7 +11141,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d7b9e7b14ab294153a71be7a578635c.pdf?productCode=C52917434"
 			(at 354.33 38.735 0)
 			(effects
 				(font
@@ -11160,7 +11160,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C965555"
+		(property "LCSC PN" "C52917434"
 			(at 351.79 29.21 0)
 			(effects
 				(font

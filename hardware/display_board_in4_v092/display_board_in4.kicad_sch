@@ -2636,6 +2636,12 @@
 		)
 		(uuid "f4cab12a-b5be-4715-9543-eba62570d279")
 	)
+	(text "CAUTION: J3 pins 5 and 7 are NC on this board.\nWhen mated, main-board T7_E / T6_E may carry HV (~174 V).\nDo not route or connect these pins."
+		(exclude_from_sim no)
+		(at 332.74 48.26 0)
+		(effects (font (size 1 1)) (justify left))
+		(uuid "eb921142-e78d-46aa-8d31-c65048526c53")
+	)
 	(junction
 		(at 107.95 265.43)
 		(diameter 0)
@@ -28206,9 +28212,9 @@
 		(at 31.75 30.48 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "845a31dc-4450-452f-946b-d9732c1dc5dd")
 		(property "Reference" "R2"
 			(at 31.75 31.75 90)
@@ -32825,9 +32831,9 @@
 		(at 29.21 30.48 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "cc6d7522-5622-48b8-981d-b795e9975c4b")
 		(property "Reference" "R1"
 			(at 29.21 31.75 90)
