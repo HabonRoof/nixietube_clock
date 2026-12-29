@@ -2,6 +2,8 @@
 
 專案維護的 Python 腳本集中於本目錄，所有命令從專案根目錄執行。
 
+- `configure_kicad_libraries.py`：將 KiCad 全域符號庫與封裝庫的自訂項目改為旁邊的 GitHub checkout；預設只預覽，`--apply` 會先備份再更新。使用方式見 [共用庫設定](../hardware/KICAD_LIBRARIES.md)。
+
 - `generate_git_version.py`：由 PlatformIO 的兩個環境呼叫，產生目前 Git commit 的編譯巨集；需安裝 Git。
 - `test_cli.py`：透過序列埠發送指令的互動式硬體測試，需安裝 `pyserial`。測試步驟見 [CLI 測試說明](../test/test_cli/README.md)。
 - `uart_bringup.py`：v091 低壓上電裡可以靠 CLI 判斷的項目。`--simulate` 只使用 Python 標準庫回放板 A／板 B；實機加 `--port` 與 `--board`，需安裝 `pyserial`。不會送出 `enable_hv`。

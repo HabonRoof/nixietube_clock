@@ -34,6 +34,29 @@ and 3D models still come from the installed KiCad library package.
 
 ## Maintain one copy
 
+### Replace old OneDrive entries in global settings
+
+The project tables already select the GitHub checkout. To also use it in the
+standalone Symbol Editor / Footprint Editor and other projects, replace the
+matching global library entries. On this Mac, both global tables have been
+migrated, including the schematic symbol libraries and legacy aliases.
+
+Close KiCad before repeating the migration on another machine. Preview first:
+
+```sh
+python3 scripts/configure_kicad_libraries.py --config-dir "$HOME/Library/Preferences/kicad/9.0"
+python3 scripts/configure_kicad_libraries.py --config-dir "$HOME/Library/Preferences/kicad/9.0" --apply
+```
+
+For KiCad 10 or another OS, pass its existing configuration directory instead.
+The script uses this project's tables as the source of truth, validates the
+local checkout paths, preserves unrelated/standard libraries, and backs up
+the original tables under `library-path-backups/` inside that configuration
+directory. Reopen KiCad after applying the change. The old OneDrive files are
+not deleted. KiCad reads local files; GitHub supplies updates through Git.
+
+### Edit and synchronize
+
 Edit symbols and footprints in the sibling library checkout, then commit and
 push those edits **in that repository**. Changes are immediately available to
 these projects when KiCad reloads the library. On another computer, update it:
