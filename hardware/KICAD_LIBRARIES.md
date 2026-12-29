@@ -72,5 +72,24 @@ Known source-library limitation: `LED_5730.wrl` is missing; this configuration
 does not supply that model. All STEP/VRML files remain managed by LFS in the
 library repository.
 
+## U8 / L2 centered origins
+
+Both `main_board` and `main_board_v092` use the centered U8 and L2 origins from
+library commit `9bf6cd2`. Their board placements were compensated for the
+changed origins, preserving every pad's absolute position, size, orientation,
+layer set, and net. Routing and other board objects were not changed.
+
+| Reference | Compensated board origin (mm) | Board side / rotation |
+| --- | --- | --- |
+| U8 | `(157.97, 128.862949)` | Back / 0 degrees |
+| L2 | `(160.85, 128.8)` | Back / 90 degrees |
+
+These are the positions at the time of this correction, not coordinates to
+reapply after future placement edits. KiCad 9.0.7 validated all 694 pads on
+`main_board` and 720 pads on `main_board_v092`. DRC findings were unchanged
+(59 and 70 respectively), with zero unconnected items on either board. This
+is a no-regression check, not a claim that the boards have no existing DRC
+findings.
+
 KiCad documents project-table precedence and path variables in the
 [Schematic Editor manual](https://docs.kicad.org/9.0/en/eeschema/eeschema.html).
