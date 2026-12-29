@@ -1,0 +1,105 @@
+(footprint "nixiemisc-KEYSTONE2"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "4bff067b-8329-4ccf-bfd0-af20147a9423")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "b223e054-111f-45fa-96e7-7918bb60d017")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f7bc1b70-6a3d-46c7-9fdd-10c067877cf3")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ca7bcf4f-03c1-4604-b2da-644c2027525d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(fp_line
+		(start -3.9624 -5.1054)
+		(end -3.9624 20.6248)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "a90dd632-23f6-417e-a1ac-a3e65351417a")
+	)
+	(fp_line
+		(start -3.9624 20.6248)
+		(end 3.9624 20.6248)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "f5fd1ec2-dd0a-4f1d-ae04-5dfc0b25f95e")
+	)
+	(fp_line
+		(start 3.9624 -5.1054)
+		(end -3.9624 -5.1054)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "0a50f9a4-27dc-4a2c-af02-3fd7969e0ae9")
+	)
+	(fp_line
+		(start 3.9624 20.6248)
+		(end 3.9624 -5.1054)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "89ca3ec0-6d33-4931-a39d-c46470ded9ed")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0 -1.8288)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "55d5bdd6-d5b6-496a-a9a6-0a8234b04800")
+	)
+	(embedded_fonts no)
+)

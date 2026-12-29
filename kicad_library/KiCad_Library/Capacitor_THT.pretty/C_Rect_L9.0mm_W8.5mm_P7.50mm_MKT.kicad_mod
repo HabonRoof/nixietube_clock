@@ -1,0 +1,234 @@
+(footprint "C_Rect_L9.0mm_W8.5mm_P7.50mm_MKT"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "C, Rect series, Radial, pin pitch=7.50mm, , length*width=9*8.5mm^2, Capacitor, https://en.tdk.eu/inf/20/20/db/fc_2009/MKT_B32560_564.pdf")
+	(tags "C Rect series Radial pin pitch 7.50mm  length 9mm width 8.5mm Capacitor")
+	(property "Reference" "REF**"
+		(at 3.75 -5.5 0)
+		(layer "F.SilkS")
+		(uuid "37a2527e-3d1a-4c21-bc1f-7e48eed0f7ca")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "C_Rect_L9.0mm_W8.5mm_P7.50mm_MKT"
+		(at 3.75 5.5 0)
+		(layer "F.Fab")
+		(uuid "1f7dd121-33e0-483b-b045-f0e61afad1ab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "11e061bc-00ac-455e-81ca-4037417811e4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "57ae4f94-3da4-4174-98b4-9855102b1736")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -0.87 -4.37)
+		(end -0.87 -0.665)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3db20aea-c6ff-4863-817c-567c2c71a451")
+	)
+	(fp_line
+		(start -0.87 -4.37)
+		(end 8.37 -4.37)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f21fe475-d0a1-4ad4-b9e4-3c9aed95fd45")
+	)
+	(fp_line
+		(start -0.87 0.665)
+		(end -0.87 4.37)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9c1dd428-7bb0-4912-a212-f0b6e81a8548")
+	)
+	(fp_line
+		(start -0.87 4.37)
+		(end 8.37 4.37)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ef8a3ced-e330-4d9a-b5f8-984a001a2620")
+	)
+	(fp_line
+		(start 8.37 -4.37)
+		(end 8.37 -0.665)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4312fea9-4bed-4751-bbb3-2d14d3f2eac0")
+	)
+	(fp_line
+		(start 8.37 0.665)
+		(end 8.37 4.37)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "98645c69-cb23-4999-9753-9be0b8540ad9")
+	)
+	(fp_line
+		(start -1.05 -4.5)
+		(end -1.05 4.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9a6963e3-4ec1-4507-9140-127ab967f1f1")
+	)
+	(fp_line
+		(start -1.05 4.5)
+		(end 8.55 4.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "965a0afd-292c-4848-a692-0e5536558d69")
+	)
+	(fp_line
+		(start 8.55 -4.5)
+		(end -1.05 -4.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1df65c3c-650d-4aba-94e4-150a07970773")
+	)
+	(fp_line
+		(start 8.55 4.5)
+		(end 8.55 -4.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "94d631c2-7dbd-47a3-8135-df14ee9d90d9")
+	)
+	(fp_line
+		(start -0.75 -4.25)
+		(end -0.75 4.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "743c8fd2-cd9f-49b4-8774-a25d1325d641")
+	)
+	(fp_line
+		(start -0.75 4.25)
+		(end 8.25 4.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8fdc1981-b863-4b43-b62f-0015206bed75")
+	)
+	(fp_line
+		(start 8.25 -4.25)
+		(end -0.75 -4.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bfa3e8da-5799-4cf7-8552-7fcf9006fbca")
+	)
+	(fp_line
+		(start 8.25 4.25)
+		(end 8.25 -4.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "97d49a19-3102-4dc5-a411-1597c8c8229e")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 3.75 0 0)
+		(layer "F.Fab")
+		(uuid "5f53f3bf-25ba-4285-8dc8-685cf5137606")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "2c0e3b0f-b87c-4c0d-ab1b-fe5ffc8b8775")
+	)
+	(pad "2" thru_hole circle
+		(at 7.5 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "067cf29b-0166-4619-a76e-103c27b9db13")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Rect_L9.0mm_W8.5mm_P7.50mm_MKT.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,234 @@
+(footprint "C_Rect_L16.5mm_W9.2mm_P15.00mm_MKT"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "C, Rect series, Radial, pin pitch=15.00mm, , length*width=16.5*9.2mm^2, Capacitor, https://en.tdk.eu/inf/20/20/db/fc_2009/MKT_B32560_564.pdf")
+	(tags "C Rect series Radial pin pitch 15.00mm  length 16.5mm width 9.2mm Capacitor")
+	(property "Reference" "REF**"
+		(at 7.5 -5.85 0)
+		(layer "F.SilkS")
+		(uuid "32006838-7f47-4d55-8bda-fc70d23bc860")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "C_Rect_L16.5mm_W9.2mm_P15.00mm_MKT"
+		(at 7.5 5.85 0)
+		(layer "F.Fab")
+		(uuid "18ae5216-5929-48a0-bf1f-e2195ce62386")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "252d1ca2-ceea-422e-b510-94f0ad54451b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c5501058-370b-49b4-9d51-75c4a85e764d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -0.87 -4.72)
+		(end -0.87 -1.104)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "239505d5-c2d1-4177-8ece-e8557ba67685")
+	)
+	(fp_line
+		(start -0.87 -4.72)
+		(end 15.87 -4.72)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "187a332f-addb-41f2-bf5d-23c845647dae")
+	)
+	(fp_line
+		(start -0.87 1.104)
+		(end -0.87 4.72)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f08b7046-bbaf-445d-9004-d4d0f6e6c04e")
+	)
+	(fp_line
+		(start -0.87 4.72)
+		(end 15.87 4.72)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "67867091-2279-4411-a535-6523bf086aa0")
+	)
+	(fp_line
+		(start 15.87 -4.72)
+		(end 15.87 -1.104)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "89708257-394e-48c3-a0f2-cf905f1f3d31")
+	)
+	(fp_line
+		(start 15.87 1.104)
+		(end 15.87 4.72)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b589dff6-762f-49d2-953a-a3a1c244887b")
+	)
+	(fp_line
+		(start -1.35 -4.85)
+		(end -1.35 4.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "fe4c7efd-3f3a-4169-b546-723dfbd2ffa3")
+	)
+	(fp_line
+		(start -1.35 4.85)
+		(end 16.35 4.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "39f57704-b2e0-4e1e-8436-4759ae61d193")
+	)
+	(fp_line
+		(start 16.35 -4.85)
+		(end -1.35 -4.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "339b2c81-9e5e-4e2b-a64f-601cecdafb27")
+	)
+	(fp_line
+		(start 16.35 4.85)
+		(end 16.35 -4.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d285695a-4d3e-4ca2-a0b2-26f7c12b011d")
+	)
+	(fp_line
+		(start -0.75 -4.6)
+		(end -0.75 4.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7b54d700-0142-4c03-a7c2-e059bff75868")
+	)
+	(fp_line
+		(start -0.75 4.6)
+		(end 15.75 4.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6be05015-4be5-4ae9-a6d7-5e5c39aacf28")
+	)
+	(fp_line
+		(start 15.75 -4.6)
+		(end -0.75 -4.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cedeae00-6bc5-40b6-86ec-805d15f72195")
+	)
+	(fp_line
+		(start 15.75 4.6)
+		(end 15.75 -4.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c3169695-5eeb-4862-b0f5-ddd8aa24186e")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 7.5 0 0)
+		(layer "F.Fab")
+		(uuid "7768d6c2-26f1-4af8-b28b-3ede728fe927")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 2.2 2.2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b3b57d17-ceae-4e50-a2e2-26556f872bcc")
+	)
+	(pad "2" thru_hole circle
+		(at 15 0)
+		(size 2.2 2.2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f554481e-3ab8-4567-8678-d55634f97ae0")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Rect_L16.5mm_W9.2mm_P15.00mm_MKT.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

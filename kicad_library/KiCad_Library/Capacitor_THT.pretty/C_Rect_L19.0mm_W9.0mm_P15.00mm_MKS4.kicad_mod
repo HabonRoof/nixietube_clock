@@ -1,0 +1,214 @@
+(footprint "C_Rect_L19.0mm_W9.0mm_P15.00mm_MKS4"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "C, Rect series, Radial, pin pitch=15.00mm, , length*width=19*9mm^2, Capacitor, http://www.wima.com/EN/WIMA_MKS_4.pdf")
+	(tags "C Rect series Radial pin pitch 15.00mm  length 19mm width 9mm Capacitor")
+	(property "Reference" "REF**"
+		(at 7.5 -5.75 0)
+		(layer "F.SilkS")
+		(uuid "bca37d11-a62e-4d2a-aadb-3195426228d5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "C_Rect_L19.0mm_W9.0mm_P15.00mm_MKS4"
+		(at 7.5 5.75 0)
+		(layer "F.Fab")
+		(uuid "39e9971b-c8f6-4a29-8a45-014bb20b7edd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "762d8fa2-02ec-4fc2-b1e8-996f08058b81")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6ceeb0fc-ddd4-43b3-ab8f-6f7710e5a133")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -2.12 -4.62)
+		(end -2.12 4.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "540d5127-48aa-4d52-8e3f-cff2e7790aa2")
+	)
+	(fp_line
+		(start -2.12 -4.62)
+		(end 17.12 -4.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d1fc25cc-0227-4c88-b5e5-67702df3bc13")
+	)
+	(fp_line
+		(start -2.12 4.62)
+		(end 17.12 4.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c2559695-a9a4-4f92-8723-031c65cc434c")
+	)
+	(fp_line
+		(start 17.12 -4.62)
+		(end 17.12 4.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "68ac0b53-534b-466e-8049-ef9874ae4a6b")
+	)
+	(fp_line
+		(start -2.25 -4.75)
+		(end -2.25 4.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "eaba0d08-8878-4501-a77d-766537a2b7c0")
+	)
+	(fp_line
+		(start -2.25 4.75)
+		(end 17.25 4.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e3f84d88-371f-41b8-8878-427f70994328")
+	)
+	(fp_line
+		(start 17.25 -4.75)
+		(end -2.25 -4.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "12a2c034-07b2-4758-92df-789d8b2e8916")
+	)
+	(fp_line
+		(start 17.25 4.75)
+		(end 17.25 -4.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e9829cd1-6b19-431c-8783-d3bb3c44ff0e")
+	)
+	(fp_line
+		(start -2 -4.5)
+		(end -2 4.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0cd6873c-a4ac-44a8-8e81-b1faf46188c1")
+	)
+	(fp_line
+		(start -2 4.5)
+		(end 17 4.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2ab3a11b-19d3-4ea8-a357-be76acf39c3a")
+	)
+	(fp_line
+		(start 17 -4.5)
+		(end -2 -4.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fc6c1ac5-8c87-42b5-9c55-d30bded963be")
+	)
+	(fp_line
+		(start 17 4.5)
+		(end 17 -4.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f7d66764-3bd8-49bd-9da4-02c65c782f2e")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 7.5 0 0)
+		(layer "F.Fab")
+		(uuid "023a949b-6583-4aba-9db2-501a9965758b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 2.4 2.4)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8ad84eb4-bc54-40df-9962-43ad2a5cfe07")
+	)
+	(pad "2" thru_hole circle
+		(at 15 0)
+		(size 2.4 2.4)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "2cfe6f69-8ba1-4244-b8d4-abf24b1a610e")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Rect_L19.0mm_W9.0mm_P15.00mm_MKS4.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

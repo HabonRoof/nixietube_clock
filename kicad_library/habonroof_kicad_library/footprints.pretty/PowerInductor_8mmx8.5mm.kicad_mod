@@ -1,0 +1,168 @@
+(footprint "PowerInductor_8mmx8.5mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "L**"
+		(at 0 -5.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "b2f5be44-ab7e-453a-b42d-961bf0c9a4cc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "PowerInductor_8mmx8.5mm"
+		(at 0 5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "cba21c7c-fd95-4535-a620-47b99555b6f9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.lcsc.com/datasheet/C2962885.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3df5488c-cdb3-44c1-88ae-3789a9985158")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "880db898-8b2e-4e1c-a0e4-301e7f0f550a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC PN" "C2962885"
+		(at 0 -6.9 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "749fe738-c63a-4f7e-a346-57c4f4cfa70a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(fp_line
+		(start -4.2 -4.1)
+		(end -4.2 -2.1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "978bd345-8a0c-41fd-b8f9-c6da4afaa35f")
+	)
+	(fp_line
+		(start -4.2 -4.1)
+		(end 4.3 -4.1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "05c17cd3-867e-45c4-a82b-e4f5331c6a8a")
+	)
+	(fp_line
+		(start -4.2 1.9)
+		(end -4.2 3.9)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "cd82761b-6d7c-4043-a56d-75d03fc3a7c1")
+	)
+	(fp_line
+		(start -4.2 3.9)
+		(end 4.3 3.9)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "a89c2760-e9d0-40f3-9f06-a431085d0734")
+	)
+	(fp_line
+		(start 4.3 -4.1)
+		(end 4.3 -2.1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "0b20964f-c9fa-4fa1-925e-4f219bad4456")
+	)
+	(fp_line
+		(start 4.3 3.9)
+		(end 4.3 1.9)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "5fe27255-cef3-4085-a812-94a215d686f9")
+	)
+	(fp_rect
+		(start -4.95 -4.6)
+		(end 5.05 4.4)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "e55c8fe8-e3f4-40d7-9ca9-82901a9bdc8f")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 6.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "9c4c4aaa-278c-4bbf-a78b-fcd4ff5ff7cb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -3.4 -0.1)
+		(size 2.4 3.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "ff5ae83a-aa65-4d26-a490-ce98f526dbb7")
+	)
+	(pad "2" smd roundrect
+		(at 3.5 -0.1)
+		(size 2.4 3.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "8ee64e92-201c-4c0f-8394-d1560edf8631")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,75 @@
+(footprint "nixiemisc-EDGE_2X10"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "7b42fd12-bec7-47f9-a779-4347d9aa835c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "1cd45e61-210d-4bdf-8eb8-f788aa07fa77")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "eaaf5bd9-5aae-4667-8574-f8b054ec831a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6f95d71f-ccb7-4889-acd2-2d153fe7ebaf")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(pad "P$1" smd rect
+		(at 0 0 90)
+		(size 9.99998 1.59766)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "85e9afdf-4b41-417d-9611-5a9cc28b692f")
+	)
+	(pad "P$2" smd rect
+		(at 0 0 90)
+		(size 9.99998 1.59766)
+		(layers "B.Cu" "B.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "afd2c9ba-34bd-4a26-b1d3-370d5b662875")
+	)
+	(pad "P$4" smd rect
+		(at 2.54 0 90)
+		(size 9.99998 1.59766)
+		(layers "B.Cu" "B.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "b81288f8-fae7-46f6-bd11-966fa2c6f90a")
+	)
+	(embedded_fonts no)
+)

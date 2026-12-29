@@ -1,0 +1,180 @@
+(footprint "nixiemisc-WE-MCA_7488930245"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "MULTIPLAYER CHIP ANTENNA WE-MCA")
+	(tags "MULTIPLAYER CHIP ANTENNA WE-MCA")
+	(property "Reference" ">NAME"
+		(at -2.1336 -0.47498 90)
+		(layer "F.SilkS")
+		(uuid "371c1e54-4f02-4a52-8a35-749ff39f6f94")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1016)
+			)
+		)
+	)
+	(property "Value" ">VALUE"
+		(at 2.26314 -0.30988 90)
+		(layer "F.SilkS")
+		(uuid "b15a8ec9-bdd1-415f-93bc-d6afba5f003f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1016)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "20f770c5-163c-4d04-84db-eebf16daeeea")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9aad5762-4e60-4451-9765-5b3ab3d21a19")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -0.79756 -0.99822)
+		(end -0.79756 0.99822)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "250bd070-6888-4965-a6cd-688197bb3662")
+	)
+	(fp_line
+		(start 0 -1.09982)
+		(end 0 -0.49784)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a1557f10-7b8e-44be-877b-11799a854db1")
+	)
+	(fp_line
+		(start 0.79756 -0.99822)
+		(end 0.79756 0.99822)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b96b60e2-b3fa-42b2-b9a8-df0df54bded2")
+	)
+	(fp_line
+		(start -1.4986 -2.49936)
+		(end -1.4986 2.49936)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "ec8d8a53-65b2-4794-9d4e-c73042f0b625")
+	)
+	(fp_line
+		(start -1.4986 2.49936)
+		(end 1.4986 2.49936)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "bba76bf2-8514-41eb-9e79-9127daa66ec3")
+	)
+	(fp_line
+		(start -0.79756 -1.59766)
+		(end -0.79756 1.59766)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "7f63bfea-987f-4caf-9312-2397e3ac9a6e")
+	)
+	(fp_line
+		(start -0.79756 -1.59766)
+		(end 0.79756 -1.59766)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "3e10281e-8c91-4110-a7da-cde095c4e8a4")
+	)
+	(fp_line
+		(start -0.79756 1.59766)
+		(end 0.79756 1.59766)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "7a7047d2-e18c-410f-ad29-2df55e9f0371")
+	)
+	(fp_line
+		(start 0.79756 -1.59766)
+		(end 0.79756 1.59766)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "78021174-0745-4792-ad04-7b18b280c56b")
+	)
+	(fp_line
+		(start 1.4986 -2.49936)
+		(end -1.4986 -2.49936)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "8ad85d0c-da04-4b68-8414-1dcc34331a2e")
+	)
+	(fp_line
+		(start 1.4986 2.49936)
+		(end 1.4986 -2.49936)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "e6a84b13-4cf8-455b-9be2-25233bf34851")
+	)
+	(pad "1" smd rect
+		(at 0 -1.69926 90)
+		(size 0.79756 1.59766)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "c0b02f1c-3daa-4f26-bf90-035af6543477")
+	)
+	(pad "2" smd rect
+		(at 0 1.69926 90)
+		(size 0.79756 1.59766)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "ef5955bd-3fa6-424e-8756-71042d0baf08")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,214 @@
+(footprint "C_Rect_L41.5mm_W13.0mm_P37.50mm_MKS4"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "C, Rect series, Radial, pin pitch=37.50mm, , length*width=41.5*13mm^2, Capacitor, http://www.wima.com/EN/WIMA_MKS_4.pdf")
+	(tags "C Rect series Radial pin pitch 37.50mm  length 41.5mm width 13mm Capacitor")
+	(property "Reference" "REF**"
+		(at 18.75 -7.75 0)
+		(layer "F.SilkS")
+		(uuid "1186c592-b213-488d-a652-71fee442214b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "C_Rect_L41.5mm_W13.0mm_P37.50mm_MKS4"
+		(at 18.75 7.75 0)
+		(layer "F.Fab")
+		(uuid "113d018b-5686-4d74-8098-4a9f3393c6b3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "acc531ea-cab9-4cd8-8307-3ed64725407b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "831ef26e-a3d7-4d0d-9993-68bfd97e808f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -2.12 -6.62)
+		(end -2.12 6.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c168d67c-0829-47ad-8246-2bcabdd1aa08")
+	)
+	(fp_line
+		(start -2.12 -6.62)
+		(end 39.62 -6.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2a5c62ac-0771-43f1-897d-acd240c0c8a1")
+	)
+	(fp_line
+		(start -2.12 6.62)
+		(end 39.62 6.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0e843bc9-c644-4c7c-b703-cb2a62f1e155")
+	)
+	(fp_line
+		(start 39.62 -6.62)
+		(end 39.62 6.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d2537d67-14eb-40ea-aff8-5ef01741cc24")
+	)
+	(fp_line
+		(start -2.25 -6.75)
+		(end -2.25 6.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "187d2a49-ea5d-4180-b434-70039225f653")
+	)
+	(fp_line
+		(start -2.25 6.75)
+		(end 39.75 6.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4c842543-dff6-4a5c-b622-29bbe78265d9")
+	)
+	(fp_line
+		(start 39.75 -6.75)
+		(end -2.25 -6.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f589ac4b-32d3-4cf2-b8f9-f546467ed94e")
+	)
+	(fp_line
+		(start 39.75 6.75)
+		(end 39.75 -6.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "cc0fba7d-67a4-4e92-8fdb-0aee43f937bb")
+	)
+	(fp_line
+		(start -2 -6.5)
+		(end -2 6.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "faedbfe5-0639-4c43-9993-77c338761b27")
+	)
+	(fp_line
+		(start -2 6.5)
+		(end 39.5 6.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e9cc773b-708f-4a3d-af12-9bc35ac639c3")
+	)
+	(fp_line
+		(start 39.5 -6.5)
+		(end -2 -6.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "30549160-a129-47f8-8e0e-8fdd26f81b25")
+	)
+	(fp_line
+		(start 39.5 6.5)
+		(end 39.5 -6.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4fdd0272-6003-4a4a-b727-09d1eb3f9beb")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 18.75 0 0)
+		(layer "F.Fab")
+		(uuid "2c09dc66-5306-4bc8-a88e-744a8504bc30")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 2.8 2.8)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d10ba278-7b0f-411d-8241-f1edc10a013e")
+	)
+	(pad "2" thru_hole circle
+		(at 37.5 0)
+		(size 2.8 2.8)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "fff26614-a92c-4d87-addf-51c2a59d9958")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Rect_L41.5mm_W13.0mm_P37.50mm_MKS4.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

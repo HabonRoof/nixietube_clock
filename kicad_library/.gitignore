@@ -1,0 +1,13 @@
+# Imported libraries retain only modern KiCad assets and STEP/VRML models.
+*.lbr
+*.dwg
+*.dxf
+*.lib
+*.mod
+*.dcm
+*.bak
+*.bck
+*.zip
+*.7z
+*.kicad_sym~
+*.kicad_mod~

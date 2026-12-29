@@ -1,0 +1,111 @@
+(footprint "CM330125"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "CM330125 Inductor Core")
+	(property "Reference" "REF**"
+		(at 0 0.5 0)
+		(layer "F.SilkS")
+		(uuid "ea375c01-96dc-4ace-9ac6-4412bc91ff36")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CM330125"
+		(at 0 -0.5 0)
+		(layer "F.Fab")
+		(uuid "019e6ca5-4721-4823-8010-2cfeafffa55f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7a380365-bf46-4349-a284-42d38ebe7cce")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f09ea75d-5510-45f4-9a65-3117443fc3be")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -18 -8)
+		(end -18 8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e881c454-64b2-4285-8bfb-8bd50731ccee")
+	)
+	(fp_line
+		(start -18 -8)
+		(end 18 -8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7255d5f9-9e35-48cd-bc86-dd314b378019")
+	)
+	(fp_line
+		(start -18 8)
+		(end 18 8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "21bea08a-75b6-4761-b264-17712018d23b")
+	)
+	(fp_line
+		(start 18 -8)
+		(end 18 8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "462c92eb-4080-47b3-b699-57c095202faa")
+	)
+	(pad "1" thru_hole circle
+		(at 0 -9.525)
+		(size 4 4)
+		(drill 2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "01632ae3-a616-43e3-b343-cc4ffd258dbb")
+	)
+	(pad "2" thru_hole circle
+		(at 0 9.525)
+		(size 4 4)
+		(drill 2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "34b95a66-4e28-4c77-9c14-a6e2869c980a")
+	)
+	(embedded_fonts no)
+)

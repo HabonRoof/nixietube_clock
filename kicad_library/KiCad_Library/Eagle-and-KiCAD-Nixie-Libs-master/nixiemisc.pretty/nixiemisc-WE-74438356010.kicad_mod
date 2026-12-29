@@ -1,0 +1,108 @@
+(footprint "nixiemisc-WE-74438356010"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "21232dbb-1151-4f58-8e6c-3228e98c835b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "65feb4b0-b6d9-419d-bcab-5c87748387ad")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "80492843-e549-4b2b-bb99-fbfa22b06114")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4ace9ab5-a681-4dbe-82f7-f079bb203e14")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -2.09804 -2.09804)
+		(end -2.09804 2.09804)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b626f3f3-0e16-48b5-bca6-6d3e853efa54")
+	)
+	(fp_line
+		(start -2.09804 -2.09804)
+		(end 2.09804 -2.09804)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9fcca1fc-2a9e-4b02-8e52-434bf0258e9a")
+	)
+	(fp_line
+		(start -2.09804 2.09804)
+		(end 2.09804 2.09804)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c0d39912-4ae0-461a-bc92-bd36c8820c87")
+	)
+	(fp_line
+		(start 2.09804 -2.09804)
+		(end 2.09804 2.09804)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7a37d5f8-13db-4df7-b5ba-726fd52cc6cb")
+	)
+	(pad "1" smd rect
+		(at -1.22428 0)
+		(size 0.89916 3.69824)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "915fb8d5-f4d5-478b-8921-151eb36ea8c5")
+	)
+	(pad "2" smd rect
+		(at 1.22428 0)
+		(size 0.89916 3.69824)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "dcf5ff00-0bdc-45e4-9623-c61385a28dce")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,254 @@
+(footprint "Heatsink_80mmx8mm_5hole"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0.5 0)
+		(layer "F.SilkS")
+		(uuid "eed16c32-ee4c-4d19-b1b7-bc3b18842821")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Heatsink_80mmx8mm_5hole"
+		(at 0 -0.5 0)
+		(layer "F.Fab")
+		(uuid "59f392c8-48ea-44a6-9360-da75f38cf691")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "92787da4-a0c4-4722-a5e0-7490962269c5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "934a1127-d673-4a54-8e18-5d8fa921a8b5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -40 -4)
+		(end -40 4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "df2d6fa9-0bfa-40e2-bf97-34493e370a1a")
+	)
+	(fp_line
+		(start -40 -4)
+		(end 40 -4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "81dbfcdf-6b35-4440-9f12-6f884fc68142")
+	)
+	(fp_line
+		(start -40 4)
+		(end -40 13)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "53b8ebae-366f-4176-9290-2bc02585bb7e")
+	)
+	(fp_line
+		(start -40 4)
+		(end 40 4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "54d38250-7b3f-448f-b953-a4be0c92f599")
+	)
+	(fp_line
+		(start -40 6)
+		(end 40 6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c0a64860-472b-4b2f-9d73-da1dc868a028")
+	)
+	(fp_line
+		(start -40 13)
+		(end 40 13)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "23ef44c4-566b-4fed-900a-8fa5f91b2d10")
+	)
+	(fp_line
+		(start -31.5 4)
+		(end -31.5 6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "72fe311f-dc92-4ac4-a3e5-08accecbda34")
+	)
+	(fp_line
+		(start -28.5 4)
+		(end -28.5 6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "19c50f7a-1a91-413a-bbe3-de9aa99e688f")
+	)
+	(fp_line
+		(start -16.5 4)
+		(end -16.5 6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a41674dd-76ce-45b6-bfb8-3750c9920b24")
+	)
+	(fp_line
+		(start -13.5 4)
+		(end -13.5 6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cbf935ed-2331-47cd-9890-c6580b707aeb")
+	)
+	(fp_line
+		(start -1.5 4)
+		(end -1.5 6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e925343a-2ed9-4bb0-ba06-cb91ce3d3d95")
+	)
+	(fp_line
+		(start -1 6)
+		(end 1 6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0bba21c5-2263-42f5-93b3-b63662c9eb1e")
+	)
+	(fp_line
+		(start 1 4)
+		(end -1 4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3d46447d-77f3-4e9f-837c-ff7b60889fd4")
+	)
+	(fp_line
+		(start 1.5 6)
+		(end 1.5 4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "07171f34-3340-48b7-aef4-d29e02121525")
+	)
+	(fp_line
+		(start 13.5 4)
+		(end 13.5 6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4b898272-1b3a-468a-98b4-1a67f73a6174")
+	)
+	(fp_line
+		(start 16.5 4)
+		(end 16.5 6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4da20658-3a25-48ac-a440-f4285173b594")
+	)
+	(fp_line
+		(start 28.5 4)
+		(end 28.5 6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6102dbe0-0a0e-463a-b472-47c012a6af32")
+	)
+	(fp_line
+		(start 31.5 4)
+		(end 31.5 6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5cdad3ae-3810-4315-a6b5-380ba4685bfb")
+	)
+	(fp_line
+		(start 40 -4)
+		(end 40 4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "92ee4e54-ac25-4bca-a2dd-2c26711b956e")
+	)
+	(fp_line
+		(start 40 13)
+		(end 40 4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9f277981-0e8b-4fa3-9223-f10acd3491d1")
+	)
+	(embedded_fonts no)
+)

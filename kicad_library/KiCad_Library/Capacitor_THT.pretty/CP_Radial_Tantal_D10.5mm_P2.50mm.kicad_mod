@@ -1,0 +1,167 @@
+(footprint "CP_Radial_Tantal_D10.5mm_P2.50mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "CP, Radial_Tantal series, Radial, pin pitch=2.50mm, , diameter=10.5mm, Tantal Electrolytic Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/TANTAL-TB-Serie%23.pdf")
+	(tags "CP Radial_Tantal series Radial pin pitch 2.50mm  diameter 10.5mm Tantal Electrolytic Capacitor")
+	(property "Reference" "REF**"
+		(at 1.25 -6.5 0)
+		(layer "F.SilkS")
+		(uuid "2281c740-6934-4c40-a9ac-8bd3be944c28")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CP_Radial_Tantal_D10.5mm_P2.50mm"
+		(at 1.25 6.5 0)
+		(layer "F.Fab")
+		(uuid "2c65383b-96f6-4f33-98de-743f3d0a553b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6c49d6c0-61eb-49ae-b112-b6887cad61b7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7a4620ac-73eb-4c1f-b9bb-bc7cab53c1a6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -4.497133 -3.015)
+		(end -3.447133 -3.015)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3bab09d7-40ac-44ba-83a1-ae7b2aa625d8")
+	)
+	(fp_line
+		(start -3.972133 -3.54)
+		(end -3.972133 -2.49)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fbe65c04-6668-4e28-bdce-13b643b12d84")
+	)
+	(fp_circle
+		(center 1.25 0)
+		(end 6.62 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "cdb9eb5d-ea24-4df0-b5ec-508ade799c9d")
+	)
+	(fp_circle
+		(center 1.25 0)
+		(end 6.75 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "547023ac-b702-4208-9d53-2d1c19762ba7")
+	)
+	(fp_line
+		(start -3.254387 -2.2975)
+		(end -2.204387 -2.2975)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "265db402-b915-4b3f-a8d9-0e178d260081")
+	)
+	(fp_line
+		(start -2.729387 -2.8225)
+		(end -2.729387 -1.7725)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3a7ca527-1be6-4748-95d0-0ea12a3218f7")
+	)
+	(fp_circle
+		(center 1.25 0)
+		(end 6.5 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "172aea8b-18c0-4802-b74b-a46acbb0a543")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 1.25 0 0)
+		(layer "F.Fab")
+		(uuid "09d74799-fa8d-49ff-965f-4c78102d8810")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f1b12206-423a-418f-9fa9-d7ab14f3655f")
+	)
+	(pad "2" thru_hole circle
+		(at 2.5 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e4dafb01-e42d-45a7-b50f-347fc430e9de")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_Tantal_D10.5mm_P2.50mm.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

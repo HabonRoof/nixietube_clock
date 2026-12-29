@@ -1,0 +1,105 @@
+(footprint "mynixies-NE2-NEON-BULB-DRILL"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "NE2 NEON-BULB (CABLE MOUNTING-HOLE)")
+	(tags "NE2 NEON-BULB (CABLE MOUNTING-HOLE)")
+	(property "Reference" ">NAME"
+		(at 0.127 -0.3302 0)
+		(layer "F.SilkS")
+		(uuid "385cdbd5-4b28-4764-9659-bc8e1e533dd3")
+		(effects
+			(font
+				(size 0.4064 0.4064)
+				(thickness 0.0254)
+			)
+		)
+	)
+	(property "Value" ">VALUE"
+		(at 0.3302 0.3048 0)
+		(layer "F.SilkS")
+		(uuid "ac4f99e1-1813-44ee-874a-a6695acc948b")
+		(effects
+			(font
+				(size 0.4064 0.4064)
+				(thickness 0.0254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d23738c9-1966-49ef-af80-5ce513872a5e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "21412559-4fb9-4e94-b7ae-85acaa62d90e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(fp_arc
+		(start 0.635 -0.635)
+		(mid 0 0.898026)
+		(end -0.635 -0.635)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a8b9c9ba-7d44-495b-bd92-f922f0eb2547")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0 -1.79578)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "75acec51-45d4-4278-b7ca-3637039ad443")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0 -1.41986)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "596e54a3-0692-42e3-a89a-516bf3d1f197")
+	)
+	(pad "1" thru_hole circle
+		(at 0 -1.27)
+		(size 1.4224 1.4224)
+		(drill 0.6985)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "23f493ec-d46e-4984-a417-081127663166")
+	)
+	(pad "2" thru_hole circle
+		(at 0 1.27)
+		(size 1.4224 1.4224)
+		(drill 0.6985)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8491b0b5-4726-46b9-a9b4-e026d0f3358d")
+	)
+	(embedded_fonts no)
+)

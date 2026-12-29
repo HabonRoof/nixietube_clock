@@ -1,0 +1,197 @@
+(footprint "mynixies-ZIN18"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "d808e5dd-d6a7-4994-92c3-ce7d9b0688ee")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "752699fe-c396-4f6d-a5b6-1877c71d95bc")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "980ef447-b149-45ce-88f8-f7c755fd798c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "45d003b0-d4c7-4169-a4e3-c00ae898e68f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(fp_arc
+		(start 13.99794 0)
+		(mid 0 13.99794)
+		(end -13.99794 0)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a76ad9ee-616c-441e-91aa-659e8f34d446")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0 -15.99946)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "009fad76-e64d-41de-9e3d-6a03a67f9802")
+	)
+	(pad "0" thru_hole oval
+		(at 7.62 -3.81 90)
+		(size 1.9558 2.9337)
+		(drill 1.778
+			(offset 0 0.48768)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "b36ae095-ffcf-40a5-8c0a-bee1d1f0ff62")
+	)
+	(pad "1" thru_hole oval
+		(at -7.62 -5.08 270)
+		(size 1.9558 2.9337)
+		(drill 1.778
+			(offset 0 0.48768)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "c6b235a4-43f8-4345-8617-63bf155b7294")
+	)
+	(pad "2" thru_hole oval
+		(at -7.62 -2.54 270)
+		(size 1.9558 2.9337)
+		(drill 1.778
+			(offset 0 0.48768)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "8bc32f94-7454-4af7-b780-5d67819c4583")
+	)
+	(pad "3" thru_hole oval
+		(at 7.62 1.27 90)
+		(size 1.9558 2.9337)
+		(drill 1.778
+			(offset 0 0.48768)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "8e872992-1af7-41a5-b807-43eda475d69a")
+	)
+	(pad "4" thru_hole oval
+		(at -7.62 2.54 270)
+		(size 1.9558 2.9337)
+		(drill 1.778
+			(offset 0 0.48768)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "f7e083d0-ed96-47e7-9d47-28c602ef0dc2")
+	)
+	(pad "5" thru_hole oval
+		(at 7.62 6.35 90)
+		(size 1.9558 2.9337)
+		(drill 1.778
+			(offset 0 0.48768)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "d4074277-c8fc-4bce-83b8-03859df75b02")
+	)
+	(pad "6" thru_hole oval
+		(at -7.62 5.08 270)
+		(size 1.9558 2.9337)
+		(drill 1.778
+			(offset 0 0.48768)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "75634ca3-5a37-4afc-8ab4-489f26fc3931")
+	)
+	(pad "7" thru_hole oval
+		(at 7.62 3.81 90)
+		(size 1.9558 2.9337)
+		(drill 1.778
+			(offset 0 0.48768)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "279595d3-adb3-49c1-b25c-6d0733acb23a")
+	)
+	(pad "8" thru_hole oval
+		(at -7.62 0 270)
+		(size 1.9558 2.9337)
+		(drill 1.778
+			(offset 0 0.48768)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "adefecdf-1645-4c73-8caf-1b4dcca8218d")
+	)
+	(pad "9" thru_hole oval
+		(at 7.62 -1.27 90)
+		(size 1.9558 2.9337)
+		(drill 1.778
+			(offset 0 0.48768)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "105ff3cf-c9f1-41fe-b17b-a93c3c29ed5f")
+	)
+	(pad "A" thru_hole oval
+		(at 7.62 -6.35 90)
+		(size 1.9558 2.9337)
+		(drill 1.778
+			(offset 0 0.48768)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "6b39736e-adcb-489c-84cb-6b01d898f713")
+	)
+	(embedded_fonts no)
+)
