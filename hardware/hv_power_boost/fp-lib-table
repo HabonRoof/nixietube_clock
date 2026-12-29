@@ -1,0 +1,9 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "habonroof_kicad_library")(type "KiCad")(uri "${KIPRJMOD}/../../../habonroof_kicad_library/habonroof_kicad_library/footprints.pretty")(options "")(descr "Shared HabonRoof library repository"))
+  (lib (name "KiCad_Library")(type "KiCad")(uri "${KIPRJMOD}/../../../habonroof_kicad_library/KiCad_Library/footprints.pretty")(options "")(descr "Shared HabonRoof library repository"))
+  (lib (name "johnson")(type "KiCad")(uri "${KIPRJMOD}/../../../habonroof_kicad_library/KiCad_Library/footprints.pretty")(options "")(descr "Shared HabonRoof library repository"))
+  (lib (name "mynixies")(type "KiCad")(uri "${KIPRJMOD}/../../../habonroof_kicad_library/KiCad_Library/Eagle-and-KiCAD-Nixie-Libs-master/mynixies.pretty")(options "")(descr "Shared HabonRoof library repository"))
+  (lib (name "nixiemisc")(type "KiCad")(uri "${KIPRJMOD}/../../../habonroof_kicad_library/KiCad_Library/Eagle-and-KiCAD-Nixie-Libs-master/nixiemisc.pretty")(options "")(descr "Shared HabonRoof library repository"))
+  (lib (name "nixies-us")(type "KiCad")(uri "${KIPRJMOD}/../../../habonroof_kicad_library/KiCad_Library/Eagle-and-KiCAD-Nixie-Libs-master/nixies-us.pretty")(options "")(descr "Shared HabonRoof library repository"))
+)

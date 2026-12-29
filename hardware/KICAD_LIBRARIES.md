@@ -1,0 +1,76 @@
+# Shared KiCad libraries
+
+All six hardware project directories have project-specific `sym-lib-table` and
+`fp-lib-table` files pointing to the independent repository:
+[HabonRoof/habonroof_kicad_library](https://github.com/HabonRoof/habonroof_kicad_library).
+The two repositories must be siblings:
+
+```text
+Projects/
+├── nixietube_clock/
+│   └── hardware/
+└── habonroof_kicad_library/
+    ├── habonroof_kicad_library/
+    └── KiCad_Library/
+```
+
+## Initial setup
+
+Install Git LFS, then run from the `nixietube_clock` repository root (clone only
+if the sibling library checkout does not already exist):
+
+```sh
+git clone https://github.com/HabonRoof/habonroof_kicad_library.git ../habonroof_kicad_library
+git -C ../habonroof_kicad_library lfs install --local
+git -C ../habonroof_kicad_library lfs pull
+```
+
+Open each `.kicad_pro` through KiCad 9 or later. The tables use
+`${KIPRJMOD}/../../../habonroof_kicad_library`, so no user-specific absolute
+paths or global library-table edits are needed. Project tables override the
+same nicknames in the global tables, including older OneDrive paths. Restart
+an already-open project to reload its library tables. Standard KiCad libraries
+and 3D models still come from the installed KiCad library package.
+
+## Maintain one copy
+
+Edit symbols and footprints in the sibling library checkout, then commit and
+push those edits **in that repository**. Changes are immediately available to
+these projects when KiCad reloads the library. On another computer, update it:
+
+```sh
+git -C ../habonroof_kicad_library pull --ff-only
+git -C ../habonroof_kicad_library lfs pull
+```
+
+The clock repository contains only references. It has no library submodule or
+copied assets, and does not pin a library commit: pulling the clock repository
+does not pull the library repository. Keep library work committed before
+pulling updates.
+
+Existing schematic symbols and placed PCB footprints are embedded snapshots.
+Editing a library does not silently alter an existing circuit or layout; use
+KiCad's **Update Symbols from Library** / **Update Footprints from Library** and
+review the changes when you want to apply them.
+
+## Compatibility nicknames
+
+| Project nickname | Shared library location |
+| --- | --- |
+| Symbol `Johnson_Symbol_Lib`, `Johnson` | `habonroof_kicad_library/Johnson_Symbol_Lib.kicad_sym` |
+| Symbol `nixies-us`, `nixies_us` | `habonroof_kicad_library/Eagle-and-KiCAD-Nixie-Libs-master/nixies-us.kicad_sym` |
+| Footprint `habonroof_kicad_library` | `habonroof_kicad_library/footprints.pretty` |
+| Footprint `KiCad_Library`, `johnson` | `KiCad_Library/footprints.pretty` |
+| Footprint `mynixies`, `nixiemisc`, `nixies-us` | Matching converted `.pretty` directories under `KiCad_Library/Eagle-and-KiCAD-Nixie-Libs-master/` |
+
+The remaining custom symbol nicknames retain their original names. `Johnson`
+and `Johnson_Symbol_Lib` reference the same file, so there is no duplicate to
+maintain. `DFPlayer_Mini` was recovered from the existing main-board schematic
+and added to that shared symbol library.
+
+Known source-library limitation: `LED_5730.wrl` is missing; this configuration
+does not supply that model. All STEP/VRML files remain managed by LFS in the
+library repository.
+
+KiCad documents project-table precedence and path variables in the
+[Schematic Editor manual](https://docs.kicad.org/9.0/en/eeschema/eeschema.html).

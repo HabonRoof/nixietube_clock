@@ -23,6 +23,10 @@ Whether you want to hack on display effects, add CLI tools, improve the web UI, 
 
 ## Developing with PlatformIO
 
+For KiCad hardware work, see [Shared KiCad libraries](hardware/KICAD_LIBRARIES.md).
+The hardware projects reference the separate `habonroof_kicad_library` checkout;
+library assets are maintained there, not copied into this repository.
+
 This project uses **PlatformIO + ESP-IDF**. You can work from VS Code / Cursor or from the CLI.
 
 ### 1. Install tools
