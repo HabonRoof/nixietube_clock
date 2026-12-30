@@ -19317,7 +19317,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 370.84 44.45 0)
 			(effects
 				(font
@@ -26478,7 +26478,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C2071784"
+		(property "LCSC PN" "C915088"
 			(at 278.13 80.01 0)
 			(effects
 				(font
