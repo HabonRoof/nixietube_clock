@@ -9172,12 +9172,7 @@
 		(color 0 0 0 0)
 		(uuid "35d8d3d5-8c46-403a-b9c4-31f6841d7e70")
 	)
-	(junction
-		(at 102.87 44.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "37a7764c-6c96-4101-9873-ddf2d59908cb")
-	)
+	
 	(junction
 		(at 273.05 69.85)
 		(diameter 0)
@@ -9412,12 +9407,7 @@
 		(color 0 0 0 0)
 		(uuid "94dff1ab-3e4a-4308-a0db-5fe80503d850")
 	)
-	(junction
-		(at 102.87 26.67)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "96131d97-5caa-4531-8d9d-6211925c96af")
-	)
+	
 	(junction
 		(at 259.08 69.85)
 		(diameter 0)
@@ -9775,6 +9765,15 @@
 		(uuid "fe88b773-9192-4a83-93b5-31f345bd07da")
 	)
 	(wire
+		(pts (xy 93.98 26.67) (xy 116.84 26.67))
+		(stroke (width 0) (type default))
+		(uuid "dc2b5ad2-7cd7-40e8-8422-2ed708a3b21a")
+	)
+	(no_connect
+		(at 100.33 44.45)
+		(uuid "4daee7ec-fc25-4313-bce3-900f55e526ef")
+	)
+	(wire
 		(pts
 			(xy 394.97 34.29) (xy 394.97 35.56)
 		)
@@ -10064,16 +10063,7 @@
 		)
 		(uuid "0edd8f20-8589-4552-b7e3-398828175785")
 	)
-	(wire
-		(pts
-			(xy 102.87 26.67) (xy 102.87 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0f90f05c-f67a-4a7c-b5d2-706529c2659d")
-	)
+	
 	(wire
 		(pts
 			(xy 120.65 246.38) (xy 120.65 250.19)
@@ -10754,16 +10744,7 @@
 		)
 		(uuid "33d989d1-c2fe-48b5-bf95-2e1ccb282332")
 	)
-	(wire
-		(pts
-			(xy 102.87 36.83) (xy 102.87 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "341048bb-7df3-4761-bf83-6c2db422888e")
-	)
+	
 	(wire
 		(pts
 			(xy 163.83 109.22) (xy 163.83 110.49)
@@ -11564,16 +11545,7 @@
 		)
 		(uuid "667291a5-bf2b-4f8c-8216-497815d54ea2")
 	)
-	(wire
-		(pts
-			(xy 111.76 35.56) (xy 111.76 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "678e4cc7-61c6-44e7-bb8c-651ae58d5d6a")
-	)
+	
 	(wire
 		(pts
 			(xy 167.64 41.91) (xy 175.26 41.91)
@@ -12054,16 +12026,7 @@
 		)
 		(uuid "86250044-f08f-4fb0-8a9f-a1a833dcef16")
 	)
-	(wire
-		(pts
-			(xy 93.98 26.67) (xy 102.87 26.67)
-		)
-		(stroke
-			(width 0.5)
-			(type default)
-		)
-		(uuid "86a948ad-3678-471c-8774-05c7829d05bc")
-	)
+	
 	(wire
 		(pts
 			(xy 344.17 153.67) (xy 349.25 153.67)
@@ -12994,16 +12957,7 @@
 		)
 		(uuid "bd9c2b21-a140-4288-8acf-dafca09fb0e3")
 	)
-	(wire
-		(pts
-			(xy 111.76 44.45) (xy 102.87 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bdf69e7c-0d30-494b-9603-79972ae52311")
-	)
+	
 	(wire
 		(pts
 			(xy 375.92 31.75) (xy 373.38 31.75)
@@ -13084,16 +13038,7 @@
 		)
 		(uuid "c147dbc8-53e8-4cb5-a16d-f0330c1d5689")
 	)
-	(wire
-		(pts
-			(xy 111.76 44.45) (xy 111.76 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c15869f0-94b4-4b47-ade0-b0c62a9c3e51")
-	)
+	
 	(wire
 		(pts
 			(xy 266.7 123.19) (xy 269.24 123.19)
@@ -13104,16 +13049,7 @@
 		)
 		(uuid "c2b5d13c-55c0-4de3-9645-760a05b3164f")
 	)
-	(wire
-		(pts
-			(xy 102.87 26.67) (xy 106.68 26.67)
-		)
-		(stroke
-			(width 0.5)
-			(type default)
-		)
-		(uuid "c3b2c8c5-4756-4c00-a0fc-d289d0396a6e")
-	)
+	
 	(wire
 		(pts
 			(xy 248.92 69.85) (xy 248.92 76.2)
@@ -13314,16 +13250,7 @@
 		)
 		(uuid "ccf80721-4f54-4da6-a978-2770c2735ecf")
 	)
-	(wire
-		(pts
-			(xy 102.87 44.45) (xy 100.33 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cd1cb152-3a05-4868-99da-c544bbefd0f9")
-	)
+	
 	(wire
 		(pts
 			(xy 386.08 203.2) (xy 386.08 195.58)
@@ -18764,95 +18691,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Johnson_Symbol_Lib:PMOS_STL6P3LLH6")
-		(at 111.76 29.21 270)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "2da1b473-9f08-4201-ad3a-91049c622aae")
-		(property "Reference" "Q1"
-			(at 111.76 20.32 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "FDMC4435BZ"
-			(at 111.76 22.86 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "habonroof_kicad_library:FDMC4435BZ"
-			(at 114.3 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/fdmc4435bz-d.pdf"
-			(at 111.76 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "P-MOSFET transistor, drain/gate/source"
-			(at 111.76 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC PN" "C556450"
-			(at 111.76 29.21 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Digikey PN" ""
-			(at 111.76 29.21 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "5"
-			(uuid "3e048cbb-48c7-47b8-baf6-e0b4866d05dc")
-		)
-		(pin "1"
-			(uuid "12458376-ca39-4c39-9c8c-27206acc7a81")
-		)
-		(pin "4"
-			(uuid "266cc2ef-76ac-4a4b-a9ef-60fbbc5dbff5")
-		)
-		(instances
-			(project ""
-				(path "/62950e93-3f98-4dee-9256-8213caa98ee7"
-					(reference "Q1")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
 	(symbol
 		(lib_id "Johnson_Symbol_Lib:PTS645VK31LFS")
 		(at 55.88 255.27 0)
@@ -25411,90 +25250,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 102.87 34.29 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "ab67e74d-d7a7-4d6d-9248-e074ebccfe62")
-		(property "Reference" "R5"
-			(at 99.314 33.274 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100k"
-			(at 99.06 35.306 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 102.87 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 102.87 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 102.87 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC PN" "C25741"
-			(at 102.87 34.29 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Digikey PN" ""
-			(at 102.87 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "5c6b1b9d-3a80-483e-9295-0d3e1086a5d2")
-		)
-		(pin "2"
-			(uuid "23f281a5-0d6d-464d-a702-c31383f0b04b")
-		)
-		(instances
-			(project "main_board"
-				(path "/62950e93-3f98-4dee-9256-8213caa98ee7"
-					(reference "R5")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
 	(symbol
 		(lib_id "Device:LED")
 		(at 283.21 49.53 90)
@@ -28239,94 +27995,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 111.76 38.1 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "df3328df-f78c-4d4e-8765-15413fda256b")
-		(property "Reference" "R7"
-			(at 109.22 36.8299 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10"
-			(at 109.22 39.3699 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 111.76 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 111.76 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 111.76 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC PN" "C25077"
-			(at 111.76 38.1 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Digikey PN" ""
-			(at 111.76 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d847c424-7421-47be-8159-bd167093d220")
-		)
-		(pin "2"
-			(uuid "1e49566f-c10d-4a82-b17b-6db0f22fb5c4")
-		)
-		(instances
-			(project "main_board"
-				(path "/62950e93-3f98-4dee-9256-8213caa98ee7"
-					(reference "R7")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
 	(symbol
 		(lib_id "Power_Protection:SRV05-4")
 		(at 63.5 71.12 0)
