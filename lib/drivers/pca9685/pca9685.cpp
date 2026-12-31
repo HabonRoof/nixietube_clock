@@ -13,8 +13,47 @@ constexpr uint8_t kMode1Sleep = 0x10;
 constexpr uint8_t kMode1Restart = 0x80;
 constexpr uint8_t kMode1AutoInc = 0x20;
 constexpr uint8_t kMode2TotemPole = 0x04;
+constexpr uint8_t kLedFullOn = 0x10;
+constexpr uint8_t kLedFullOff = 0x10;
 
 constexpr float kOscillatorHz = 25000000.0f;
+
+void pack_pwm(uint16_t on, uint16_t off, uint8_t data[4])
+{
+    on &= 0x0FFF;
+    off &= 0x0FFF;
+    if (on == off) {
+        // NXP: LEDn_ON and LEDn_OFF must not be programmed with the same count.
+        data[0] = 0x00;
+        data[1] = 0x00;
+        data[2] = 0x00;
+        data[3] = kLedFullOff;
+        return;
+    }
+    data[0] = static_cast<uint8_t>(on & 0xFF);
+    data[1] = static_cast<uint8_t>((on >> 8) & 0x0F);
+    data[2] = static_cast<uint8_t>(off & 0xFF);
+    data[3] = static_cast<uint8_t>((off >> 8) & 0x0F);
+}
+
+void pack_duty(uint16_t duty, uint8_t data[4])
+{
+    if (duty == 0) {
+        data[0] = 0x00;
+        data[1] = 0x00;
+        data[2] = 0x00;
+        data[3] = kLedFullOff;
+        return;
+    }
+    if (duty >= 4095) {
+        data[0] = 0x00;
+        data[1] = kLedFullOn;
+        data[2] = 0x00;
+        data[3] = 0x00;
+        return;
+    }
+    pack_pwm(0, duty, data);
+}
 } // namespace
 
 Pca9685::Pca9685(i2c_port_t port, uint8_t address)
@@ -62,21 +101,20 @@ bool Pca9685::set_pwm(uint8_t channel, uint16_t on, uint16_t off)
         return false;
     }
     const uint8_t reg = static_cast<uint8_t>(kLed0OnL + 4 * channel);
-    uint8_t data[4] = {
-        static_cast<uint8_t>(on & 0xFF),
-        static_cast<uint8_t>((on >> 8) & 0x0F),
-        static_cast<uint8_t>(off & 0xFF),
-        static_cast<uint8_t>((off >> 8) & 0x0F)
-    };
+    uint8_t data[4] = {};
+    pack_pwm(on, off, data);
     return write_registers(reg, data, sizeof(data));
 }
 
 bool Pca9685::set_duty(uint8_t channel, uint16_t duty)
 {
-    if (duty >= 4095) {
-        return set_pwm(channel, 0, 4095);
+    if (channel >= 16) {
+        return false;
     }
-    return set_pwm(channel, 0, duty);
+    const uint8_t reg = static_cast<uint8_t>(kLed0OnL + 4 * channel);
+    uint8_t data[4] = {};
+    pack_duty(duty, data);
+    return write_registers(reg, data, sizeof(data));
 }
 
 bool Pca9685::set_pwm_block(uint8_t start_channel, const uint16_t duties[], uint8_t channel_count)
@@ -88,12 +126,7 @@ bool Pca9685::set_pwm_block(uint8_t start_channel, const uint16_t duties[], uint
 
     uint8_t data[64] = {};
     for (uint8_t i = 0; i < channel_count; ++i) {
-        const uint16_t duty = duties[i];
-        const uint16_t off = duty >= 4095 ? static_cast<uint16_t>(4095) : duty;
-        data[(i * 4) + 0] = 0x00;
-        data[(i * 4) + 1] = 0x00;
-        data[(i * 4) + 2] = static_cast<uint8_t>(off & 0xFF);
-        data[(i * 4) + 3] = static_cast<uint8_t>((off >> 8) & 0x0F);
+        pack_duty(duties[i], &data[i * 4]);
     }
 
     const uint8_t reg = static_cast<uint8_t>(kLed0OnL + (4 * start_channel));
@@ -102,8 +135,11 @@ bool Pca9685::set_pwm_block(uint8_t start_channel, const uint16_t duties[], uint
 
 bool Pca9685::zero_all_channels()
 {
-    uint8_t zeros[64] = {};
-    return write_registers(kLed0OnL, zeros, sizeof(zeros));
+    uint8_t data[64] = {};
+    for (uint8_t i = 0; i < 16; ++i) {
+        pack_duty(0, &data[i * 4]);
+    }
+    return write_registers(kLed0OnL, data, sizeof(data));
 }
 
 bool Pca9685::set_all_off()

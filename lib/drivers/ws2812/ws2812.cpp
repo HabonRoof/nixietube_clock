@@ -2,6 +2,7 @@
 
 #include "esp_log.h"
 #include "esp_rom_gpio.h"
+#include "esp_rom_sys.h"
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
 #include "sdkconfig.h"
@@ -9,13 +10,16 @@
 
 namespace
 {
-constexpr uint32_t kRmtResolutionHz = 40000000; // 25ns resolution
-constexpr uint32_t kTicksPerMicrosecond = kRmtResolutionHz / 1000000;
+constexpr uint32_t kRmtResolutionHz = 40000000; // 25 ns per tick
+constexpr uint32_t kNsPerTick = 1000000000 / kRmtResolutionHz;
 
-constexpr uint32_t kT0hTicks = (kTicksPerMicrosecond * 400) / 1000;
-constexpr uint32_t kT0lTicks = (kTicksPerMicrosecond * 850) / 1000;
-constexpr uint32_t kT1hTicks = (kTicksPerMicrosecond * 800) / 1000;
-constexpr uint32_t kT1lTicks = (kTicksPerMicrosecond * 450) / 1000;
+// WS2812B-2020-V6: T0H 220-380 ns, T1H 580 ns-1 us, T0L/T1L 580 ns-1 us,
+// bit period >= 1.25 us, reset low >= 280 us.
+constexpr uint32_t kT0hTicks = 300 / kNsPerTick;
+constexpr uint32_t kT0lTicks = 950 / kNsPerTick;
+constexpr uint32_t kT1hTicks = 650 / kNsPerTick;
+constexpr uint32_t kT1lTicks = 650 / kNsPerTick;
+constexpr uint32_t kResetUs = 300;
 
 constexpr std::size_t kBytesPerPixel = 3;
 constexpr std::size_t kItemsPerLed = 24;
@@ -158,7 +162,8 @@ esp_err_t Ws2812Strip::show()
         return status;
     }
 
-    vTaskDelay(pdMS_TO_TICKS(1));
+    // Hold DIN low for the V6 reset interval before the next frame.
+    esp_rom_delay_us(kResetUs);
     return ESP_OK;
 }
 
