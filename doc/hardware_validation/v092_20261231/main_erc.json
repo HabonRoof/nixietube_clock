@@ -1,0 +1,241 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-31T08:17:28+0800",
+    "kicad_version": "9.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/62950e93-3f98-4dee-9256-8213caa98ee7",
+            "violations": [
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0813 mm",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 1.2065
+                            },
+                            "uuid": "265facab-934b-46ee-b397-c2ae37f7a161"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.2565 mm",
+                            "pos": {
+                                "x": 0.32766,
+                                "y": 1.4351
+                            },
+                            "uuid": "7a5f74c4-a9be-4104-826e-70cc3a98a55d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.2032 mm",
+                            "pos": {
+                                "x": 0.46228,
+                                "y": 1.4097
+                            },
+                            "uuid": "a1f9b866-eff4-44c1-be9f-933b4092a8d7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.1219 mm",
+                            "pos": {
+                                "x": 0.46228,
+                                "y": 1.4097
+                            },
+                            "uuid": "b9704a70-61fd-4fef-963f-f82814643376"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.2565 mm",
+                            "pos": {
+                                "x": 0.32766,
+                                "y": 1.4605
+                            },
+                            "uuid": "9367ced8-b43a-4586-9729-a2d80d79eb73"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol 'MMBT3904' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q2 [MMBT3904]",
+                            "pos": {
+                                "x": 1.6129,
+                                "y": 1.1557
+                            },
+                            "uuid": "66c928e1-bfb2-4711-a501-6ec4c2b13936"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBT3904' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q3 [MMBT3904]",
+                            "pos": {
+                                "x": 1.6129,
+                                "y": 1.3589
+                            },
+                            "uuid": "e5375311-4005-4a26-af94-6a3898a107b0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'DFPlayer_Mini' doesn't match copy in library 'Johnson'",
+                    "items": [
+                        {
+                            "description": "Symbol U6 [DFPlayer_Mini]",
+                            "pos": {
+                                "x": 1.6891,
+                                "y": 2.3749
+                            },
+                            "uuid": "e0ec8853-e983-40a7-a5aa-8e2206838982"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'ESP32-S3-WROOM1' doesn't match copy in library 'Johnson'",
+                    "items": [
+                        {
+                            "description": "Symbol U11 [ESP32-S3-WROOM1]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 1.7018
+                            },
+                            "uuid": "60f7af61-0890-4959-b248-5bb41079c835"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U11 Pin 40 [GND2, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.4417,
+                                "y": 1.3335
+                            },
+                            "uuid": "33634f0f-9980-4255-8b19-0c7dea7722b0"
+                        },
+                        {
+                            "description": "Symbol #FLG02 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 0.6096,
+                                "y": 0.254
+                            },
+                            "uuid": "42316b17-cd31-42cc-8cf7-f2a2f4e9beed"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U11 Pin 41 [EPAD, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.3655,
+                                "y": 1.7272
+                            },
+                            "uuid": "9b72714d-eeb6-4678-84d7-9d9009f229c8"
+                        },
+                        {
+                            "description": "Symbol #FLG02 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 0.6096,
+                                "y": 0.254
+                            },
+                            "uuid": "42316b17-cd31-42cc-8cf7-f2a2f4e9beed"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Unconnected wire endpoint",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0254 mm",
+                            "pos": {
+                                "x": 1.1811,
+                                "y": 1.0033
+                            },
+                            "uuid": "cfbeeb68-2bf0-4e1d-9ddb-36fbe858506c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "Symbol 'LM5155DSSR' doesn't match copy in library 'Johnson'",
+                    "items": [
+                        {
+                            "description": "Symbol U15 [LM5155DSSR]",
+                            "pos": {
+                                "x": 1.2827,
+                                "y": 0.6858
+                            },
+                            "uuid": "d5b78d5d-73e4-4fc8-a26b-c74002050bcb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                }
+            ]
+        },
+        {
+            "path": "/nixie_anode_mux/",
+            "uuid_path": "/62950e93-3f98-4dee-9256-8213caa98ee7/0cd333dd-e8ef-4279-9123-81fa88a25cdb",
+            "violations": []
+        },
+        {
+            "path": "/Gasgauge/",
+            "uuid_path": "/62950e93-3f98-4dee-9256-8213caa98ee7/23960838-3dbf-4684-acd4-edccf335cc3f",
+            "violations": []
+        },
+        {
+            "path": "/HV_boost/",
+            "uuid_path": "/62950e93-3f98-4dee-9256-8213caa98ee7/529bf63b-1ea4-4ef4-8d8a-4c1847b02979",
+            "violations": []
+        }
+    ],
+    "source": "main_board.kicad_sch"
+}

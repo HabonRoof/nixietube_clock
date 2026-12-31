@@ -1,0 +1,920 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-31T08:17:28+0800",
+    "kicad_version": "9.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/4c618ed4-5bc0-4f4d-8f94-8dcddc8fa827",
+            "violations": [
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q1 [MMBTA42]",
+                            "pos": {
+                                "x": 1.1303,
+                                "y": 0.5969
+                            },
+                            "uuid": "e8d6e43e-e447-4a0f-8239-1cf5439ac034"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q2 [MMBTA42]",
+                            "pos": {
+                                "x": 1.3335,
+                                "y": 0.5969
+                            },
+                            "uuid": "977a1d6a-4fb3-4310-ab0b-cb7dec7c84bb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q11 [MMBTA42]",
+                            "pos": {
+                                "x": 1.143,
+                                "y": 0.9398
+                            },
+                            "uuid": "498cf6dc-179a-480a-be61-95067737b446"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q12 [MMBTA42]",
+                            "pos": {
+                                "x": 1.3462,
+                                "y": 0.9398
+                            },
+                            "uuid": "441ab871-1d47-41fe-8471-658f840b47cc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q3 [MMBTA42]",
+                            "pos": {
+                                "x": 1.5367,
+                                "y": 0.5969
+                            },
+                            "uuid": "f40ebe70-7046-429d-bbaf-a9fb6092bd58"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q21 [MMBTA42]",
+                            "pos": {
+                                "x": 1.143,
+                                "y": 1.27
+                            },
+                            "uuid": "366849b9-c371-4502-9312-cdb154afed0c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q13 [MMBTA42]",
+                            "pos": {
+                                "x": 1.5494,
+                                "y": 0.9398
+                            },
+                            "uuid": "efdf8b46-fd0f-4bfb-b114-47babc38945f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q4 [MMBTA42]",
+                            "pos": {
+                                "x": 1.7399,
+                                "y": 0.5969
+                            },
+                            "uuid": "080da4c3-e42d-47ed-b4d0-9adeec47bc34"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q22 [MMBTA42]",
+                            "pos": {
+                                "x": 1.3462,
+                                "y": 1.27
+                            },
+                            "uuid": "c1f47bb0-2efb-46d8-8408-a93770d9d3f5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q31 [MMBTA42]",
+                            "pos": {
+                                "x": 1.143,
+                                "y": 1.6002
+                            },
+                            "uuid": "4e6b43d2-e2ab-4723-bcd6-b2dbe50c321e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q14 [MMBTA42]",
+                            "pos": {
+                                "x": 1.7526,
+                                "y": 0.9398
+                            },
+                            "uuid": "9d3438a3-a175-4f8d-85f2-b19a071abded"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q23 [MMBTA42]",
+                            "pos": {
+                                "x": 1.5494,
+                                "y": 1.27
+                            },
+                            "uuid": "7e4dda02-1fd4-4f83-8e3d-6fb057586d20"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q5 [MMBTA42]",
+                            "pos": {
+                                "x": 1.9431,
+                                "y": 0.5969
+                            },
+                            "uuid": "69db31fa-1e1c-42be-8f2c-00137c508aed"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q32 [MMBTA42]",
+                            "pos": {
+                                "x": 1.3462,
+                                "y": 1.6002
+                            },
+                            "uuid": "b0274f06-d5a6-40d8-8130-572c007fe968"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q24 [MMBTA42]",
+                            "pos": {
+                                "x": 1.7526,
+                                "y": 1.27
+                            },
+                            "uuid": "0b1ab505-7870-47f2-b7be-42ea365fa6a5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q15 [MMBTA42]",
+                            "pos": {
+                                "x": 1.9558,
+                                "y": 0.9398
+                            },
+                            "uuid": "454e2e7e-cc90-445b-ba44-48ab29a53fe3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q33 [MMBTA42]",
+                            "pos": {
+                                "x": 1.5494,
+                                "y": 1.6002
+                            },
+                            "uuid": "b5385b69-4bda-4042-a275-b10033cac9ec"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q6 [MMBTA42]",
+                            "pos": {
+                                "x": 2.1463,
+                                "y": 0.5969
+                            },
+                            "uuid": "f7880942-622f-4b01-bb78-475ed9cecd06"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q41 [MMBTA42]",
+                            "pos": {
+                                "x": 1.1557,
+                                "y": 1.9304
+                            },
+                            "uuid": "b854e158-3670-4d4b-9cf5-6e4aa154a1cd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q25 [MMBTA42]",
+                            "pos": {
+                                "x": 1.9558,
+                                "y": 1.27
+                            },
+                            "uuid": "308d5ab2-92cf-4342-9c4a-f6c27bf62542"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q16 [MMBTA42]",
+                            "pos": {
+                                "x": 2.159,
+                                "y": 0.9398
+                            },
+                            "uuid": "bf5b023b-811f-4955-8e11-57d492f1b58a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q42 [MMBTA42]",
+                            "pos": {
+                                "x": 1.3589,
+                                "y": 1.9304
+                            },
+                            "uuid": "f5697f50-9b76-47dd-aff0-5c93579cc5ca"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q34 [MMBTA42]",
+                            "pos": {
+                                "x": 1.7526,
+                                "y": 1.6002
+                            },
+                            "uuid": "7fbc95c6-aeac-41ed-8b99-46ad5f56a48a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q7 [MMBTA42]",
+                            "pos": {
+                                "x": 2.3495,
+                                "y": 0.5969
+                            },
+                            "uuid": "cd5b0e7b-4e26-4556-8881-5711f3f10ff8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q43 [MMBTA42]",
+                            "pos": {
+                                "x": 1.5621,
+                                "y": 1.9304
+                            },
+                            "uuid": "97d9ee5d-95be-4ad3-be33-14432368c0ce"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q26 [MMBTA42]",
+                            "pos": {
+                                "x": 2.159,
+                                "y": 1.27
+                            },
+                            "uuid": "86e96a9d-3e79-4b57-8ccf-8b312c5d6d75"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q35 [MMBTA42]",
+                            "pos": {
+                                "x": 1.9558,
+                                "y": 1.6002
+                            },
+                            "uuid": "6754e9f4-c98b-4ac2-99b4-db0a2f3e91ea"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q51 [MMBTA42]",
+                            "pos": {
+                                "x": 1.143,
+                                "y": 2.2606
+                            },
+                            "uuid": "f5ed5ef5-81b4-4a83-8c1e-e26e4df2d1d5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q17 [MMBTA42]",
+                            "pos": {
+                                "x": 2.3622,
+                                "y": 0.9398
+                            },
+                            "uuid": "66dacf12-2509-4a41-abd5-a9ffe760d961"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q44 [MMBTA42]",
+                            "pos": {
+                                "x": 1.7653,
+                                "y": 1.9304
+                            },
+                            "uuid": "da44703e-199f-49f6-b79b-b51ce5934358"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q8 [MMBTA42]",
+                            "pos": {
+                                "x": 2.5527,
+                                "y": 0.5969
+                            },
+                            "uuid": "ef0060c8-ef5e-4a55-886e-28ee675c9b8a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q52 [MMBTA42]",
+                            "pos": {
+                                "x": 1.3462,
+                                "y": 2.2606
+                            },
+                            "uuid": "2abf1408-ffbe-4914-8e17-83a1ad06b875"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q27 [MMBTA42]",
+                            "pos": {
+                                "x": 2.3622,
+                                "y": 1.27
+                            },
+                            "uuid": "c4c26552-4b1d-4274-b5a1-d9a390aa489f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q36 [MMBTA42]",
+                            "pos": {
+                                "x": 2.159,
+                                "y": 1.6002
+                            },
+                            "uuid": "c1c66a55-23f8-492c-b0e4-1efe4cad6872"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q18 [MMBTA42]",
+                            "pos": {
+                                "x": 2.5654,
+                                "y": 0.9398
+                            },
+                            "uuid": "e7c00e6f-4387-4c51-aa72-f644f04f5e89"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q53 [MMBTA42]",
+                            "pos": {
+                                "x": 1.5494,
+                                "y": 2.2606
+                            },
+                            "uuid": "3586451f-96ab-4422-8902-9e2d7c38c027"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q45 [MMBTA42]",
+                            "pos": {
+                                "x": 1.9685,
+                                "y": 1.9304
+                            },
+                            "uuid": "ad82f662-b9db-4dfc-bfca-6686b2ae651d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q9 [MMBTA42]",
+                            "pos": {
+                                "x": 2.7559,
+                                "y": 0.5969
+                            },
+                            "uuid": "faf7b4f4-3ca6-424d-abdb-6b6c58bcae6e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q37 [MMBTA42]",
+                            "pos": {
+                                "x": 2.3622,
+                                "y": 1.6002
+                            },
+                            "uuid": "d1357b4a-4df9-4416-840b-7e256dea86ad"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q54 [MMBTA42]",
+                            "pos": {
+                                "x": 1.7526,
+                                "y": 2.2606
+                            },
+                            "uuid": "7be74359-4691-461e-8f94-ceac58cf29f9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q28 [MMBTA42]",
+                            "pos": {
+                                "x": 2.5654,
+                                "y": 1.27
+                            },
+                            "uuid": "02364216-e397-4411-b5d6-0663768578ac"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q46 [MMBTA42]",
+                            "pos": {
+                                "x": 2.1717,
+                                "y": 1.9304
+                            },
+                            "uuid": "654f1d2b-32fe-49f5-9c49-b59f18bc7ae2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q19 [MMBTA42]",
+                            "pos": {
+                                "x": 2.7686,
+                                "y": 0.9398
+                            },
+                            "uuid": "845f31c9-6fa5-4274-945e-974b18f76710"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q55 [MMBTA42]",
+                            "pos": {
+                                "x": 1.9558,
+                                "y": 2.2606
+                            },
+                            "uuid": "2d87da45-b761-41b9-8c34-c879b14203ec"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q10 [MMBTA42]",
+                            "pos": {
+                                "x": 2.9591,
+                                "y": 0.5969
+                            },
+                            "uuid": "0862127e-bbca-4579-85a3-eeb404f0a16d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q38 [MMBTA42]",
+                            "pos": {
+                                "x": 2.5654,
+                                "y": 1.6002
+                            },
+                            "uuid": "aeca22b4-73ec-4828-8263-41290e783443"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q29 [MMBTA42]",
+                            "pos": {
+                                "x": 2.7686,
+                                "y": 1.27
+                            },
+                            "uuid": "b82f8ac1-24cc-4ba9-ac41-256a24be7d23"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q47 [MMBTA42]",
+                            "pos": {
+                                "x": 2.3749,
+                                "y": 1.9304
+                            },
+                            "uuid": "76b77fe8-70ae-4e1f-ad3a-f496ea9c4a6c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q20 [MMBTA42]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 0.9398
+                            },
+                            "uuid": "0e99859f-249f-4bc8-9bde-2ab7f75acdcb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q56 [MMBTA42]",
+                            "pos": {
+                                "x": 2.159,
+                                "y": 2.2606
+                            },
+                            "uuid": "f6c7c3a5-0d6c-4367-9624-7afc934201bf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q39 [MMBTA42]",
+                            "pos": {
+                                "x": 2.7686,
+                                "y": 1.6002
+                            },
+                            "uuid": "3f5fcf64-3130-451b-894c-6378c40c9fe7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q48 [MMBTA42]",
+                            "pos": {
+                                "x": 2.5781,
+                                "y": 1.9304
+                            },
+                            "uuid": "3a7b5d40-9aa3-4462-be31-3bb1613d7209"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q30 [MMBTA42]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 1.27
+                            },
+                            "uuid": "6bad3b48-deda-45b5-89f1-14ae3d856c5c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q57 [MMBTA42]",
+                            "pos": {
+                                "x": 2.3622,
+                                "y": 2.2606
+                            },
+                            "uuid": "5d5f2341-b4bd-4f46-975f-de788747a1a6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q40 [MMBTA42]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 1.6002
+                            },
+                            "uuid": "8d6e75e2-2f1b-4a4e-8947-6161c96785ae"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q49 [MMBTA42]",
+                            "pos": {
+                                "x": 2.7813,
+                                "y": 1.9304
+                            },
+                            "uuid": "6acf89ec-5cb8-47bc-acaf-126881b617ae"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q58 [MMBTA42]",
+                            "pos": {
+                                "x": 2.5654,
+                                "y": 2.2606
+                            },
+                            "uuid": "fc3202ab-9a8a-42e6-b021-087d32d0e1f2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q50 [MMBTA42]",
+                            "pos": {
+                                "x": 2.9845,
+                                "y": 1.9304
+                            },
+                            "uuid": "112db5d3-2089-4c6b-8c0e-b5e632e6ae60"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q59 [MMBTA42]",
+                            "pos": {
+                                "x": 2.7686,
+                                "y": 2.2606
+                            },
+                            "uuid": "4f307a08-b1a2-4970-b24b-e273b79099ce"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBTA42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q60 [MMBTA42]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 2.2606
+                            },
+                            "uuid": "b8b4dacf-6048-4619-b1c3-54ec83adc522"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                }
+            ]
+        },
+        {
+            "path": "/LED_Backlight_Array/",
+            "uuid_path": "/4c618ed4-5bc0-4f4d-8f94-8dcddc8fa827/39b6da47-2681-4d5c-803c-009a49b44034",
+            "violations": []
+        }
+    ],
+    "source": "display_board_in4.kicad_sch"
+}

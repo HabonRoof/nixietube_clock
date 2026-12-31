@@ -1,0 +1,2631 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-31T08:17:07+0800",
+    "kicad_version": "9.0.7",
+    "schematic_parity": [],
+    "source": "main_board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [+5V] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 181.6,
+                        "y": 128.8
+                    },
+                    "uuid": "a369544c-d280-4eb6-986b-cdead77b18a9"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [Net-(Q18-B)] on B.Cu, length 3.2500 mm",
+                    "pos": {
+                        "x": 184.5,
+                        "y": 102.75
+                    },
+                    "uuid": "fdf4a811-b4b7-421a-b83c-49f424164a61"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 218.0,
+                        "y": 96.0
+                    },
+                    "uuid": "6f6c0daf-d094-48db-b49a-644bdbe877b1"
+                },
+                {
+                    "description": "Rectangle of SW3 on F.Silkscreen",
+                    "pos": {
+                        "x": 212.15,
+                        "y": 103.05
+                    },
+                    "uuid": "a72e6739-c59b-4aa7-90ff-35b6f93da93b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 218.0,
+                        "y": 96.0
+                    },
+                    "uuid": "6f6c0daf-d094-48db-b49a-644bdbe877b1"
+                },
+                {
+                    "description": "Rectangle of SW2 on F.Silkscreen",
+                    "pos": {
+                        "x": 198.65,
+                        "y": 103.05
+                    },
+                    "uuid": "bcfbcfd8-8466-496c-b443-a0b82f37c9f8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 218.0,
+                        "y": 96.0
+                    },
+                    "uuid": "6f6c0daf-d094-48db-b49a-644bdbe877b1"
+                },
+                {
+                    "description": "Rectangle of SW1 on F.Silkscreen",
+                    "pos": {
+                        "x": 147.75,
+                        "y": 96.05
+                    },
+                    "uuid": "a319e4b4-9b96-4273-a01f-df377c687f83"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 136.796634,
+                        "y": 102.2
+                    },
+                    "uuid": "54bc07ca-9d42-437b-bd39-6432bd1c3051"
+                },
+                {
+                    "description": "Segment of U11 on B.Silkscreen",
+                    "pos": {
+                        "x": 117.25,
+                        "y": 96.05
+                    },
+                    "uuid": "f64e970b-9a6e-40c9-8cc1-ef7fc1dec366"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 136.796634,
+                        "y": 102.2
+                    },
+                    "uuid": "54bc07ca-9d42-437b-bd39-6432bd1c3051"
+                },
+                {
+                    "description": "Segment of U11 on B.Silkscreen",
+                    "pos": {
+                        "x": 135.65,
+                        "y": 96.05
+                    },
+                    "uuid": "8545b90d-e56d-4e8b-9a9d-49200183222f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 218.0,
+                        "y": 96.0
+                    },
+                    "uuid": "6f6c0daf-d094-48db-b49a-644bdbe877b1"
+                },
+                {
+                    "description": "Reference field of R43",
+                    "pos": {
+                        "x": 155.8,
+                        "y": 96.25
+                    },
+                    "uuid": "7eefc018-bfc1-4757-9641-1d0aafbd9c44"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 190.5,
+                        "y": 106.5
+                    },
+                    "uuid": "dc63a760-668e-4110-8a1a-25f0ede9ab78"
+                },
+                {
+                    "description": "Reference field of R61",
+                    "pos": {
+                        "x": 189.25,
+                        "y": 111.05
+                    },
+                    "uuid": "9f69d9c9-b653-4964-8173-ec499a294b17"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Footprint 'PTS645VK31LFS' does not match copy in library 'habonroof_kicad_library'.",
+            "items": [
+                {
+                    "description": "Footprint SW3",
+                    "pos": {
+                        "x": 207.9,
+                        "y": 99.0
+                    },
+                    "uuid": "2351e3a8-ed2f-48a2-b92a-11ebeaa45b12"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PTS645VK31LFS' does not match copy in library 'habonroof_kicad_library'.",
+            "items": [
+                {
+                    "description": "Footprint SW2",
+                    "pos": {
+                        "x": 194.4,
+                        "y": 99.0
+                    },
+                    "uuid": "912bcefa-61c6-4aa5-b3e5-82a1b687ebb7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PTS645VK31LFS' does not match copy in library 'habonroof_kicad_library'.",
+            "items": [
+                {
+                    "description": "Footprint SW1",
+                    "pos": {
+                        "x": 146.0,
+                        "y": 99.1
+                    },
+                    "uuid": "f36a940b-a0e7-41f7-8926-02b5518aec5d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C40",
+                    "pos": {
+                        "x": 143.6,
+                        "y": 122.5
+                    },
+                    "uuid": "00b01675-0cde-4a6e-938b-81b84ac9247b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C43",
+                    "pos": {
+                        "x": 185.6,
+                        "y": 135.85
+                    },
+                    "uuid": "07c36e48-8d25-4600-9591-8e4132536496"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'ESP32-S3-WROOM-1' does not match copy in library 'RF_Module'.",
+            "items": [
+                {
+                    "description": "Footprint U11",
+                    "pos": {
+                        "x": 126.45,
+                        "y": 108.95
+                    },
+                    "uuid": "0cba9d51-9f97-4e41-a9cd-64fbfc31f7ee"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R77",
+                    "pos": {
+                        "x": 149.4,
+                        "y": 118.9
+                    },
+                    "uuid": "0ce78989-9d1c-4d97-9d79-36209d71c8f4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_1206_3216Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C37",
+                    "pos": {
+                        "x": 179.2,
+                        "y": 119.6
+                    },
+                    "uuid": "0d227231-5d8c-4931-95f3-9cbc16b13120"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C44",
+                    "pos": {
+                        "x": 135.55,
+                        "y": 138.75
+                    },
+                    "uuid": "0f7a7832-603c-4a86-b09a-cd190fb2754d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R71",
+                    "pos": {
+                        "x": 148.6,
+                        "y": 125.1
+                    },
+                    "uuid": "153e7870-c51e-4c7b-b8d5-b420aa7f92b4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_1206_3216Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C42",
+                    "pos": {
+                        "x": 146.8,
+                        "y": 107.0
+                    },
+                    "uuid": "1e583c2d-29c9-4e38-9dcd-c25dee45e7c1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'VSON-10-HR-DLA' does not match copy in library 'habonroof_kicad_library'.",
+            "items": [
+                {
+                    "description": "Footprint U8",
+                    "pos": {
+                        "x": 157.97,
+                        "y": 128.862949
+                    },
+                    "uuid": "23af62d9-5df6-4662-9cb1-deb16f09dc97"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R91",
+                    "pos": {
+                        "x": 116.6,
+                        "y": 130.6
+                    },
+                    "uuid": "28146f46-757e-4869-ba09-3880e6c7f7dc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R69",
+                    "pos": {
+                        "x": 146.5,
+                        "y": 123.5
+                    },
+                    "uuid": "28f4fd19-c804-472d-97d1-368cf554cc9e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_1206_3216Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R55",
+                    "pos": {
+                        "x": 189.1,
+                        "y": 123.5
+                    },
+                    "uuid": "2a1c8e2b-d466-4298-875a-7bd12e797d4a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm' does not match copy in library 'Package_DFN_QFN'.",
+            "items": [
+                {
+                    "description": "Footprint U2",
+                    "pos": {
+                        "x": 131.75,
+                        "y": 136.7
+                    },
+                    "uuid": "2addf047-8913-4798-ad08-2dea466c0031"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C2",
+                    "pos": {
+                        "x": 137.7,
+                        "y": 143.9
+                    },
+                    "uuid": "2c93c7db-2d91-4181-8f58-1b7f3daff8e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C47",
+                    "pos": {
+                        "x": 114.2,
+                        "y": 128.539999
+                    },
+                    "uuid": "2f2b0a3f-8c0a-4896-af32-6925718b6c6e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_1206_3216Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R47",
+                    "pos": {
+                        "x": 168.55,
+                        "y": 97.4
+                    },
+                    "uuid": "2f6353bb-0ff3-470a-b35f-bf642b17386a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'USB_C_Receptacle_G-Switch_GT-USB-7051x' does not match copy in library 'Connector_USB'.",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 146.0,
+                        "y": 139.0
+                    },
+                    "uuid": "3521a802-045e-4e32-9bd9-0da157cd87e9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C15",
+                    "pos": {
+                        "x": 174.3,
+                        "y": 141.85
+                    },
+                    "uuid": "361da6dc-cb23-45d9-b14c-7c142880f6ba"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C30",
+                    "pos": {
+                        "x": 150.9,
+                        "y": 119.3
+                    },
+                    "uuid": "3a1c9ad0-b0d7-4faf-a778-ab8df422ce92"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R89",
+                    "pos": {
+                        "x": 107.9,
+                        "y": 140.0
+                    },
+                    "uuid": "3ae29f2f-d986-44c5-942e-47ade3be847f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Murata_201612E' does not match copy in library 'habonroof_kicad_library'.",
+            "items": [
+                {
+                    "description": "Footprint L2",
+                    "pos": {
+                        "x": 160.85,
+                        "y": 128.8
+                    },
+                    "uuid": "446d01a1-f170-403b-bf21-dc814a775280"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_1206_3216Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R39",
+                    "pos": {
+                        "x": 160.05,
+                        "y": 97.4
+                    },
+                    "uuid": "45e89f6b-c91b-4851-9ee2-7fd0d30b601b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_1206_3216Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C33",
+                    "pos": {
+                        "x": 159.0,
+                        "y": 115.2
+                    },
+                    "uuid": "468b7842-43b8-45c2-8b47-de19bfba7653"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R82",
+                    "pos": {
+                        "x": 152.2,
+                        "y": 124.2
+                    },
+                    "uuid": "4f41536d-cf1d-43d4-a96d-577bd26e3675"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C14",
+                    "pos": {
+                        "x": 140.4,
+                        "y": 104.025
+                    },
+                    "uuid": "5be0b8d2-8162-4b04-abbb-9edf0b69416e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R92",
+                    "pos": {
+                        "x": 133.0,
+                        "y": 124.6
+                    },
+                    "uuid": "5ec36b02-660f-4e42-8375-437ce34b46e9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C48",
+                    "pos": {
+                        "x": 130.6,
+                        "y": 124.6
+                    },
+                    "uuid": "622f56f0-8753-47e0-8a0a-ee1e893b2a2d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_1206_3216Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R56",
+                    "pos": {
+                        "x": 177.05,
+                        "y": 97.4
+                    },
+                    "uuid": "644fac22-7f66-4922-a478-abfefc45e9ee"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R88",
+                    "pos": {
+                        "x": 175.9,
+                        "y": 144.3
+                    },
+                    "uuid": "654414a8-c81b-4856-9966-41b102735b93"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R70",
+                    "pos": {
+                        "x": 146.5,
+                        "y": 124.7
+                    },
+                    "uuid": "69799080-f04f-4968-94a0-8de616baa7dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'SOT-23' does not match copy in library 'Package_TO_SOT_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint Q3",
+                    "pos": {
+                        "x": 113.9125,
+                        "y": 120.3
+                    },
+                    "uuid": "6cc9f3bb-1337-46e9-a629-811b2e872f17"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C35",
+                    "pos": {
+                        "x": 165.0,
+                        "y": 140.8
+                    },
+                    "uuid": "70ebebe6-1985-4c5f-b7a1-d0e5504a4792"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_1206_3216Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R86",
+                    "pos": {
+                        "x": 146.8,
+                        "y": 104.4
+                    },
+                    "uuid": "72b45a5f-2fe1-4483-94b9-3d5cd31cbf82"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R90",
+                    "pos": {
+                        "x": 89.0,
+                        "y": 120.1
+                    },
+                    "uuid": "7e3d3f1d-0158-45f4-bba7-654f95d22ae6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 132.9,
+                        "y": 141.5
+                    },
+                    "uuid": "8008d89f-733b-4942-af93-6c7f4c73e1da"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'SOT-23' does not match copy in library 'Package_TO_SOT_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint Q2",
+                    "pos": {
+                        "x": 113.8625,
+                        "y": 116.7
+                    },
+                    "uuid": "8eaaf090-0e70-47d7-a57e-404815330767"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C41",
+                    "pos": {
+                        "x": 146.2,
+                        "y": 121.2
+                    },
+                    "uuid": "920e35fe-1704-461b-a414-5f6d2d7fe4cf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_1206_3216Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R80",
+                    "pos": {
+                        "x": 161.9,
+                        "y": 114.0
+                    },
+                    "uuid": "9d8d3068-9389-4b19-8bc1-a903021582a5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C17",
+                    "pos": {
+                        "x": 137.5,
+                        "y": 104.125
+                    },
+                    "uuid": "9dfddb5d-ebb9-4e75-ad93-945a066036a2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R78",
+                    "pos": {
+                        "x": 152.6,
+                        "y": 118.9
+                    },
+                    "uuid": "9fbdb74b-d427-4365-bc5c-fa1d354241fc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_1206_3216Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C38",
+                    "pos": {
+                        "x": 140.3,
+                        "y": 122.5
+                    },
+                    "uuid": "a43719b5-454c-43f1-be05-84f24e952c37"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'SOT-23-6' does not match copy in library 'Package_TO_SOT_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 138.8,
+                        "y": 139.0
+                    },
+                    "uuid": "ab18a788-abbb-4b6a-9025-1829128a0d29"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C28",
+                    "pos": {
+                        "x": 155.8,
+                        "y": 122.2
+                    },
+                    "uuid": "abb3e18e-3cce-4d32-9433-4dd42668edf3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C26",
+                    "pos": {
+                        "x": 150.1,
+                        "y": 125.7
+                    },
+                    "uuid": "afeca9fd-9430-4ea9-8bb6-0791e069c457"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'SOIC-8_3.9x4.9mm_P1.27mm' does not match copy in library 'Package_SO'.",
+            "items": [
+                {
+                    "description": "Footprint U7",
+                    "pos": {
+                        "x": 108.155,
+                        "y": 106.0
+                    },
+                    "uuid": "b6ba76f1-53ed-4d1f-8aa0-c33f2cce5404"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_1206_3216Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R40",
+                    "pos": {
+                        "x": 189.1,
+                        "y": 116.2
+                    },
+                    "uuid": "b9672601-3b65-4ff3-8bf8-7d661059e0d2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C29",
+                    "pos": {
+                        "x": 153.6,
+                        "y": 121.0
+                    },
+                    "uuid": "c3f645fe-4b31-4414-9055-e824716c9c61"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C13",
+                    "pos": {
+                        "x": 157.96,
+                        "y": 131.9
+                    },
+                    "uuid": "c5018001-c373-498e-8441-4c6e078c2185"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PowerInductor_8mmx8.5mm' does not match copy in library 'KiCad_Library'.",
+            "items": [
+                {
+                    "description": "Footprint L4",
+                    "pos": {
+                        "x": 142.4,
+                        "y": 113.4
+                    },
+                    "uuid": "c57cf233-e202-472b-b3c8-a080be1b3f1d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C46",
+                    "pos": {
+                        "x": 85.0,
+                        "y": 120.9
+                    },
+                    "uuid": "c6aa620c-6d43-41ac-b011-faa2c79a3da9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_1206_3216Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C36",
+                    "pos": {
+                        "x": 166.7,
+                        "y": 121.65
+                    },
+                    "uuid": "c754abe9-57e0-4aea-ad31-a805e025956d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R87",
+                    "pos": {
+                        "x": 99.0,
+                        "y": 141.6
+                    },
+                    "uuid": "cf859b24-16ef-4632-92ad-d71739f73027"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_1206_3216Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R81",
+                    "pos": {
+                        "x": 159.4,
+                        "y": 120.2
+                    },
+                    "uuid": "d1693d61-1068-4da8-9d6f-0f7489c9c373"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R74",
+                    "pos": {
+                        "x": 153.6,
+                        "y": 122.2
+                    },
+                    "uuid": "d62f4f88-3eff-4ac8-a17d-a86f051ba8d1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R85",
+                    "pos": {
+                        "x": 177.0,
+                        "y": 122.4
+                    },
+                    "uuid": "d8f0b695-9cd6-4afe-a29c-34b453ccbda8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_1206_3216Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R63",
+                    "pos": {
+                        "x": 185.4,
+                        "y": 97.4
+                    },
+                    "uuid": "d90d43d5-8a7e-473b-a95c-b2ac42f8650d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_1206_3216Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R64",
+                    "pos": {
+                        "x": 189.1,
+                        "y": 130.699999
+                    },
+                    "uuid": "d9b45d48-a265-4b18-83f8-a6516f34ca2a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_1206_3216Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R48",
+                    "pos": {
+                        "x": 178.7,
+                        "y": 111.2
+                    },
+                    "uuid": "d9e10093-de6d-4027-be28-11c5cd80354d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Texas_RTW_WQFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm_ThermalVias' does not match copy in library 'Package_DFN_QFN'.",
+            "items": [
+                {
+                    "description": "Footprint U5",
+                    "pos": {
+                        "x": 166.9375,
+                        "y": 136.75
+                    },
+                    "uuid": "da5686e0-7fc5-4595-9de2-cba88591579e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'SOIC-8_3.9x4.9mm_P1.27mm' does not match copy in library 'Package_SO'.",
+            "items": [
+                {
+                    "description": "Footprint Q20",
+                    "pos": {
+                        "x": 150.0,
+                        "y": 113.8
+                    },
+                    "uuid": "dd428f73-f5bd-49c2-bd1d-dc63bf1471d8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_1206_3216Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C6",
+                    "pos": {
+                        "x": 163.0,
+                        "y": 142.2
+                    },
+                    "uuid": "e408c7e4-2640-4830-8057-113b25c8a7db"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C31",
+                    "pos": {
+                        "x": 146.4,
+                        "y": 119.6
+                    },
+                    "uuid": "ec68be73-a8bd-4685-9f3b-138a083858dc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_1206_3216Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R79",
+                    "pos": {
+                        "x": 155.3,
+                        "y": 116.6
+                    },
+                    "uuid": "ede01438-7ef7-4f09-bfb2-587a5a93a3af"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_1206_3216Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C25",
+                    "pos": {
+                        "x": 140.3,
+                        "y": 120.0
+                    },
+                    "uuid": "ee4256ba-e3e0-4279-aa51-4b8ebdd610cf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'SOT-23-5' does not match copy in library 'Package_TO_SOT_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint U17",
+                    "pos": {
+                        "x": 117.0,
+                        "y": 127.4
+                    },
+                    "uuid": "f644f4c0-24a4-4c65-99d0-06d2de8b9337"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of SW3 on F.Silkscreen",
+                    "pos": {
+                        "x": 212.15,
+                        "y": 103.05
+                    },
+                    "uuid": "a72e6739-c59b-4aa7-90ff-35b6f93da93b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of SW2 on F.Silkscreen",
+                    "pos": {
+                        "x": 198.65,
+                        "y": 103.05
+                    },
+                    "uuid": "bcfbcfd8-8466-496c-b443-a0b82f37c9f8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of SW1 on F.Silkscreen",
+                    "pos": {
+                        "x": 150.25,
+                        "y": 103.15
+                    },
+                    "uuid": "c7eb7efe-9836-43d1-ab7d-0d6e3f1d207f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of Q17",
+                    "pos": {
+                        "x": 188.3,
+                        "y": 131.799999
+                    },
+                    "uuid": "a4b4d8ad-8618-47f1-a1bb-3e15d054fd0f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C43",
+                    "pos": {
+                        "x": 183.396399,
+                        "y": 135.849999
+                    },
+                    "uuid": "b590ba3c-520a-454f-91d9-faec2059fc8b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R62",
+                    "pos": {
+                        "x": 181.55,
+                        "y": 130.65
+                    },
+                    "uuid": "4c71ca05-05c6-435b-b814-e0508f088440"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R46",
+                    "pos": {
+                        "x": 180.9,
+                        "y": 118.8
+                    },
+                    "uuid": "eeab68da-4873-4089-9be6-3c1e669c340a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of Q6",
+                    "pos": {
+                        "x": 158.3,
+                        "y": 97.92
+                    },
+                    "uuid": "4c4003e1-22d9-4cd7-a689-6db0ad315fd6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of Q16",
+                    "pos": {
+                        "x": 188.1,
+                        "y": 97.9575
+                    },
+                    "uuid": "fb5266f9-ff36-48b9-9b93-5d2fc8f3c931"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R57",
+                    "pos": {
+                        "x": 183.95,
+                        "y": 128.5
+                    },
+                    "uuid": "beac868a-5432-473e-8080-a52742ec9137"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R50",
+                    "pos": {
+                        "x": 179.1,
+                        "y": 117.2
+                    },
+                    "uuid": "2dc0f0a5-b033-46d1-a95a-b46884f593c6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of Q15",
+                    "pos": {
+                        "x": 173.8,
+                        "y": 97.82
+                    },
+                    "uuid": "73f554e8-aa28-4b7a-8cfa-9725178c8c98"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of Q10",
+                    "pos": {
+                        "x": 166.2,
+                        "y": 97.92
+                    },
+                    "uuid": "eeae5932-010e-4818-8a16-7381e50ad3a1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of Q18",
+                    "pos": {
+                        "x": 182.4,
+                        "y": 97.8575
+                    },
+                    "uuid": "908ba5ed-ce32-465f-b29c-786fd3c046f8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R66",
+                    "pos": {
+                        "x": 182.75,
+                        "y": 136.366905
+                    },
+                    "uuid": "9fe548e5-52e0-452b-ab03-bb98755dd230"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C34",
+                    "pos": {
+                        "x": 172.275,
+                        "y": 103.9964
+                    },
+                    "uuid": "08b37dc8-0fbf-4470-a7ff-144f4651c2b5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R59",
+                    "pos": {
+                        "x": 181.45,
+                        "y": 127.3
+                    },
+                    "uuid": "c21fd235-f935-4f73-822d-c1ec8ec95388"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R58",
+                    "pos": {
+                        "x": 176.55,
+                        "y": 111.05
+                    },
+                    "uuid": "c6fcaed2-1753-4351-91a4-44b23ee290f6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of Q13",
+                    "pos": {
+                        "x": 179.5,
+                        "y": 97.82
+                    },
+                    "uuid": "54dd7cf5-9dea-4c48-ac7f-fd55a49356ab"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R54",
+                    "pos": {
+                        "x": 180.76,
+                        "y": 109.15
+                    },
+                    "uuid": "3ebfde52-c017-4414-9026-93b46f830fc1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R42",
+                    "pos": {
+                        "x": 182.85,
+                        "y": 112.24
+                    },
+                    "uuid": "6dff19a5-3f13-4483-9eeb-870e88f1a5c9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of Q9",
+                    "pos": {
+                        "x": 183.5,
+                        "y": 111.5
+                    },
+                    "uuid": "462a775f-efa1-43a9-8df8-d24e6dcf3a47"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of Q12",
+                    "pos": {
+                        "x": 188.3625,
+                        "y": 119.4
+                    },
+                    "uuid": "07479992-b286-4b39-b47d-4d748432a88c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of Q14",
+                    "pos": {
+                        "x": 188.3,
+                        "y": 125.6
+                    },
+                    "uuid": "6d91ffd2-2d08-46ab-945f-c4da135f748b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of Q4",
+                    "pos": {
+                        "x": 163.5,
+                        "y": 97.9575
+                    },
+                    "uuid": "392f92cd-3c9d-4f34-b8e7-513f30989451"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R44",
+                    "pos": {
+                        "x": 183.92,
+                        "y": 112.15
+                    },
+                    "uuid": "4959ec0a-b0a6-4f17-ad9b-3ecf0ff8557f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R38",
+                    "pos": {
+                        "x": 179.46,
+                        "y": 120.05
+                    },
+                    "uuid": "dd56b3f6-d596-4173-b5ee-89aaf934fe16"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of Q8",
+                    "pos": {
+                        "x": 171.4,
+                        "y": 97.92
+                    },
+                    "uuid": "f4e6533e-3809-4d70-b378-aa02abb1d37f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Reference field of Q12",
+                    "pos": {
+                        "x": 188.3625,
+                        "y": 119.4
+                    },
+                    "uuid": "07479992-b286-4b39-b47d-4d748432a88c"
+                },
+                {
+                    "description": "Reference field of R55",
+                    "pos": {
+                        "x": 189.1,
+                        "y": 120.7164
+                    },
+                    "uuid": "2853c83c-3bba-44ae-bb50-072e1de2e18a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Reference field of Q12",
+                    "pos": {
+                        "x": 188.3625,
+                        "y": 119.4
+                    },
+                    "uuid": "07479992-b286-4b39-b47d-4d748432a88c"
+                },
+                {
+                    "description": "Reference field of R40",
+                    "pos": {
+                        "x": 189.1,
+                        "y": 118.9836
+                    },
+                    "uuid": "b1995576-2f36-4492-b186-c3b30691a686"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Reference field of R67",
+                    "pos": {
+                        "x": 181.05,
+                        "y": 99.45
+                    },
+                    "uuid": "2f09dc5e-85d3-41ed-8a0b-e296605265d4"
+                },
+                {
+                    "description": "Reference field of Q18",
+                    "pos": {
+                        "x": 182.4,
+                        "y": 97.8575
+                    },
+                    "uuid": "908ba5ed-ce32-465f-b29c-786fd3c046f8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Reference field of R67",
+                    "pos": {
+                        "x": 181.05,
+                        "y": 99.45
+                    },
+                    "uuid": "2f09dc5e-85d3-41ed-8a0b-e296605265d4"
+                },
+                {
+                    "description": "Reference field of Q13",
+                    "pos": {
+                        "x": 179.5,
+                        "y": 97.82
+                    },
+                    "uuid": "54dd7cf5-9dea-4c48-ac7f-fd55a49356ab"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of R67 on B.Silkscreen",
+                    "pos": {
+                        "x": 181.703641,
+                        "y": 97.83
+                    },
+                    "uuid": "176c9794-2803-4a8d-b35f-5b747699cc97"
+                },
+                {
+                    "description": "Reference field of Q18",
+                    "pos": {
+                        "x": 182.4,
+                        "y": 97.8575
+                    },
+                    "uuid": "908ba5ed-ce32-465f-b29c-786fd3c046f8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Reference field of R60",
+                    "pos": {
+                        "x": 172.61,
+                        "y": 99.45
+                    },
+                    "uuid": "371ab2cd-fe3b-48d5-b9d7-e5eb886ab8f7"
+                },
+                {
+                    "description": "Reference field of Q15",
+                    "pos": {
+                        "x": 173.8,
+                        "y": 97.82
+                    },
+                    "uuid": "73f554e8-aa28-4b7a-8cfa-9725178c8c98"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Reference field of R60",
+                    "pos": {
+                        "x": 172.61,
+                        "y": 99.45
+                    },
+                    "uuid": "371ab2cd-fe3b-48d5-b9d7-e5eb886ab8f7"
+                },
+                {
+                    "description": "Reference field of Q8",
+                    "pos": {
+                        "x": 171.4,
+                        "y": 97.92
+                    },
+                    "uuid": "f4e6533e-3809-4d70-b378-aa02abb1d37f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of R60 on B.Silkscreen",
+                    "pos": {
+                        "x": 173.353641,
+                        "y": 97.83
+                    },
+                    "uuid": "5d0618be-3db7-4b2f-8f60-7ce295afedf6"
+                },
+                {
+                    "description": "Reference field of Q15",
+                    "pos": {
+                        "x": 173.8,
+                        "y": 97.82
+                    },
+                    "uuid": "73f554e8-aa28-4b7a-8cfa-9725178c8c98"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Reference field of R47",
+                    "pos": {
+                        "x": 171.3336,
+                        "y": 97.4
+                    },
+                    "uuid": "959b9c1f-703e-4bc6-ae22-3153d9b9a3aa"
+                },
+                {
+                    "description": "Reference field of Q8",
+                    "pos": {
+                        "x": 171.4,
+                        "y": 97.92
+                    },
+                    "uuid": "f4e6533e-3809-4d70-b378-aa02abb1d37f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Reference field of R56",
+                    "pos": {
+                        "x": 179.8336,
+                        "y": 97.4
+                    },
+                    "uuid": "2ad6e274-ca57-4a18-ad78-9c18c1589c2c"
+                },
+                {
+                    "description": "Reference field of Q13",
+                    "pos": {
+                        "x": 179.5,
+                        "y": 97.82
+                    },
+                    "uuid": "54dd7cf5-9dea-4c48-ac7f-fd55a49356ab"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Reference field of C34",
+                    "pos": {
+                        "x": 172.275,
+                        "y": 103.9964
+                    },
+                    "uuid": "08b37dc8-0fbf-4470-a7ff-144f4651c2b5"
+                },
+                {
+                    "description": "Reference field of R45",
+                    "pos": {
+                        "x": 173.09,
+                        "y": 103.28
+                    },
+                    "uuid": "d21a7724-cead-4caf-a6d2-b6f98143a4cf"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of R38 on B.Silkscreen",
+                    "pos": {
+                        "x": 181.396359,
+                        "y": 119.17
+                    },
+                    "uuid": "691681bf-2a83-4ad2-9a9f-c519ee0c491c"
+                },
+                {
+                    "description": "Reference field of R46",
+                    "pos": {
+                        "x": 180.9,
+                        "y": 118.8
+                    },
+                    "uuid": "eeab68da-4873-4089-9be6-3c1e669c340a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of C37 on B.Silkscreen",
+                    "pos": {
+                        "x": 180.11,
+                        "y": 120.311252
+                    },
+                    "uuid": "a95614d5-5369-4efb-a7f1-e8b37846796c"
+                },
+                {
+                    "description": "Reference field of R46",
+                    "pos": {
+                        "x": 180.9,
+                        "y": 118.8
+                    },
+                    "uuid": "eeab68da-4873-4089-9be6-3c1e669c340a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Reference field of R38",
+                    "pos": {
+                        "x": 179.46,
+                        "y": 120.05
+                    },
+                    "uuid": "dd56b3f6-d596-4173-b5ee-89aaf934fe16"
+                },
+                {
+                    "description": "Reference field of R46",
+                    "pos": {
+                        "x": 180.9,
+                        "y": 118.8
+                    },
+                    "uuid": "eeab68da-4873-4089-9be6-3c1e669c340a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Rectangle of C34 on B.Silkscreen",
+                    "pos": {
+                        "x": 163.5,
+                        "y": 120.2
+                    },
+                    "uuid": "18e54ae6-6609-4d8a-8c68-a3bbb5b0af27"
+                },
+                {
+                    "description": "Reference field of R52",
+                    "pos": {
+                        "x": 171.91,
+                        "y": 111.05
+                    },
+                    "uuid": "88f8e515-061a-470a-91e4-7bec735afeb2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Rectangle of C34 on B.Silkscreen",
+                    "pos": {
+                        "x": 163.5,
+                        "y": 120.2
+                    },
+                    "uuid": "18e54ae6-6609-4d8a-8c68-a3bbb5b0af27"
+                },
+                {
+                    "description": "Reference field of R65",
+                    "pos": {
+                        "x": 172.3,
+                        "y": 115.09
+                    },
+                    "uuid": "9ac74c60-0408-4b1f-8dd4-12529dd43d0b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Reference field of R52",
+                    "pos": {
+                        "x": 171.91,
+                        "y": 111.05
+                    },
+                    "uuid": "88f8e515-061a-470a-91e4-7bec735afeb2"
+                },
+                {
+                    "description": "Rectangle of C34 on B.Silkscreen",
+                    "pos": {
+                        "x": 167.8,
+                        "y": 120.2
+                    },
+                    "uuid": "a6f1e553-dab5-44a8-b929-fa14d551a1c2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Reference field of R65",
+                    "pos": {
+                        "x": 172.3,
+                        "y": 115.09
+                    },
+                    "uuid": "9ac74c60-0408-4b1f-8dd4-12529dd43d0b"
+                },
+                {
+                    "description": "Rectangle of C34 on B.Silkscreen",
+                    "pos": {
+                        "x": 167.8,
+                        "y": 120.2
+                    },
+                    "uuid": "a6f1e553-dab5-44a8-b929-fa14d551a1c2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Reference field of Q9",
+                    "pos": {
+                        "x": 183.5,
+                        "y": 111.5
+                    },
+                    "uuid": "462a775f-efa1-43a9-8df8-d24e6dcf3a47"
+                },
+                {
+                    "description": "Reference field of R44",
+                    "pos": {
+                        "x": 183.92,
+                        "y": 112.15
+                    },
+                    "uuid": "4959ec0a-b0a6-4f17-ad9b-3ecf0ff8557f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Reference field of Q9",
+                    "pos": {
+                        "x": 183.5,
+                        "y": 111.5
+                    },
+                    "uuid": "462a775f-efa1-43a9-8df8-d24e6dcf3a47"
+                },
+                {
+                    "description": "Reference field of Q7",
+                    "pos": {
+                        "x": 185.2625,
+                        "y": 111.75
+                    },
+                    "uuid": "b448ec48-8f99-4bb7-b2a3-69396809e919"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Reference field of R44",
+                    "pos": {
+                        "x": 183.92,
+                        "y": 112.15
+                    },
+                    "uuid": "4959ec0a-b0a6-4f17-ad9b-3ecf0ff8557f"
+                },
+                {
+                    "description": "Reference field of Q7",
+                    "pos": {
+                        "x": 185.2625,
+                        "y": 111.75
+                    },
+                    "uuid": "b448ec48-8f99-4bb7-b2a3-69396809e919"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Reference field of R44",
+                    "pos": {
+                        "x": 183.92,
+                        "y": 112.15
+                    },
+                    "uuid": "4959ec0a-b0a6-4f17-ad9b-3ecf0ff8557f"
+                },
+                {
+                    "description": "Reference field of R42",
+                    "pos": {
+                        "x": 182.85,
+                        "y": 112.24
+                    },
+                    "uuid": "6dff19a5-3f13-4483-9eeb-870e88f1a5c9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Reference field of Q9",
+                    "pos": {
+                        "x": 183.5,
+                        "y": 111.5
+                    },
+                    "uuid": "462a775f-efa1-43a9-8df8-d24e6dcf3a47"
+                },
+                {
+                    "description": "Reference field of R42",
+                    "pos": {
+                        "x": 182.85,
+                        "y": 112.24
+                    },
+                    "uuid": "6dff19a5-3f13-4483-9eeb-870e88f1a5c9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of R44 on B.Silkscreen",
+                    "pos": {
+                        "x": 182.37,
+                        "y": 112.303641
+                    },
+                    "uuid": "2a55219b-b23f-4cd8-85f8-a80084ffc209"
+                },
+                {
+                    "description": "Reference field of R42",
+                    "pos": {
+                        "x": 182.85,
+                        "y": 112.24
+                    },
+                    "uuid": "6dff19a5-3f13-4483-9eeb-870e88f1a5c9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Reference field of Q9",
+                    "pos": {
+                        "x": 183.5,
+                        "y": 111.5
+                    },
+                    "uuid": "462a775f-efa1-43a9-8df8-d24e6dcf3a47"
+                },
+                {
+                    "description": "Segment of R44 on B.Silkscreen",
+                    "pos": {
+                        "x": 183.13,
+                        "y": 112.303641
+                    },
+                    "uuid": "584b9c13-741f-49dd-8587-23d0b231237a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Reference field of R63",
+                    "pos": {
+                        "x": 188.1836,
+                        "y": 97.4
+                    },
+                    "uuid": "51fc9204-769b-478d-ac4d-dc35285cca01"
+                },
+                {
+                    "description": "Reference field of Q16",
+                    "pos": {
+                        "x": 188.1,
+                        "y": 97.9575
+                    },
+                    "uuid": "fb5266f9-ff36-48b9-9b93-5d2fc8f3c931"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Reference field of Q4",
+                    "pos": {
+                        "x": 163.5,
+                        "y": 97.9575
+                    },
+                    "uuid": "392f92cd-3c9d-4f34-b8e7-513f30989451"
+                },
+                {
+                    "description": "Reference field of R39",
+                    "pos": {
+                        "x": 162.8336,
+                        "y": 97.4
+                    },
+                    "uuid": "b1768852-272e-4f34-9037-60eddf3ebe3e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Reference field of Q4",
+                    "pos": {
+                        "x": 163.5,
+                        "y": 97.9575
+                    },
+                    "uuid": "392f92cd-3c9d-4f34-b8e7-513f30989451"
+                },
+                {
+                    "description": "Reference field of R51",
+                    "pos": {
+                        "x": 164.1,
+                        "y": 99.55
+                    },
+                    "uuid": "c39b02ad-f91f-41b2-98eb-0bfc6e575a5c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of R51 on B.Silkscreen",
+                    "pos": {
+                        "x": 164.853641,
+                        "y": 97.83
+                    },
+                    "uuid": "e9dc8b98-093e-4963-bbea-538ac687db62"
+                },
+                {
+                    "description": "Reference field of Q10",
+                    "pos": {
+                        "x": 166.2,
+                        "y": 97.92
+                    },
+                    "uuid": "eeae5932-010e-4818-8a16-7381e50ad3a1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of R64 on B.Silkscreen",
+                    "pos": {
+                        "x": 188.19,
+                        "y": 129.972935
+                    },
+                    "uuid": "40d94f01-f858-4210-9d15-7655f9e0f9fe"
+                },
+                {
+                    "description": "Reference field of Q17",
+                    "pos": {
+                        "x": 188.3,
+                        "y": 131.799999
+                    },
+                    "uuid": "a4b4d8ad-8618-47f1-a1bb-3e15d054fd0f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Reference field of R66",
+                    "pos": {
+                        "x": 182.75,
+                        "y": 136.366905
+                    },
+                    "uuid": "9fe548e5-52e0-452b-ab03-bb98755dd230"
+                },
+                {
+                    "description": "Reference field of C43",
+                    "pos": {
+                        "x": 183.396399,
+                        "y": 135.849999
+                    },
+                    "uuid": "b590ba3c-520a-454f-91d9-faec2059fc8b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of C20 on B.Silkscreen",
+                    "pos": {
+                        "x": 188.56,
+                        "y": 142.495563
+                    },
+                    "uuid": "4559a7ec-92d4-4f32-aa41-9eacddebbc8f"
+                },
+                {
+                    "description": "Reference field of J2",
+                    "pos": {
+                        "x": 189.1,
+                        "y": 141.15
+                    },
+                    "uuid": "5d7d5ca2-68d8-46ee-8ce8-da1a7ae4a6ab"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of C20 on B.Silkscreen",
+                    "pos": {
+                        "x": 188.56,
+                        "y": 142.495563
+                    },
+                    "uuid": "4559a7ec-92d4-4f32-aa41-9eacddebbc8f"
+                },
+                {
+                    "description": "Reference field of Q19",
+                    "pos": {
+                        "x": 188.3825,
+                        "y": 137.705953
+                    },
+                    "uuid": "93455358-6638-481d-ae80-ff88de1ebaa7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Reference field of R62",
+                    "pos": {
+                        "x": 181.55,
+                        "y": 130.65
+                    },
+                    "uuid": "4c71ca05-05c6-435b-b814-e0508f088440"
+                },
+                {
+                    "description": "Reference field of R31",
+                    "pos": {
+                        "x": 180.8,
+                        "y": 132.0
+                    },
+                    "uuid": "817bbf23-0a50-41f5-a8b6-9a3d5364d27d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Reference field of R62",
+                    "pos": {
+                        "x": 181.55,
+                        "y": 130.65
+                    },
+                    "uuid": "4c71ca05-05c6-435b-b814-e0508f088440"
+                },
+                {
+                    "description": "Reference field of R68",
+                    "pos": {
+                        "x": 181.6,
+                        "y": 132.9
+                    },
+                    "uuid": "f5479714-688d-474f-83c0-3c48cdb3c4f7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Reference field of R31",
+                    "pos": {
+                        "x": 180.8,
+                        "y": 132.0
+                    },
+                    "uuid": "817bbf23-0a50-41f5-a8b6-9a3d5364d27d"
+                },
+                {
+                    "description": "Reference field of R68",
+                    "pos": {
+                        "x": 181.6,
+                        "y": 132.9
+                    },
+                    "uuid": "f5479714-688d-474f-83c0-3c48cdb3c4f7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Reference field of R33",
+                    "pos": {
+                        "x": 181.6,
+                        "y": 134.0
+                    },
+                    "uuid": "9f724c53-e573-462b-82b8-b74fe07ebeef"
+                },
+                {
+                    "description": "Reference field of R68",
+                    "pos": {
+                        "x": 181.6,
+                        "y": 132.9
+                    },
+                    "uuid": "f5479714-688d-474f-83c0-3c48cdb3c4f7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of R34 on B.Silkscreen",
+                    "pos": {
+                        "x": 180.962258,
+                        "y": 128.0775
+                    },
+                    "uuid": "442159a3-e5a5-4365-b3b9-d62ca802bb0d"
+                },
+                {
+                    "description": "Reference field of R59",
+                    "pos": {
+                        "x": 181.45,
+                        "y": 127.3
+                    },
+                    "uuid": "c21fd235-f935-4f73-822d-c1ec8ec95388"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Polygon of Q17 on B.Silkscreen",
+                    "pos": {
+                        "x": 184.2,
+                        "y": 129.329999
+                    },
+                    "uuid": "53aa751e-c7fd-43f7-9119-5ca7da244169"
+                },
+                {
+                    "description": "Reference field of R57",
+                    "pos": {
+                        "x": 183.95,
+                        "y": 128.5
+                    },
+                    "uuid": "beac868a-5432-473e-8080-a52742ec9137"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Reference field of Q14",
+                    "pos": {
+                        "x": 188.3,
+                        "y": 125.6
+                    },
+                    "uuid": "6d91ffd2-2d08-46ab-945f-c4da135f748b"
+                },
+                {
+                    "description": "Segment of R55 on B.Silkscreen",
+                    "pos": {
+                        "x": 188.19,
+                        "y": 122.772936
+                    },
+                    "uuid": "df5c5461-221e-4f1c-ba4d-f9164ca27f80"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Reference field of R35",
+                    "pos": {
+                        "x": 180.6,
+                        "y": 127.2
+                    },
+                    "uuid": "be746bba-956d-44b3-9087-68ea479c12db"
+                },
+                {
+                    "description": "Reference field of R59",
+                    "pos": {
+                        "x": 181.45,
+                        "y": 127.3
+                    },
+                    "uuid": "c21fd235-f935-4f73-822d-c1ec8ec95388"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Reference field of R34",
+                    "pos": {
+                        "x": 180.6,
+                        "y": 125.9
+                    },
+                    "uuid": "431412e6-4753-4d89-9d9e-b76649b9a631"
+                },
+                {
+                    "description": "Reference field of R59",
+                    "pos": {
+                        "x": 181.45,
+                        "y": 127.3
+                    },
+                    "uuid": "c21fd235-f935-4f73-822d-c1ec8ec95388"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Reference field of R62",
+                    "pos": {
+                        "x": 181.55,
+                        "y": 130.65
+                    },
+                    "uuid": "4c71ca05-05c6-435b-b814-e0508f088440"
+                },
+                {
+                    "description": "Segment of R31 on B.Silkscreen",
+                    "pos": {
+                        "x": 181.037258,
+                        "y": 130.0775
+                    },
+                    "uuid": "6a21a3eb-30e1-40f9-9437-686cb8865d3a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
+}

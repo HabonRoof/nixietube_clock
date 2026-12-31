@@ -3,7 +3,7 @@
 	(generator "eeschema")
 	(generator_version "9.0")
 	(uuid "12ab385c-c19f-44b6-8d08-b90d3a180985")
-	(paper "A4")
+	(paper "A2")
 	(lib_symbols
 		(symbol "LED:WS2812B-2020"
 			(pin_names

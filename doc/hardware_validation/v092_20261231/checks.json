@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-31",
+  "kicad_version": "9.0.7",
+  "base_commit": "db537eb4279b221a455dd81db32e82052e2f0549",
+  "reports": {
+    "main_drc": {
+      "errors": 0,
+      "warnings": 148,
+      "types": {
+        "via_dangling": 1,
+        "track_dangling": 1,
+        "silk_edge_clearance": 7,
+        "lib_footprint_mismatch": 68,
+        "silk_over_copper": 28,
+        "silk_overlap": 43
+      },
+      "unconnected": 0,
+      "schematic_parity": 0
+    },
+    "main_erc": {
+      "errors": 0,
+      "warnings": 13,
+      "types": {
+        "endpoint_off_grid": 5,
+        "lib_symbol_mismatch": 5,
+        "pin_to_pin": 2,
+        "unconnected_wire_endpoint": 1
+      }
+    },
+    "display_drc": {
+      "errors": 0,
+      "warnings": 144,
+      "types": {
+        "lib_footprint_mismatch": 144
+      },
+      "unconnected": 0,
+      "schematic_parity": 0
+    },
+    "display_erc": {
+      "errors": 0,
+      "warnings": 60,
+      "types": {
+        "lib_symbol_mismatch": 60
+      }
+    }
+  },
+  "checks": {
+    "existing_display_footprint_placements_pads_locks_unchanged": true,
+    "existing_display_tracks_unchanged": true,
+    "display_outline_unchanged": true,
+    "main_physical_netlist_unchanged": true,
+    "display_original_netlist_unchanged": true,
+    "display_all_parts_lcsc_dnp_bom_match": true,
+    "all_eight_added_cap_supply_vias_connected_to_entry_on_In1": true
+  },
+  "sha256": {
+    "hardware/main_board_v092/fp-lib-table": "9f5f3be19707ee225744e61e903fe684d504d47d968b6bb4beef544c70cf7dc5",
+    "hardware/main_board_v092/gasgauge.kicad_sch": "fa4ba8de3d20dac579becff6ac04089aba03d826ccd8665d32b4e46ba85493c5",
+    "hardware/main_board_v092/hv_power.kicad_sch": "ab6dbded9df6aaf99e5a1275d08afc98d3e692b2d34658eefd82673cdece5eb8",
+    "hardware/main_board_v092/main_board.kicad_dru": "0be8a58095aa0c29f3de6c2b33c27f59ab545326484e3bda5fa8cb33eeb1bcec",
+    "hardware/main_board_v092/main_board.kicad_pcb": "db95885ab7e5b71aa9b841fd170d67e5b48f8d0aee8f322c6023a58a4d6a21d2",
+    "hardware/main_board_v092/main_board.kicad_pro": "6936e2553b8dc135950c3445a71b25208bab9f145f1552667232e00d402a2156",
+    "hardware/main_board_v092/main_board.kicad_sch": "62d46a645dc59de17ebb980aab6c174aea3d9e7ff02e1cf53ea8ab001dd6f152",
+    "hardware/main_board_v092/nixie_anode_mux.kicad_sch": "3d1e47cbfa66d9518e78a546ea4066820286a71c0ef0cd067d387ff19948d2b9",
+    "hardware/main_board_v092/sym-lib-table": "3b9f6d0e96614ce485e7f3baddcefd27bd09f43b4ce2e04b5973bb7b7db72e91",
+    "hardware/display_board_in4_v092/display_board_in4.kicad_dru": "f7b2a455d5315f8d87c93cc025626741354a0669033010cb1444399231fdf6db",
+    "hardware/display_board_in4_v092/display_board_in4.kicad_pcb": "1ce23886af2f74159c03403de5f091b503f01512e4ec09aa58d0372cdf5e15d1",
+    "hardware/display_board_in4_v092/display_board_in4.kicad_pro": "a7dfba70263a1d1adbc2f8a204235e5e680dde702c7c02b200874e50ceb7a4c9",
+    "hardware/display_board_in4_v092/display_board_in4.kicad_sch": "790d4539557ad4cee7bad791452b7bc85327609397bd0dcc64b5525b45f1856d",
+    "hardware/display_board_in4_v092/fp-lib-table": "9f5f3be19707ee225744e61e903fe684d504d47d968b6bb4beef544c70cf7dc5",
+    "hardware/display_board_in4_v092/led_backlight_array.kicad_sch": "7fedbc770bb5bec945edd17ac5b195f5d6557da9c5720c860b521d8bcba8d880",
+    "hardware/display_board_in4_v092/sym-lib-table": "3b9f6d0e96614ce485e7f3baddcefd27bd09f43b4ce2e04b5973bb7b7db72e91"
+  },
+  "added_capacitors": [
+    {
+      "ref": "C8",
+      "value": "22u/25V",
+      "footprint": "C_0805_2012Metric",
+      "pn": "C45783",
+      "uuid": "cc15a5b1-bf91-41d4-b898-23602a6295a6",
+      "at": [
+        151.5,
+        159.5
+      ],
+      "layer": "B.Cu",
+      "via": [
+        153.64999999999998,
+        158.3
+      ],
+      "ground_via": [
+        149.55,
+        160.7
+      ]
+    },
+    {
+      "ref": "C9",
+      "value": "100n",
+      "footprint": "C_0402_1005Metric",
+      "pn": "C1525",
+      "uuid": "6c2ebc93-9759-40e3-b20d-56dca177da07",
+      "at": [
+        153.5,
+        164.5
+      ],
+      "layer": "B.Cu",
+      "via": [
+        154.98,
+        164.5
+      ],
+      "ground_via": [
+        152.02,
+        165.3
+      ]
+    },
+    {
+      "ref": "C10",
+      "value": "1u",
+      "footprint": "C_0603_1608Metric",
+      "pn": "C15849",
+      "uuid": "aa21043d-2455-46bf-9ae4-6e8e2f141c03",
+      "at": [
+        94.0,
+        165.5
+      ],
+      "layer": "F.Cu",
+      "via": [
+        91.225,
+        165.5
+      ],
+      "ground_via": [
+        95.97500000000001,
+        165.5
+      ]
+    },
+    {
+      "ref": "C11",
+      "value": "1u",
+      "footprint": "C_0603_1608Metric",
+      "pn": "C15849",
+      "uuid": "e93733a5-7084-47ee-8137-f8e7270e3847",
+      "at": [
+        130.0,
+        167.0
+      ],
+      "layer": "F.Cu",
+      "via": [
+        128.225,
+        168.2
+      ],
+      "ground_via": [
+        131.775,
+        167.8
+      ]
+    },
+    {
+      "ref": "C12",
+      "value": "1u",
+      "footprint": "C_0603_1608Metric",
+      "pn": "C15849",
+      "uuid": "fb2b9a23-b158-43b8-b117-1d29608542b1",
+      "at": [
+        166.5,
+        166.5
+      ],
+      "layer": "F.Cu",
+      "via": [
+        164.525,
+        166.5
+      ],
+      "ground_via": [
+        168.275,
+        167.3
+      ]
+    },
+    {
+      "ref": "C13",
+      "value": "1u",
+      "footprint": "C_0603_1608Metric",
+      "pn": "C15849",
+      "uuid": "551ed7d0-8d04-4505-bea3-7f17677428f7",
+      "at": [
+        202.0,
+        167.5
+      ],
+      "layer": "F.Cu",
+      "via": [
+        200.225,
+        166.7
+      ],
+      "ground_via": [
+        203.775,
+        166.7
+      ]
+    },
+    {
+      "ref": "C14",
+      "value": "1u",
+      "footprint": "C_0603_1608Metric",
+      "pn": "C15849",
+      "uuid": "0419b47b-1456-4f89-976b-04ce1608e3df",
+      "at": [
+        237.5,
+        166.0
+      ],
+      "layer": "F.Cu",
+      "via": [
+        234.92499999999998,
+        166.8
+      ],
+      "ground_via": [
+        239.275,
+        166.8
+      ]
+    },
+    {
+      "ref": "C15",
+      "value": "1u",
+      "footprint": "C_0603_1608Metric",
+      "pn": "C15849",
+      "uuid": "4a590911-bbe9-429b-b214-9664fc565ba6",
+      "at": [
+        273.5,
+        166.5
+      ],
+      "layer": "F.Cu",
+      "via": [
+        270.925,
+        167.3
+      ],
+      "ground_via": [
+        275.275,
+        167.7
+      ]
+    }
+  ]
+}
