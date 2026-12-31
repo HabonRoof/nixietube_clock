@@ -1,13 +1,13 @@
 # Nixie Clock Firmware
 
-Open-source ESP-IDF firmware for a multiplexed Nixie clock powered by an ESP32-S3. Hardware display boards include IN-4 and IN-18 variants; at boot the firmware senses `DISPLAY_TYPE` (GPIO 8) and selects an IN-4 (6) or IN-14 (6/8) drive profile. RGB backlighting, audio playback, battery management, and a built-in web configuration UI are included.
+Open-source ESP-IDF firmware for a multiplexed Nixie clock powered by an ESP32-S3. Hardware display boards include an IN-4 variant; at boot the firmware senses `DISPLAY_TYPE` (GPIO 8) and selects an IN-4 (6) or IN-14 (6/8) drive profile. RGB backlighting, audio playback, battery management, and a built-in web configuration UI are included.
 
 Whether you want to hack on display effects, add CLI tools, improve the web UI, or bring up new hardware, this guide will get you building with [PlatformIO](https://platformio.org/) quickly.
 
 ## Features
 
 - **Nixie display** — Multiplexed control via PCA9685 PWM drivers and a 74HC238 anode mux (tube count and chip count follow the detected display-board profile).
-- **RGB backlight** — WS2812 addressable LEDs (4 per tube) with static, breath, rainbow, and off effects.
+- **RGB backlight** — WS2812 addressable LEDs with static, breath, rainbow, and off effects. Firmware limits the estimated total LED current to 1.3 A and scales each color's brightness range to fit.
 - **Audio** — DFPlayer Mini integration for sound effects and announcements.
 - **RTC** — DS3231 for precise timekeeping with periodic resync to ESP32 system time.
 - **Web UI** — On-demand config Wi-Fi AP (`NixieClock-XXXX` / `nixie2026`) with HTTP settings; long-press **button 1 + button 2** (3 s) to enter config mode.
@@ -213,9 +213,9 @@ Pin assignments are defined in `src/system_controller.cpp` and `lib/drivers/powe
 
 | Peripheral | Pin Name | GPIO | Description |
 | :--- | :--- | :--- | :--- |
-| **I2C0** | SDA | GPIO 6 | PCA9685 (display), BQ25601, BQ27441. V092 also puts HUSB238 here |
+| **I2C0** | SDA | GPIO 6 | PCA9685 (display), BQ25601, BQ27441, HUSB238 |
 | | SCL | GPIO 5 | I2C0 clock (400 kHz) |
-| **I2C1** | SDA | GPIO 18 | DS3231 RTC, LTR-303 (display). Current v091 rework firmware temporarily also talks to HUSB238 here |
+| **I2C1** | SDA | GPIO 18 | DS3231 RTC, LTR-303 (display) |
 | | SCL | GPIO 17 | I2C1 clock (400 kHz) |
 | **UART** | TX | GPIO 42 | Audio TX → DFPlayer RX |
 | | RX | GPIO 41 | Audio RX ← DFPlayer TX |
@@ -226,7 +226,6 @@ Pin assignments are defined in `src/system_controller.cpp` and `lib/drivers/powe
 | | PCA_OE | GPIO 4 | PCA9685 output enable (active low) |
 | | ANODE_A0–A2 | GPIO 9–11 | 74HC238 anode mux address lines |
 | | DISPLAY_TYPE | GPIO 8 | Analog strap for display-board type (ADC1 CH7) |
-| | BAT_LOW | GPIO 14 | BQ27441 GPOUT (open drain, pulled up to 3.3 V) |
 | | HV_PWR | GPIO 15 | HV power rail enable (via `GpioPowerSwitch`) |
 | | DF_PWR | GPIO 16 | DFPlayer power rail enable (via `GpioPowerSwitch`) |
 | **RMT** | LED_DATA | GPIO 7 | WS2812 LED data line |

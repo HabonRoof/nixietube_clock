@@ -16,6 +16,11 @@ std::size_t LedDriver::get_led_count() const
     return strip_->get_led_count();
 }
 
+uint32_t LedDriver::get_max_pixel_sum() const
+{
+    return strip_->get_max_pixel_sum();
+}
+
 esp_err_t LedDriver::set_pixel(std::size_t index, uint8_t red, uint8_t green, uint8_t blue)
 {
     return strip_->set_pixel(index, red, green, blue);

@@ -22,6 +22,8 @@ public:
 
     // Core LED control methods (formerly in ILedStrip)
     virtual std::size_t get_led_count() const = 0;
+    // Largest R+G+B sum per pixel allowed when every pixel shows the same color.
+    virtual uint32_t get_max_pixel_sum() const = 0;
     virtual esp_err_t set_pixel(std::size_t index, uint8_t red, uint8_t green, uint8_t blue) = 0;
     virtual esp_err_t show() = 0;
     
@@ -41,6 +43,7 @@ public:
     ~LedDriver() override;
 
     std::size_t get_led_count() const override;
+    uint32_t get_max_pixel_sum() const override;
     esp_err_t set_pixel(std::size_t index, uint8_t red, uint8_t green, uint8_t blue) override;
     esp_err_t show() override;
     esp_err_t fill(uint8_t red, uint8_t green, uint8_t blue) override;

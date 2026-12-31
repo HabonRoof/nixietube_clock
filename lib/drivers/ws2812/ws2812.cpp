@@ -51,6 +51,11 @@ std::size_t Ws2812Strip::get_led_count() const
     return led_count_;
 }
 
+uint32_t Ws2812Strip::get_max_pixel_sum() const
+{
+    return led_count_ ? kBudgetSum / led_count_ : 3 * 255;
+}
+
 esp_err_t Ws2812Strip::set_pixel(std::size_t index, uint8_t red, uint8_t green, uint8_t blue)
 {
     if (index >= led_count_ || pixel_buffer_.empty())
@@ -106,12 +111,24 @@ esp_err_t Ws2812Strip::show()
         return ESP_ERR_INVALID_STATE;
     }
 
+    // Scale the whole frame down when it would exceed the current budget.
+    // pixel_buffer_ is left untouched so repeated show() calls stay identical.
+    uint32_t channel_sum = 0;
+    for (uint8_t value : pixel_buffer_)
+    {
+        channel_sum += value;
+    }
+    const uint32_t scale_den = channel_sum > kBudgetSum ? channel_sum : kBudgetSum;
+    auto limit = [scale_den](uint8_t value) -> uint8_t {
+        return static_cast<uint8_t>(static_cast<uint32_t>(value) * kBudgetSum / scale_den);
+    };
+
     std::vector<rmt_symbol_word_t> symbols(led_count_ * kItemsPerLed);
     for (std::size_t led = 0; led < led_count_; ++led)
     {
-        uint8_t red = pixel_buffer_[led * kBytesPerPixel + 0];
-        uint8_t green = pixel_buffer_[led * kBytesPerPixel + 1];
-        uint8_t blue = pixel_buffer_[led * kBytesPerPixel + 2];
+        uint8_t red = limit(pixel_buffer_[led * kBytesPerPixel + 0]);
+        uint8_t green = limit(pixel_buffer_[led * kBytesPerPixel + 1]);
+        uint8_t blue = limit(pixel_buffer_[led * kBytesPerPixel + 2]);
         uint8_t grb_bytes[3] = {green, red, blue};
         for (std::size_t byte_index = 0; byte_index < 3; ++byte_index)
         {

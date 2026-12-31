@@ -694,6 +694,18 @@ void DisplayDaemon::apply_backlight_to_all(const BackLightState &state)
     RgbColor rgb = hsv_to_rgb(adjusted);
     rgb = apply_gamma(rgb);
 
+    // Map this color's full brightness onto the LED current budget, so the
+    // whole brightness range stays proportional instead of flattening at the top.
+    const RgbColor peak = apply_gamma(hsv_to_rgb(HsvColor{state.color.hue, state.color.saturation, 255}));
+    const uint32_t peak_sum = peak.red + peak.green + peak.blue;
+    const uint32_t max_sum = led_driver_.get_max_pixel_sum();
+    if (peak_sum > max_sum) {
+        auto scale = [peak_sum, max_sum](uint8_t value) -> uint8_t {
+            return static_cast<uint8_t>(value * max_sum / peak_sum);
+        };
+        rgb = RgbColor{scale(rgb.red), scale(rgb.green), scale(rgb.blue)};
+    }
+
     const size_t led_count = led_driver_.get_led_count();
     for (size_t led_index = 0; led_index < led_count; ++led_index) {
         led_driver_.set_pixel(led_index, rgb.red, rgb.green, rgb.blue);
