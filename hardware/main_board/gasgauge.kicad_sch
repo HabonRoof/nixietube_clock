@@ -775,11 +775,9 @@
 		(color 0 0 0 0)
 		(uuid "ab05237f-5fc1-449a-9504-7b3dd4ae97e1")
 	)
-	(junction
-		(at 160.02 82.55)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cf78856d-1c25-42dc-90c4-3872516a879e")
+	(no_connect
+		(at 154.94 82.55)
+		(uuid "6cb24610-c8bc-46f7-b7a3-5fab4f2b97d7")
 	)
 	(wire
 		(pts
@@ -882,17 +880,6 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 82.55)
-			(xy 160.02 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5d4d1472-3362-4e9a-97f1-52bde475fb15")
-	)
-	(wire
-		(pts
 			(xy 118.11 93.98)
 			(xy 118.11 92.71)
 		)
@@ -937,17 +924,6 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 81.28)
-			(xy 160.02 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a8acc4f9-636e-4513-aac5-a347a9265ade")
-	)
-	(wire
-		(pts
 			(xy 105.41 72.39)
 			(xy 105.41 77.47)
 		)
@@ -978,17 +954,6 @@
 			(type default)
 		)
 		(uuid "ab232134-852a-46f9-8e4b-fe5bd454ff08")
-	)
-	(wire
-		(pts
-			(xy 154.94 82.55)
-			(xy 160.02 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd4eb08d-6198-49f9-8b26-c67feea34891")
 	)
 	(wire
 		(pts
@@ -1110,17 +1075,6 @@
 			(type default)
 		)
 		(uuid "f611c6ad-cabf-4922-b90c-33c679ffed33")
-	)
-	(hierarchical_label "BAT_LOW"
-		(shape input)
-		(at 161.29 82.55 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2fe6ca0f-7e67-4b5e-91ec-63f85177bc1c")
 	)
 	(hierarchical_label "I2C0_SDA"
 		(shape input)
@@ -1646,94 +1600,6 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 160.02 78.74 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "901a0077-9240-4e9b-9e9f-af7542a30339")
-		(property "Reference" "R76"
-			(at 162.56 77.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10k"
-			(at 162.56 80.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 160.02 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 160.02 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 160.02 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC PN" "C25744"
-			(at 160.02 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Digikey PN" ""
-			(at 160.02 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "df8e4b87-3651-40a9-99a3-1e82c0ad5b53")
-		)
-		(pin "2"
-			(uuid "4ee8dd89-328a-4462-bc9d-e8a0dadea4b6")
-		)
-		(instances
-			(project "main_board"
-				(path "/62950e93-3f98-4dee-9256-8213caa98ee7/23960838-3dbf-4684-acd4-edccf335cc3f"
-					(reference "R76")
-					(unit 1)
-				)
-			)
-		)
-	)
 	(wire
 		(pts
 			(xy 154.94 74.93)
@@ -1766,82 +1632,5 @@
 			(type default)
 		)
 		(uuid "a476759b-8748-404b-8776-6807041a61e9")
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 160.02 73.66 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "65579feb-68fa-41a5-94d4-82984c256331")
-		(property "Reference" "#PWR260"
-			(at 160.02 77.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 160.02 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 160.02 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 160.02 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 160.02 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d5e91a0c-0829-4b67-8fc1-4b12283a5e8e")
-		)
-		(instances
-			(project "main_board"
-				(path "/62950e93-3f98-4dee-9256-8213caa98ee7/23960838-3dbf-4684-acd4-edccf335cc3f"
-					(reference "#PWR260")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 160.02 73.66)
-			(xy 160.02 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3208e9fb-154e-4f4f-b694-7877920f4dc2")
 	)
 )

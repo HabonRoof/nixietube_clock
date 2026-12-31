@@ -10070,6 +10070,10 @@
 		(at 334.01 172.72)
 		(uuid "fe88b773-9192-4a83-93b5-31f345bd07da")
 	)
+	(no_connect
+		(at 323.85 172.72)
+		(uuid "75074fd4-f459-4428-8ddf-d99dc63e3516")
+	)
 	(wire
 		(pts (xy 93.98 26.67) (xy 116.84 26.67))
 		(stroke (width 0) (type default))
@@ -12923,17 +12927,6 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 86.36)
-			(xy 229.87 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a10b7b41-e4d8-41d9-90f2-4b9fe10327b0")
-	)
-	(wire
-		(pts
 			(xy 257.81 54.61)
 			(xy 257.81 55.88)
 		)
@@ -15433,28 +15426,6 @@
 			)
 		)
 	)
-	(global_label "BAT_LOW"
-		(shape input)
-		(at 229.87 86.36 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8be31ffe-8e03-471b-bbda-f980cdfcb15b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 240.959 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "~{RTC_INT}"
 		(shape input)
 		(at 207.01 182.88 0)
@@ -15737,28 +15708,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "BAT_LOW"
-		(shape input)
-		(at 323.85 175.26 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c6915f7e-59dd-4813-94af-d58cf4e54206")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 323.85 186.349 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 				(hide yes)
 			)
 		)
@@ -29233,16 +29182,6 @@
 				(justify left)
 			)
 		)
-		(pin "BAT_LOW" input
-			(at 226.06 86.36 0)
-			(uuid "45860139-f5a0-40a5-89c8-4c0df1c487a6")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "GND" input
 			(at 226.06 90.17 0)
 			(uuid "fe345b10-1ca3-40a7-8938-331906a68467")
@@ -32398,17 +32337,6 @@
 			(justify left)
 		)
 		(uuid "ec8a20b3-4e9f-4eac-8cd3-ffc9361e4a6c")
-	)
-	(wire
-		(pts
-			(xy 323.85 172.72)
-			(xy 323.85 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e49287ad-8b36-4629-b63c-2ebd8ab43461")
 	)
 	(wire
 		(pts

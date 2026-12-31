@@ -21,3 +21,14 @@
   (layer outer)
   (condition "A.hasNetclass('HV') && A.intersectsArea('HV_BOOST') && B.intersectsArea('HV_BOOST') && !B.hasNetclass('HV') && !B.hasNetclass('HV_MUX')")
   (constraint clearance (min 0.8mm)))
+
+# Keep high-voltage tracks, pads and vias away from low-voltage copper.
+(rule "HV to LV copper outer"
+  (layer outer)
+  (condition "(A.hasNetclass('HV') || A.hasNetclass('HV_MUX')) && !B.hasNetclass('HV') && !B.hasNetclass('HV_MUX') && A.Type != 'Zone' && B.Type != 'Zone'")
+  (constraint clearance (min 0.4mm)))
+
+(rule "HV to LV copper inner"
+  (layer inner)
+  (condition "(A.hasNetclass('HV') || A.hasNetclass('HV_MUX')) && !B.hasNetclass('HV') && !B.hasNetclass('HV_MUX') && A.Type != 'Zone' && B.Type != 'Zone'")
+  (constraint clearance (min 0.35mm)))
