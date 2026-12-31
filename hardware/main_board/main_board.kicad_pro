@@ -500,6 +500,42 @@
         "via_diameter": 0.8,
         "via_drill": 0.4,
         "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "HV",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "HV_MUX",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
       }
     ],
     "meta": {
@@ -507,7 +543,152 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "HV",
+        "pattern": "/HV_boost/SW"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "/HV_boost/PWR_HV+"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(R80-Pad2)"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(C42-Pad2)"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "/nixie_anode_mux/T0_E"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "/nixie_anode_mux/T1_E"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "/nixie_anode_mux/T2_E"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "/nixie_anode_mux/T3_E"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "/nixie_anode_mux/T4_E"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "/nixie_anode_mux/T5_E"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "/nixie_anode_mux/T6_E"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "/nixie_anode_mux/T7_E"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "Net-(Q4-C)"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "Net-(Q5-C)"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "Net-(Q6-B)"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "Net-(Q6-C)"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "Net-(Q7-B)"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "Net-(Q7-C)"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "Net-(Q8-C)"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "Net-(Q9-C)"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "Net-(Q10-B)"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "Net-(Q10-C)"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "Net-(Q11-B)"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "Net-(Q11-C)"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "Net-(Q12-C)"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "Net-(Q13-C)"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "Net-(Q14-B)"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "Net-(Q14-C)"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "Net-(Q15-B)"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "Net-(Q15-C)"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "Net-(Q16-C)"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "Net-(Q17-C)"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "Net-(Q18-B)"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "Net-(Q18-C)"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "Net-(Q19-B)"
+      },
+      {
+        "netclass": "HV_MUX",
+        "pattern": "Net-(Q19-C)"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {

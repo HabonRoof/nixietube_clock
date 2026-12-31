@@ -231,7 +231,7 @@ Pin assignments are defined in `src/system_controller.cpp` and `lib/drivers/powe
 | | DF_PWR | GPIO 16 | DFPlayer power rail enable (via `GpioPowerSwitch`) |
 | **RMT** | LED_DATA | GPIO 7 | WS2812 LED data line |
 
-`DISPLAY_TYPE` strap voltages map to firmware profiles: ~0 V → IN-4 (6 tubes, 4× PCA9685); ~1.65 V → IN-14 (8 tubes, 5× PCA9685); ~3.3 V → IN-14 (6 tubes, 4× PCA9685). KiCad projects under `hardware/` include `display_board_in4` and `display_board_in18` (IN-18 boards use the matching strap / profile configured on the PCB).
+`DISPLAY_TYPE` strap voltages map to firmware profiles: ~0 V → IN-4 (6 tubes, 4× PCA9685); ~1.65 V → IN-14 (8 tubes, 5× PCA9685); ~3.3 V → IN-14 (6 tubes, 4× PCA9685). The KiCad display project under `hardware/` is `display_board_in4`.
 
 ## Architecture
 

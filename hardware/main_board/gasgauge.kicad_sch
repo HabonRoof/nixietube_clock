@@ -404,7 +404,8 @@
 			(symbol "C_Small_0_1"
 				(polyline
 					(pts
-						(xy -1.524 0.508) (xy 1.524 0.508)
+						(xy -1.524 0.508)
+						(xy 1.524 0.508)
 					)
 					(stroke
 						(width 0.3048)
@@ -416,7 +417,8 @@
 				)
 				(polyline
 					(pts
-						(xy -1.524 -0.508) (xy 1.524 -0.508)
+						(xy -1.524 -0.508)
+						(xy 1.524 -0.508)
 					)
 					(stroke
 						(width 0.3302)
@@ -592,6 +594,134 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:+3V3"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "+3V3"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3V3\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "+3V3_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27)
+						(xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54)
+						(xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "Address 0x55"
 		(exclude_from_sim no)
@@ -614,12 +744,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "133566d0-56e9-4b4b-be16-9b81a31e5590")
-	)
-	(junction
-		(at 160.02 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "16e30012-9489-4563-ae9d-0621ddae5e7d")
 	)
 	(junction
 		(at 90.17 77.47)
@@ -659,7 +783,8 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 85.09) (xy 124.46 85.09)
+			(xy 90.17 85.09)
+			(xy 124.46 85.09)
 		)
 		(stroke
 			(width 0)
@@ -669,7 +794,8 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 72.39) (xy 124.46 72.39)
+			(xy 105.41 72.39)
+			(xy 124.46 72.39)
 		)
 		(stroke
 			(width 0)
@@ -679,7 +805,8 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 77.47) (xy 90.17 77.47)
+			(xy 87.63 77.47)
+			(xy 90.17 77.47)
 		)
 		(stroke
 			(width 0)
@@ -689,7 +816,8 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 93.98) (xy 105.41 100.33)
+			(xy 105.41 93.98)
+			(xy 105.41 100.33)
 		)
 		(stroke
 			(width 0)
@@ -699,17 +827,8 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 74.93) (xy 175.26 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2f003ef7-73d7-4ebc-b511-c4bd7464280e")
-	)
-	(wire
-		(pts
-			(xy 120.65 77.47) (xy 124.46 77.47)
+			(xy 120.65 77.47)
+			(xy 124.46 77.47)
 		)
 		(stroke
 			(width 0)
@@ -719,7 +838,8 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 90.17) (xy 175.26 100.33)
+			(xy 175.26 90.17)
+			(xy 175.26 100.33)
 		)
 		(stroke
 			(width 0.5)
@@ -729,7 +849,8 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 77.47) (xy 93.98 77.47)
+			(xy 90.17 77.47)
+			(xy 93.98 77.47)
 		)
 		(stroke
 			(width 0)
@@ -739,7 +860,8 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 71.12) (xy 105.41 72.39)
+			(xy 105.41 71.12)
+			(xy 105.41 72.39)
 		)
 		(stroke
 			(width 0)
@@ -749,7 +871,8 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 80.01) (xy 124.46 80.01)
+			(xy 120.65 80.01)
+			(xy 124.46 80.01)
 		)
 		(stroke
 			(width 0)
@@ -759,7 +882,8 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 82.55) (xy 160.02 82.55)
+			(xy 161.29 82.55)
+			(xy 160.02 82.55)
 		)
 		(stroke
 			(width 0)
@@ -769,7 +893,8 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 93.98) (xy 118.11 92.71)
+			(xy 118.11 93.98)
+			(xy 118.11 92.71)
 		)
 		(stroke
 			(width 0)
@@ -779,7 +904,8 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 87.63) (xy 105.41 88.9)
+			(xy 105.41 87.63)
+			(xy 105.41 88.9)
 		)
 		(stroke
 			(width 0)
@@ -789,7 +915,8 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 97.79) (xy 139.7 100.33)
+			(xy 139.7 97.79)
+			(xy 139.7 100.33)
 		)
 		(stroke
 			(width 0)
@@ -799,7 +926,8 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 85.09) (xy 90.17 77.47)
+			(xy 90.17 85.09)
+			(xy 90.17 77.47)
 		)
 		(stroke
 			(width 0)
@@ -809,7 +937,8 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 81.28) (xy 160.02 82.55)
+			(xy 160.02 81.28)
+			(xy 160.02 82.55)
 		)
 		(stroke
 			(width 0)
@@ -819,7 +948,8 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 72.39) (xy 105.41 77.47)
+			(xy 105.41 72.39)
+			(xy 105.41 77.47)
 		)
 		(stroke
 			(width 0)
@@ -829,7 +959,8 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 100.33) (xy 175.26 100.33)
+			(xy 139.7 100.33)
+			(xy 175.26 100.33)
 		)
 		(stroke
 			(width 0.5)
@@ -839,7 +970,8 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 92.71) (xy 118.11 92.71)
+			(xy 124.46 92.71)
+			(xy 118.11 92.71)
 		)
 		(stroke
 			(width 0)
@@ -849,17 +981,8 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 74.93) (xy 160.02 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b86cbbc6-2f20-4faa-b29e-f86033afcb0f")
-	)
-	(wire
-		(pts
-			(xy 154.94 82.55) (xy 160.02 82.55)
+			(xy 154.94 82.55)
+			(xy 160.02 82.55)
 		)
 		(stroke
 			(width 0)
@@ -869,7 +992,8 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 99.06) (xy 118.11 100.33)
+			(xy 118.11 99.06)
+			(xy 118.11 100.33)
 		)
 		(stroke
 			(width 0)
@@ -879,7 +1003,8 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 101.6) (xy 139.7 100.33)
+			(xy 139.7 101.6)
+			(xy 139.7 100.33)
 		)
 		(stroke
 			(width 0)
@@ -889,7 +1014,8 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 100.33) (xy 118.11 100.33)
+			(xy 105.41 100.33)
+			(xy 118.11 100.33)
 		)
 		(stroke
 			(width 0.5)
@@ -899,7 +1025,8 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 74.93) (xy 175.26 85.09)
+			(xy 175.26 74.93)
+			(xy 175.26 85.09)
 		)
 		(stroke
 			(width 0)
@@ -909,7 +1036,8 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 100.33) (xy 120.65 100.33)
+			(xy 118.11 100.33)
+			(xy 120.65 100.33)
 		)
 		(stroke
 			(width 0)
@@ -919,7 +1047,8 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 97.79) (xy 137.16 100.33)
+			(xy 137.16 97.79)
+			(xy 137.16 100.33)
 		)
 		(stroke
 			(width 0)
@@ -929,7 +1058,8 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 87.63) (xy 124.46 87.63)
+			(xy 105.41 87.63)
+			(xy 124.46 87.63)
 		)
 		(stroke
 			(width 0)
@@ -939,17 +1069,8 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 74.93) (xy 160.02 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d840b5f8-b2a0-43e3-a19d-964b446e29e3")
-	)
-	(wire
-		(pts
-			(xy 105.41 77.47) (xy 99.06 77.47)
+			(xy 105.41 77.47)
+			(xy 99.06 77.47)
 		)
 		(stroke
 			(width 0)
@@ -959,7 +1080,8 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 100.33) (xy 139.7 100.33)
+			(xy 137.16 100.33)
+			(xy 139.7 100.33)
 		)
 		(stroke
 			(width 0.5)
@@ -969,7 +1091,8 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 100.33) (xy 137.16 100.33)
+			(xy 118.11 100.33)
+			(xy 137.16 100.33)
 		)
 		(stroke
 			(width 0.5)
@@ -979,7 +1102,8 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 87.63) (xy 105.41 77.47)
+			(xy 105.41 87.63)
+			(xy 105.41 77.47)
 		)
 		(stroke
 			(width 0)
@@ -1020,7 +1144,7 @@
 		)
 		(uuid "6da54596-ff79-4df6-90fd-0e36a1e6b3c9")
 	)
-	(hierarchical_label "PGND1"
+	(hierarchical_label "GND"
 		(shape input)
 		(at 139.7 101.6 270)
 		(effects
@@ -1159,7 +1283,7 @@
 				)
 			)
 		)
-		(property "Value" "BQ27441DRZR-G1A"
+		(property "Value" "BQ27441DRZT-G1A"
 			(at 139.7 68.58 0)
 			(effects
 				(font
@@ -1195,7 +1319,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C473397"
+		(property "LCSC PN" "C2864880"
 			(at 139.7 82.55 0)
 			(effects
 				(font
@@ -1609,5 +1733,115 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 154.94 74.93)
+			(xy 154.94 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2bd9dc19-c6b7-4d93-ae28-ac4735c41658")
+	)
+	(wire
+		(pts
+			(xy 154.94 63.5)
+			(xy 175.26 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af0dcc51-295f-445a-b5ee-97393f0e36c8")
+	)
+	(wire
+		(pts
+			(xy 175.26 63.5)
+			(xy 175.26 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a476759b-8748-404b-8776-6807041a61e9")
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 160.02 73.66 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "65579feb-68fa-41a5-94d4-82984c256331")
+		(property "Reference" "#PWR260"
+			(at 160.02 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 160.02 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.02 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 160.02 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d5e91a0c-0829-4b67-8fc1-4b12283a5e8e")
+		)
+		(instances
+			(project "main_board"
+				(path "/62950e93-3f98-4dee-9256-8213caa98ee7/23960838-3dbf-4684-acd4-edccf335cc3f"
+					(reference "#PWR260")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 160.02 73.66)
+			(xy 160.02 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3208e9fb-154e-4f4f-b694-7877920f4dc2")
 	)
 )

@@ -1,6 +1,6 @@
 # Shared KiCad libraries
 
-All six hardware project directories have project-specific `sym-lib-table` and
+All four hardware project directories have project-specific `sym-lib-table` and
 `fp-lib-table` files pointing to the independent repository:
 [HabonRoof/habonroof_kicad_library](https://github.com/HabonRoof/habonroof_kicad_library).
 The two repositories must be siblings:
@@ -97,8 +97,8 @@ library repository.
 
 ## U8 / L2 centered origins
 
-Both `main_board` and `main_board_v092` use the centered U8 and L2 origins from
-library commit `9bf6cd2`. Their board placements were compensated for the
+`main_board` uses the centered U8 and L2 origins from library commit
+`9bf6cd2`. Its board placements were compensated for the
 changed origins, preserving every pad's absolute position, size, orientation,
 layer set, and net. Routing and other board objects were not changed.
 
@@ -108,11 +108,10 @@ layer set, and net. Routing and other board objects were not changed.
 | L2 | `(160.85, 128.8)` | Back / 90 degrees |
 
 These are the positions at the time of this correction, not coordinates to
-reapply after future placement edits. KiCad 9.0.7 validated all 694 pads on
-`main_board` and 720 pads on `main_board_v092`. DRC findings were unchanged
-(59 and 70 respectively), with zero unconnected items on either board. This
-is a no-regression check, not a claim that the boards have no existing DRC
-findings.
+reapply after future placement edits. KiCad 9.0.7 validated all 720 pads on
+the V0.9.2 board (then `main_board_v092`, now `main_board`). DRC findings
+were unchanged (70), with zero unconnected items. This is a no-regression
+check, not a claim that the board has no existing DRC findings.
 
 KiCad documents project-table precedence and path variables in the
 [Schematic Editor manual](https://docs.kicad.org/9.0/en/eeschema/eeschema.html).

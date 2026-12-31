@@ -4,6 +4,8 @@
 
 原 V0.9.3 已改名 V0.9.2。本次以 `hardware/main_board_v092/`、`hardware/display_board_in4_v092/` 的實際檔案為準，補做顯示板供電／去耦與主板 ERC 電源標記。過時的交接文件已移除；本報告僅記錄本次驗證快照，後續仍應以實際設計檔為準。沒有修改原始 `main_board/`、`display_board_in4/`，也未產出新的製造資料。
 
+後續路徑變更：`hardware/main_board_v092/` 已改名為 `hardware/main_board/`，`hardware/display_board_in4_v092/` 已改名為 `hardware/display_board_in4/`，原始 V0.9.1 主板與顯示板已移除。本報告與 `checks.json` 保留當時的路徑。
+
 ## 比對發現
 
 | 項目 | 修改前實際狀態 | 本次處理 |
