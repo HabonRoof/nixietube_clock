@@ -12,9 +12,9 @@
 namespace
 {
 constexpr gpio_num_t kPca9685OePin = GPIO_NUM_4;
-constexpr gpio_num_t kAnodeA0 = GPIO_NUM_9;
-constexpr gpio_num_t kAnodeA1 = GPIO_NUM_10;
-constexpr gpio_num_t kAnodeA2 = GPIO_NUM_11;
+constexpr gpio_num_t kAnodeA0 = GPIO_NUM_16;
+constexpr gpio_num_t kAnodeA1 = GPIO_NUM_15;
+constexpr gpio_num_t kAnodeA2 = GPIO_NUM_7;
 constexpr uint8_t kAnodeBlankAddress = 7;
 
 constexpr float kPwmFrequencyHz = 200.0f;

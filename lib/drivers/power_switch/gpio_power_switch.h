@@ -6,7 +6,7 @@
 class GpioPowerSwitch : public IPowerSwitchDriver
 {
 public:
-    GpioPowerSwitch(gpio_num_t hv_pin = GPIO_NUM_15, gpio_num_t dfplayer_pin = GPIO_NUM_16);
+    GpioPowerSwitch(gpio_num_t hv_pin = GPIO_NUM_46, gpio_num_t dfplayer_pin = GPIO_NUM_1);
 
     bool init() override;
     bool set_hv_enabled(bool enabled) override;

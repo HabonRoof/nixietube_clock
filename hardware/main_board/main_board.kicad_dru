@@ -1,34 +1,18 @@
 (version 1)
 
-# Keep low-voltage pours away from high-voltage copper on the outer layers.
-(rule "HV to pour"
-  (layer outer)
-  (condition "A.hasNetclass('HV') && B.Type == 'Zone' && !B.hasNetclass('HV')")
-  (constraint clearance (min 0.8mm)))
+# Include pads, tracks, vias and zones on either side of the clearance.
+# Apply to different nets even within the HV and HV_MUX classes.
+(rule "HV inner copper"
+ (layer inner)
+ (condition "A.hasNetclass('HV') || A.hasNetclass('HV_MUX') || B.hasNetclass('HV') || B.hasNetclass('HV_MUX')")
+ (constraint clearance (min 0.4mm)))
 
-(rule "HV mux to pour"
-  (layer outer)
-  (condition "A.hasNetclass('HV_MUX') && B.Type == 'Zone' && !B.hasNetclass('HV')")
-  (constraint clearance (min 0.5mm)))
+(rule "HV outer copper"
+ (layer outer)
+ (condition "A.hasNetclass('HV') || A.hasNetclass('HV_MUX') || B.hasNetclass('HV') || B.hasNetclass('HV_MUX')")
+ (constraint clearance (min 0.8mm)))
 
-(rule "HV inner plane"
-  (layer inner)
-  (condition "(A.hasNetclass('HV') || A.hasNetclass('HV_MUX')) && B.Type == 'Zone' && B.NetName == 'GND'")
-  (constraint clearance (min 0.4mm)))
-
-# Boost converter high-voltage area.
-(rule "HV boost area"
-  (layer outer)
-  (condition "A.hasNetclass('HV') && A.intersectsArea('HV_BOOST') && B.intersectsArea('HV_BOOST') && !B.hasNetclass('HV') && !B.hasNetclass('HV_MUX')")
-  (constraint clearance (min 0.8mm)))
-
-# Keep high-voltage tracks, pads and vias away from low-voltage copper.
-(rule "HV to LV copper outer"
-  (layer outer)
-  (condition "(A.hasNetclass('HV') || A.hasNetclass('HV_MUX')) && !B.hasNetclass('HV') && !B.hasNetclass('HV_MUX') && A.Type != 'Zone' && B.Type != 'Zone'")
-  (constraint clearance (min 0.4mm)))
-
-(rule "HV to LV copper inner"
-  (layer inner)
-  (condition "(A.hasNetclass('HV') || A.hasNetclass('HV_MUX')) && !B.hasNetclass('HV') && !B.hasNetclass('HV_MUX') && A.Type != 'Zone' && B.Type != 'Zone'")
-  (constraint clearance (min 0.35mm)))
+(rule "Boost SW outer copper"
+ (layer outer)
+ (condition "A.NetName == '/HV_boost/SW' || B.NetName == '/HV_boost/SW'")
+ (constraint clearance (min 1mm)))

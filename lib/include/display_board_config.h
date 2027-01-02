@@ -2,7 +2,7 @@
 
 #include <cstdint>
 
-// Upper display board type indicator on GPIO8 (DISPLAY_TYPE net), read as analog voltage:
+// Upper display board type indicator on GPIO3 (DISPLAY_TYPE net), read as analog voltage:
 //   0 V    -> IN-4 (6 tubes)
 //   1.65 V -> IN-14 (8 tubes)
 //   3.3 V  -> IN-14 (6 tubes)
